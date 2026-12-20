@@ -1,0 +1,1 @@
+{{ test_accepted_values(column_name="payment_status", model=get_where_subquery(ref('stg_passengers')), values=["SUCCESS","FAILED","PENDING","REFUNDED"]) }}

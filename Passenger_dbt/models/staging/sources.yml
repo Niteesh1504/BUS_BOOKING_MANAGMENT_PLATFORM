@@ -1,0 +1,13 @@
+version: 2
+
+sources:
+
+  - name: passenger_bronze
+
+    database: BUS_BOOKING_DB
+
+    schema: PASSENGER_BRONZE
+
+    tables:
+
+      - name: passengers_revenue_valid

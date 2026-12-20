@@ -1,0 +1,77 @@
+
+version: 2
+
+models:
+
+  - name: stg_passengers
+    description: "Standardized, cleaned, and deduplicated passenger booking records from the Bronze layer."
+
+    columns:
+      - name: booking_id
+        description: "Unique booking identifier"
+        data_tests:
+          - not_null
+
+      - name: passenger_id
+        data_tests:
+          - not_null
+
+      - name: trip_id
+        data_tests:
+          - not_null
+
+      - name: passenger_name
+        data_tests:
+          - not_null
+
+      - name: email_id
+        data_tests:
+          - not_null
+
+      - name: ticket_price
+        data_tests:
+          - not_null
+
+      - name: booking_status
+        data_tests:
+          - accepted_values:
+              arguments:
+                values:
+                  - COMPLETED
+                  - CANCELLED
+                  - PENDING
+
+      - name: payment_status
+        data_tests:
+          - accepted_values:
+              arguments:
+                values:
+                  - SUCCESS
+                  - FAILED
+                  - PENDING
+                  - REFUNDED
+
+  - name: int_passengers
+    description: "Incremental passenger booking records"
+
+    columns:
+      - name: booking_id
+        data_tests:
+          - not_null
+          - unique
+
+  - name: int_passenger_history
+    description: "Booking history with validity periods"
+
+    columns:
+      - name: booking_id
+        data_tests:
+          - not_null
+
+      - name: valid_from
+        data_tests:
+          - not_null
+
+      - name: is_current
+        data_tests:
+          - not_null

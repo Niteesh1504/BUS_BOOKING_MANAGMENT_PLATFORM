@@ -1,0 +1,32 @@
+name: 'Passenger_dbt'
+version: '1.0.0'
+config-version: 2
+
+profile: 'Passenger_profile'
+
+model-paths: ["models"]
+snapshot-paths: ["snapshots"]
+macro-paths: ["macros"]
+test-paths: ["tests"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  Passenger_dbt:
+    staging:
+      +materialized: view
+      +schema: PASSENGER_SILVER
+
+    intermediate:
+      +materialized: incremental
+      +schema: PASSENGER_SILVER
+
+    marts:
+      +materialized: table
+      +schema: PASSENGER_GOLD
+
+snapshots:
+  Passenger_dbt:
+    +target_schema: PASSENGER_SNAPSHOTS

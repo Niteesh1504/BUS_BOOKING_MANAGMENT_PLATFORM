@@ -1,0 +1,1 @@
+{{ test_not_null(column_name="is_current", model=get_where_subquery(ref('int_passenger_history'))) }}

@@ -1,0 +1,115 @@
+
+  
+    
+
+
+
+create or replace transient  table BUS_BOOKING_DB.PASSENGER_SILVER.int_passenger_history
+    
+    
+    
+    
+    as (
+
+
+WITH STANDARDIZED_DATA AS (
+
+    SELECT *
+    FROM BUS_BOOKING_DB.PASSENGER_SILVER.stg_passengers
+
+),
+
+DEDUPLICATED AS (
+
+    SELECT *
+    FROM STANDARDIZED_DATA
+
+    QUALIFY ROW_NUMBER() OVER (
+        PARTITION BY BOOKING_ID, UPDATED_AT
+        ORDER BY
+            LOAD_TIMESTAMP DESC NULLS LAST,
+            SOURCE_ROW_NUMBER DESC NULLS LAST
+    ) = 1
+
+),
+
+PASSENGER_HISTORY AS (
+
+    SELECT
+
+        BOOKING_ID,
+        TRIP_ID,
+        PASSENGER_ID,
+        PASSENGER_NAME,
+        PHONE_NO,
+        EMAIL_ID,
+        BOOKING_DATE,
+        SEAT_NUMBER,
+        TICKET_PRICE,
+        BOOKING_STATUS,
+        UPDATED_AT,
+        PAYMENT_ID,
+        PAYMENT_DATE,
+        PAYMENT_METHOD,
+        PAYMENT_STATUS,
+
+        SOURCE_BATCH,
+        SOURCE_FILE_NAME,
+        SOURCE_ROW_NUMBER,
+        LOAD_TIMESTAMP,
+        SOURCE_SYSTEM,
+
+        UPDATED_AT AS VALID_FROM,
+
+        LEAD(UPDATED_AT) OVER (
+            PARTITION BY BOOKING_ID
+            ORDER BY UPDATED_AT
+        ) AS VALID_TO
+
+    FROM DEDUPLICATED
+
+)
+
+SELECT
+
+    ROW_NUMBER() OVER (
+        ORDER BY BOOKING_ID, UPDATED_AT
+    ) AS BOOKING_KEY,
+
+    BOOKING_ID,
+    TRIP_ID,
+    PASSENGER_ID,
+    PASSENGER_NAME,
+    PHONE_NO,
+    EMAIL_ID,
+    BOOKING_DATE,
+    SEAT_NUMBER,
+    TICKET_PRICE,
+    BOOKING_STATUS,
+    UPDATED_AT,
+    PAYMENT_ID,
+    PAYMENT_DATE,
+    PAYMENT_METHOD,
+    PAYMENT_STATUS,
+
+    SOURCE_BATCH,
+    SOURCE_FILE_NAME,
+    SOURCE_ROW_NUMBER,
+    LOAD_TIMESTAMP,
+    SOURCE_SYSTEM,
+
+    VALID_FROM,
+    VALID_TO,
+
+    CASE
+        WHEN VALID_TO IS NULL THEN 'Y'
+        ELSE 'N'
+    END AS IS_CURRENT
+
+FROM PASSENGER_HISTORY
+    )
+;
+
+
+
+  
