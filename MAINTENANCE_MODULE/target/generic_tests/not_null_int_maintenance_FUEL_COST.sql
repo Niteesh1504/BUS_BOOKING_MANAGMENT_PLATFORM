@@ -1,0 +1,1 @@
+{{ test_not_null(column_name="FUEL_COST", model=get_where_subquery(ref('int_maintenance'))) }}

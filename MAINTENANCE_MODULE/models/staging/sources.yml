@@ -1,0 +1,14 @@
+version: 2
+
+sources:
+  - name: bus_maintenance_bronze
+    database: BUS_BOOKING_DB
+    schema: MAINTENANCE_BRONZE
+
+    tables:
+      - name: MAINTENANCE_CLEAN
+        description: Validated bus maintenance records from Snowflake Bronze
+        columns:
+          - name: MAINTENANCE_ID
+            data_tests:
+              - not_null

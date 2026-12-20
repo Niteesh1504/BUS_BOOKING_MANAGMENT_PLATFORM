@@ -1,0 +1,1 @@
+{{ test_unique(column_name="MAINTENANCE_ID", model=get_where_subquery(ref('int_maintenance'))) }}

@@ -1,0 +1,30 @@
+name: bus_maintenance_dbt
+version: '1.0.0'
+config-version: 2
+
+profile: bus_booking_dbt_profile
+
+model-paths: ["models"]
+snapshot-paths: ["snapshots"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  bus_maintenance_dbt:
+    staging:
+      +materialized: view
+
+    intermediate:
+      +materialized: incremental
+
+    marts:
+      +materialized: table
+      +schema: MAINTENANCE_GOLD
+
+snapshots:
+  bus_maintenance_dbt:
+    +target_schema: MAINTENANCE_GOLD

@@ -1,0 +1,31 @@
+version: 2
+
+models:
+  - name: int_maintenance
+    description: Validated and deduplicated maintenance records
+
+    columns:
+      - name: MAINTENANCE_ID
+        data_tests:
+          - unique
+          - not_null
+
+      - name: BUS_ID
+        data_tests:
+          - not_null
+
+      - name: MAINTENANCE_DATE
+        data_tests:
+          - not_null
+
+      - name: MAINTENANCE_COST
+        data_tests:
+          - not_null
+
+      - name: FUEL_COST
+        data_tests:
+          - not_null
+
+      - name: UPDATED_AT
+        data_tests:
+          - not_null
