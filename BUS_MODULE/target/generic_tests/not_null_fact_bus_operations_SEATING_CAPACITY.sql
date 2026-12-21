@@ -1,0 +1,1 @@
+{{ test_not_null(column_name="SEATING_CAPACITY", model=get_where_subquery(ref('fact_bus_operations'))) }}

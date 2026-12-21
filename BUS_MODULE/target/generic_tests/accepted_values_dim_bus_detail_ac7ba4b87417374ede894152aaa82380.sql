@@ -1,0 +1,1 @@
+{{ test_accepted_values(column_name="BUS_STATUS", model=get_where_subquery(ref('dim_bus_details')), values=["ACTIVE","UNDER MAINTENANCE"]) }}

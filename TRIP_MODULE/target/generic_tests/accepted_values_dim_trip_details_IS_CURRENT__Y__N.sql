@@ -1,0 +1,1 @@
+{{ test_accepted_values(column_name="IS_CURRENT", model=get_where_subquery(ref('dim_trip_details')), values=["Y","N"]) }}

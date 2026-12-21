@@ -1,0 +1,1 @@
+{{ test_relationships(column_name="BUS_KEY", field="BUS_KEY", model=get_where_subquery(ref('fact_bus_operations')), to=ref('dim_bus_details')) }}

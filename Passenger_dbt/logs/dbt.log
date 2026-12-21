@@ -88500,3 +88500,268 @@ begin
 Finished 'build' successfully for target 'dev' [8.8s]
 Processed: 6 models | 13 tests | 1 snapshot
 Summary: 20 total | 20 success
+==================== 2026-12-21T13:34:57.743806Z | 01a298cf-fec8-74e2-92fe-4bafb227f27d ====================
+13:34:57.914341 [info ]: Running compile; pass `--no-compile` to export the existing index instead.
+13:34:58.091108 [info ]: dbt 2.0.13
+13:34:58.091422 [debug]: Partial parse: kind filter = None, unique_id filter = None
+13:34:58.103880 [debug]: Partial parse: profiles.yml content changed, invalidating cache
+13:34:58.104716 [debug]: Partial parse: no previous state found, performing full parse
+13:34:58.104766 [info ]: Started loading project
+13:34:58.117244 [info ]: Loading profiles.yml
+13:34:58.130718 [debug]:    Started loading packages
+13:34:58.143221 [debug]:     Loaded [  0.01s] packages
+13:34:58.144147 [info ]: Finished loading project [  0.04s]
+13:34:58.145318 [info ]: Started parsing (9 nodes)
+13:34:58.176892 [debug]:    Started building model nodes
+13:34:58.176927 [debug]:   Finished [  0.00s] building model nodes
+13:34:58.176979 [debug]:    Started building model nodes
+13:34:58.176997 [debug]:   Finished [  0.00s] building model nodes
+13:34:58.176851 [debug]: Finished parsing models/staging/sources.yml [  0.00s]
+13:34:58.177381 [debug]:    Started resolving data tests
+13:34:58.177421 [debug]:   Finished [  0.00s] resolving data tests
+13:34:58.177430 [debug]:    Started resolving data tests
+13:34:58.177448 [debug]:   Finished [  0.00s] resolving data tests
+13:34:58.177843 [debug]: Finished parsing tests/schema.yml [  0.00s]
+13:34:58.181844 [debug]: Finished parsing snapshots\passenger_snapshot.sql [  0.00s]
+13:34:58.185575 [debug]: Finished parsing models/intermediate/int_passenger_history.sql [  0.00s]
+13:34:58.186925 [debug]: Finished parsing models/intermediate/int_passengers.sql [  0.00s]
+13:34:58.188373 [debug]: Finished parsing models/marts/dim_bookings.sql [  0.00s]
+13:34:58.190806 [debug]: Finished parsing models/marts/dim_passengers.sql [  0.00s]
+13:34:58.192260 [debug]: Finished parsing models/marts/fact_booking_revenue.sql [  0.00s]
+13:34:58.193563 [debug]: Finished parsing models/staging/stg_passengers.sql [  0.00s]
+13:34:58.193798 [debug]:    Started building model nodes
+13:34:58.219510 [debug]:   Finished [  0.03s] building model nodes
+13:34:58.221346 [debug]:    Started resolving data tests
+13:34:58.222142 [debug]: Finished parsing target\generic_tests\not_null_int_passenger_history_booking_id.sql [  0.00s]
+13:34:58.222810 [debug]: Finished parsing target\generic_tests\not_null_int_passenger_history_is_current.sql [  0.00s]
+13:34:58.223459 [debug]: Finished parsing target\generic_tests\not_null_int_passenger_history_valid_from.sql [  0.00s]
+13:34:58.224089 [debug]: Finished parsing target\generic_tests\not_null_int_passengers_booking_id.sql [  0.00s]
+13:34:58.224698 [debug]: Finished parsing target\generic_tests\unique_int_passengers_booking_id.sql [  0.00s]
+13:34:58.225341 [debug]: Finished parsing target\generic_tests\not_null_stg_passengers_booking_id.sql [  0.00s]
+13:34:58.226053 [debug]: Finished parsing target\generic_tests\accepted_values_stg_passengers_f87c3668137960d1cc163748442007fd.sql [  0.00s]
+13:34:58.226725 [debug]: Finished parsing target\generic_tests\not_null_stg_passengers_email_id.sql [  0.00s]
+13:34:58.227363 [debug]: Finished parsing target\generic_tests\not_null_stg_passengers_passenger_id.sql [  0.00s]
+13:34:58.227996 [debug]: Finished parsing target\generic_tests\not_null_stg_passengers_passenger_name.sql [  0.00s]
+13:34:58.228610 [debug]: Finished parsing target\generic_tests\accepted_values_stg_passengers_0df2f4065098cd0614126c2d036d4b5b.sql [  0.00s]
+13:34:58.229209 [debug]: Finished parsing target\generic_tests\not_null_stg_passengers_ticket_price.sql [  0.00s]
+13:34:58.229782 [debug]: Finished parsing target\generic_tests\not_null_stg_passengers_trip_id.sql [  0.00s]
+13:34:58.232675 [debug]:   Finished [  0.01s] resolving data tests
+13:34:58.233479 [debug]:    Started typechecking macros
+13:34:58.320205 [debug]:   Finished [  0.09s] typechecking macros
+13:34:58.321609 [info ]: Finished parsing [  0.18s] (9 nodes, 0 skipped, 0 errors)
+13:34:58.378602 [info ]: Started scheduling
+13:34:58.378936 [info ]: Finished scheduling [  0.00s]
+13:34:58.385419 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "BUS_BOOKING_DB", schema: "PASSENGER_BRONZE", table: "PASSENGERS_REVENUE_VALID" }) and interval: None
+13:34:58.386773 [info ]:    Started downloading referenced relations (1 items)
+13:34:58.387462 [debug]: Snowflake driver resolved: snowflake 0.21.0.dev+dbt0.21.21
+13:35:05.120496 [debug]:    Started downloading "BUS_BOOKING_DB"."PASSENGER_SILVER"
+13:35:05.120841 [debug]: create_debug_span(...).entered() took 87.4µs
+13:35:05.239322 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 118.2241ms
+13:35:05.239354 [debug]: reader.schema() took 3.4µs
+13:35:05.240307 [debug]: batch-consume loop (for res in reader) took 939.3µs
+13:35:05.241398 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 120.5244ms
+13:35:05.241493 [debug]: concat_batches + normalize_result_column_names took 75.6µs
+13:35:05.241521 [debug]: record_current_span_status_from_attrs took 18.4µs
+13:35:05.241537 [debug]: Query executed on node unknown:
+SHOW OBJECTS IN SCHEMA "BUS_BOOKING_DB"."PASSENGER_SILVER" LIMIT 10000
+13:35:05.241562 [debug]: drop(query_span_guard) (span exit/export) took 34.1µs
+13:35:05.241884 [debug]: Downloaded [  0.12s] "BUS_BOOKING_DB"."PASSENGER_SILVER"
+13:35:05.242338 [info ]:   Finished [  6.86s] downloading referenced relations (1 items)
+13:35:05.244573 [info ]: Started building task graph
+13:35:05.244899 [info ]: Finished building task graph [  0.00s]
+13:35:05.255907 [info ]: Started rendering (20 nodes)
+13:35:05.256053 [info ]: Started test dbt_test__audit.unique_int_passengers_booking_id
+13:35:05.256068 [debug]: Started rendering test dbt_test__audit.unique_int_passengers_booking_id
+13:35:05.256105 [info ]: Started test dbt_test__audit.not_null_stg_passengers_trip_id
+13:35:05.256110 [debug]: Started rendering test dbt_test__audit.not_null_stg_passengers_trip_id
+13:35:05.256120 [info ]: Started test dbt_test__audit.not_null_stg_passengers_ticket_price
+13:35:05.256126 [debug]: Started rendering test dbt_test__audit.not_null_stg_passengers_ticket_price
+13:35:05.256133 [info ]: Started test dbt_test__audit.not_null_stg_passengers_passenger_name
+13:35:05.256142 [debug]: Started rendering test dbt_test__audit.not_null_stg_passengers_passenger_name
+13:35:05.256149 [info ]: Started test dbt_test__audit.not_null_stg_passengers_passenger_id
+13:35:05.256153 [debug]: Started rendering test dbt_test__audit.not_null_stg_passengers_passenger_id
+13:35:05.256160 [info ]: Started test dbt_test__audit.not_null_stg_passengers_email_id
+13:35:05.256165 [debug]: Started rendering test dbt_test__audit.not_null_stg_passengers_email_id
+13:35:05.256178 [info ]: Started test dbt_test__audit.not_null_stg_passengers_booking_id
+13:35:05.256182 [debug]: Started rendering test dbt_test__audit.not_null_stg_passengers_booking_id
+13:35:05.256190 [info ]: Started test dbt_test__audit.not_null_int_passengers_booking_id
+13:35:05.256193 [debug]: Started rendering test dbt_test__audit.not_null_int_passengers_booking_id
+13:35:05.256246 [info ]: Started test dbt_test__audit.not_null_int_passenger_history_valid_from
+13:35:05.256266 [debug]: Started rendering test dbt_test__audit.not_null_int_passenger_history_valid_from
+13:35:05.256287 [info ]: Started test dbt_test__audit.not_null_int_passenger_history_is_current
+13:35:05.256292 [debug]: Started rendering test dbt_test__audit.not_null_int_passenger_history_is_current
+13:35:05.256301 [info ]: Started test dbt_test__audit.not_null_int_passenger_history_booking_id
+13:35:05.256306 [debug]: Started rendering test dbt_test__audit.not_null_int_passenger_history_booking_id
+13:35:05.256315 [info ]: Started test dbt_test__audit.accepted_values_stg_passengers_payment_status__SUCCESS__FAILED__PENDING__REFUNDED
+13:35:05.256324 [debug]: Started rendering test dbt_test__audit.accepted_values_stg_passengers_payment_status__SUCCESS__FAILED__PENDING__REFUNDED
+13:35:05.256333 [info ]: Started test dbt_test__audit.accepted_values_stg_passengers_booking_status__COMPLETED__CANCELLED__PENDING
+13:35:05.256337 [debug]: Started rendering test dbt_test__audit.accepted_values_stg_passengers_booking_status__COMPLETED__CANCELLED__PENDING
+13:35:05.256358 [info ]: Started snapshot PASSENGER_SNAPSHOTS.passenger_snapshot
+13:35:05.256364 [debug]: Started rendering snapshot PASSENGER_SNAPSHOTS.passenger_snapshot
+13:35:05.256386 [info ]: Started model PASSENGER_SILVER.int_passenger_history
+13:35:05.256395 [debug]: Started rendering model PASSENGER_SILVER.int_passenger_history
+13:35:05.256408 [info ]: Started model PASSENGER_GOLD.fact_booking_revenue
+13:35:05.256413 [debug]: Started rendering model PASSENGER_GOLD.fact_booking_revenue
+13:35:05.256427 [info ]: Started model PASSENGER_GOLD.dim_passengers
+13:35:05.256432 [debug]: Started rendering model PASSENGER_GOLD.dim_passengers
+13:35:05.256440 [info ]: Started model PASSENGER_GOLD.dim_bookings
+13:35:05.256445 [debug]: Started rendering model PASSENGER_GOLD.dim_bookings
+13:35:05.256456 [info ]: Started model PASSENGER_SILVER.int_passengers
+13:35:05.256461 [debug]: Started rendering model PASSENGER_SILVER.int_passengers
+13:35:05.256469 [info ]: Started model PASSENGER_SILVER.stg_passengers
+13:35:05.256474 [debug]: Started rendering model PASSENGER_SILVER.stg_passengers
+13:35:05.262266 [debug]: Compiled SQL for node model.Passenger_dbt.int_passenger_history at target\compiled\Passenger_dbt\models\intermediate\int_passenger_history.sql
+13:35:05.262757 [debug]: Finished rendering [  0.01s] model PASSENGER_SILVER.int_passenger_history [success]
+13:35:05.263169 [info ]: Started analyzing (20 nodes)
+13:35:05.263305 [debug]: Started analyzing model PASSENGER_SILVER.int_passenger_history
+13:35:05.266114 [debug]: Compiled SQL for node test.Passenger_dbt.unique_int_passengers_booking_id.b83b38930b at target\compiled\Passenger_dbt\target\generic_tests\unique_int_passengers_booking_id.sql
+13:35:05.266163 [debug]: Compiled SQL for node test.Passenger_dbt.not_null_stg_passengers_email_id.68cd771f9c at target\compiled\Passenger_dbt\target\generic_tests\not_null_stg_passengers_email_id.sql
+13:35:05.266730 [debug]: Finished rendering [  0.01s] test dbt_test__audit.not_null_stg_passengers_email_id [success]
+13:35:05.267044 [debug]: Started analyzing test dbt_test__audit.not_null_stg_passengers_email_id
+13:35:05.267091 [debug]: Finished rendering [  0.01s] test dbt_test__audit.unique_int_passengers_booking_id [success]
+13:35:05.267203 [debug]: Started analyzing test dbt_test__audit.unique_int_passengers_booking_id
+13:35:05.267261 [debug]: Compiled SQL for node test.Passenger_dbt.not_null_stg_passengers_passenger_id.01a6cf89ee at target\compiled\Passenger_dbt\target\generic_tests\not_null_stg_passengers_passenger_id.sql
+13:35:05.267252 [debug]: Compiled SQL for node test.Passenger_dbt.not_null_int_passengers_booking_id.8ebc5d754c at target\compiled\Passenger_dbt\target\generic_tests\not_null_int_passengers_booking_id.sql
+13:35:05.267800 [debug]: Finished rendering [  0.01s] test dbt_test__audit.not_null_stg_passengers_passenger_id [success]
+13:35:05.267921 [debug]: Started analyzing test dbt_test__audit.not_null_stg_passengers_passenger_id
+13:35:05.267965 [debug]: Finished rendering [  0.01s] test dbt_test__audit.not_null_int_passengers_booking_id [success]
+13:35:05.268127 [debug]: Started analyzing test dbt_test__audit.not_null_int_passengers_booking_id
+13:35:05.272045 [debug]: Finished analyzing [  0.01s] test dbt_test__audit.not_null_stg_passengers_email_id [success]
+13:35:05.272414 [debug]: Compiled SQL for node test.Passenger_dbt.not_null_stg_passengers_booking_id.4dea3e3ae6 at target\compiled\Passenger_dbt\target\generic_tests\not_null_stg_passengers_booking_id.sql
+13:35:05.272320 [info ]:  Succeeded test  not_null_stg_passengers_email_id (tests/schema.yml:29:13) [6 of 20 in 0.01s]
+13:35:05.273317 [debug]: Finished analyzing [  0.01s] test dbt_test__audit.not_null_stg_passengers_passenger_id [success]
+13:35:05.273478 [info ]:  Succeeded test  not_null_stg_passengers_passenger_id (tests/schema.yml:17:13) [5 of 20 in 0.02s]
+13:35:05.274334 [debug]: Finished analyzing [  0.01s] test dbt_test__audit.not_null_int_passengers_booking_id [success]
+13:35:05.274560 [info ]:  Succeeded test  not_null_int_passengers_booking_id (tests/schema.yml:60:13) [8 of 20 in 0.02s]
+13:35:05.275213 [debug]: Finished rendering [  0.02s] test dbt_test__audit.not_null_stg_passengers_booking_id [success]
+13:35:05.275387 [debug]: Started analyzing test dbt_test__audit.not_null_stg_passengers_booking_id
+13:35:05.275586 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_stg_passengers_booking_id [success]
+13:35:05.275660 [info ]:  Succeeded test  not_null_stg_passengers_booking_id (tests/schema.yml:13:13) [7 of 20 in 0.02s]
+13:35:05.275991 [debug]: Finished analyzing [  0.01s] test dbt_test__audit.unique_int_passengers_booking_id [success]
+13:35:05.276042 [info ]:  Succeeded test  unique_int_passengers_booking_id (tests/schema.yml:61:13) [1 of 20 in 0.02s]
+13:35:05.277562 [debug]: Compiled SQL for node test.Passenger_dbt.not_null_stg_passengers_ticket_price.d2d0839b54 at target\compiled\Passenger_dbt\target\generic_tests\not_null_stg_passengers_ticket_price.sql
+13:35:05.277663 [debug]: Finished rendering [  0.02s] test dbt_test__audit.not_null_stg_passengers_ticket_price [success]
+13:35:05.277755 [debug]: Started analyzing test dbt_test__audit.not_null_stg_passengers_ticket_price
+13:35:05.277888 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_stg_passengers_ticket_price [success]
+13:35:05.278197 [debug]: Compiled SQL for node test.Passenger_dbt.not_null_stg_passengers_passenger_name.042f514cc0 at target\compiled\Passenger_dbt\target\generic_tests\not_null_stg_passengers_passenger_name.sql
+13:35:05.277948 [info ]:  Succeeded test  not_null_stg_passengers_ticket_price (tests/schema.yml:33:13) [3 of 20 in 0.02s]
+13:35:05.278519 [debug]: Finished rendering [  0.02s] test dbt_test__audit.not_null_stg_passengers_passenger_name [success]
+13:35:05.278621 [debug]: Started analyzing test dbt_test__audit.not_null_stg_passengers_passenger_name
+13:35:05.278770 [debug]: Compiled SQL for node test.Passenger_dbt.not_null_int_passenger_history_is_current.867a89644d at target\compiled\Passenger_dbt\target\generic_tests\not_null_int_passenger_history_is_current.sql
+13:35:05.278776 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_stg_passengers_passenger_name [success]
+13:35:05.279181 [debug]: Compiled SQL for node test.Passenger_dbt.not_null_int_passenger_history_valid_from.a13f1344c0 at target\compiled\Passenger_dbt\target\generic_tests\not_null_int_passenger_history_valid_from.sql
+13:35:05.278823 [info ]:  Succeeded test  not_null_stg_passengers_passenger_name (tests/schema.yml:25:13) [4 of 20 in 0.02s]
+13:35:05.279285 [debug]: Finished rendering [  0.02s] test dbt_test__audit.not_null_int_passenger_history_is_current [success]
+13:35:05.279437 [debug]: Started analyzing test dbt_test__audit.not_null_int_passenger_history_is_current
+13:35:05.279470 [debug]: Finished rendering [  0.02s] test dbt_test__audit.not_null_int_passenger_history_valid_from [success]
+13:35:05.279625 [debug]: Started analyzing test dbt_test__audit.not_null_int_passenger_history_valid_from
+13:35:05.279672 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_int_passenger_history_is_current [success]
+13:35:05.279735 [info ]:  Succeeded test  not_null_int_passenger_history_is_current (tests/schema.yml:77:13) [10 of 20 in 0.02s]
+13:35:05.279978 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_int_passenger_history_valid_from [success]
+13:35:05.280031 [info ]:  Succeeded test  not_null_int_passenger_history_valid_from (tests/schema.yml:73:13) [9 of 20 in 0.02s]
+13:35:05.281818 [debug]: Compiled SQL for node test.Passenger_dbt.accepted_values_stg_passengers_payment_status__SUCCESS__FAILED__PENDING__REFUNDED.3c142d23be at target\compiled\Passenger_dbt\target\generic_tests\accepted_values_stg_passengers_0df2f4065098cd0614126c2d036d4b5b.sql
+13:35:05.281970 [debug]: Finished rendering [  0.03s] test dbt_test__audit.accepted_values_stg_passengers_payment_status__SUCCESS__FAILED__PENDING__REFUNDED [success]
+13:35:05.282088 [debug]: Started analyzing test dbt_test__audit.accepted_values_stg_passengers_payment_status__SUCCESS__FAILED__PENDING__REFUNDED
+13:35:05.283088 [debug]: Finished analyzing [  0.02s] model PASSENGER_SILVER.int_passenger_history [success]
+13:35:05.283200 [info ]:  Succeeded model PASSENGER_SILVER.int_passenger_history (table) [15 of 20 in 0.03s]
+13:35:05.283663 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.accepted_values_stg_passengers_payment_status__SUCCESS__FAILED__PENDING__REFUNDED [success]
+13:35:05.283733 [info ]:  Succeeded test  accepted_values_stg_passengers_payment_status__SUCCESS__FAILED__PENDING__REFUNDED (tests/schema.yml:46:13) [12 of 20 in 0.03s]
+13:35:05.286245 [debug]: Compiled SQL for node snapshot.Passenger_dbt.passenger_snapshot at target\compiled\Passenger_dbt\snapshots\passenger_snapshot.sql\passenger_snapshot.sql
+13:35:05.286355 [debug]: Compiled SQL for node test.Passenger_dbt.not_null_int_passenger_history_booking_id.86a799ccf5 at target\compiled\Passenger_dbt\target\generic_tests\not_null_int_passenger_history_booking_id.sql
+13:35:05.286348 [debug]: Compiled SQL for node model.Passenger_dbt.fact_booking_revenue at target\compiled\Passenger_dbt\models\marts\fact_booking_revenue.sql
+13:35:05.286393 [debug]: Compiled SQL for node test.Passenger_dbt.accepted_values_stg_passengers_booking_status__COMPLETED__CANCELLED__PENDING.e0da1e7863 at target\compiled\Passenger_dbt\target\generic_tests\accepted_values_stg_passengers_f87c3668137960d1cc163748442007fd.sql
+13:35:05.286412 [debug]: Finished rendering [  0.03s] snapshot PASSENGER_SNAPSHOTS.passenger_snapshot [success]
+13:35:05.286591 [debug]: Started analyzing snapshot PASSENGER_SNAPSHOTS.passenger_snapshot
+13:35:05.286615 [debug]: Finished rendering [  0.03s] test dbt_test__audit.accepted_values_stg_passengers_booking_status__COMPLETED__CANCELLED__PENDING [success]
+13:35:05.286709 [debug]: Started analyzing test dbt_test__audit.accepted_values_stg_passengers_booking_status__COMPLETED__CANCELLED__PENDING
+13:35:05.286730 [debug]: Finished rendering [  0.03s] test dbt_test__audit.not_null_int_passenger_history_booking_id [success]
+13:35:05.286877 [debug]: Started analyzing test dbt_test__audit.not_null_int_passenger_history_booking_id
+13:35:05.286928 [debug]: Finished rendering [  0.03s] model PASSENGER_GOLD.fact_booking_revenue [success]
+13:35:05.287057 [debug]: Started analyzing model PASSENGER_GOLD.fact_booking_revenue
+13:35:05.287091 [debug]: Finished analyzing [  0.00s] snapshot PASSENGER_SNAPSHOTS.passenger_snapshot [success]
+13:35:05.287176 [info ]:  Succeeded snapshot PASSENGER_SNAPSHOTS.passenger_snapshot (snapshot) [14 of 20 in 0.03s]
+13:35:05.287532 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_int_passenger_history_booking_id [success]
+13:35:05.287604 [info ]:  Succeeded test  not_null_int_passenger_history_booking_id (tests/schema.yml:69:13) [11 of 20 in 0.03s]
+13:35:05.287926 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.accepted_values_stg_passengers_booking_status__COMPLETED__CANCELLED__PENDING [success]
+13:35:05.288117 [info ]:  Succeeded test  accepted_values_stg_passengers_booking_status__COMPLETED__CANCELLED__PENDING (tests/schema.yml:37:13) [13 of 20 in 0.03s]
+13:35:05.289777 [debug]: Compiled SQL for node test.Passenger_dbt.not_null_stg_passengers_trip_id.6f720d984f at target\compiled\Passenger_dbt\target\generic_tests\not_null_stg_passengers_trip_id.sql
+13:35:05.289967 [debug]: Finished rendering [  0.03s] test dbt_test__audit.not_null_stg_passengers_trip_id [success]
+13:35:05.290120 [debug]: Started analyzing test dbt_test__audit.not_null_stg_passengers_trip_id
+13:35:05.290533 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_stg_passengers_trip_id [success]
+13:35:05.290671 [info ]:  Succeeded test  not_null_stg_passengers_trip_id (tests/schema.yml:21:13) [2 of 20 in 0.03s]
+13:35:05.291291 [debug]: Finished analyzing [  0.00s] model PASSENGER_GOLD.fact_booking_revenue [success]
+13:35:05.291415 [info ]:  Succeeded model PASSENGER_GOLD.fact_booking_revenue (table) [16 of 20 in 0.03s]
+13:35:05.294969 [debug]: Compiled SQL for node model.Passenger_dbt.int_passengers at target\compiled\Passenger_dbt\models\intermediate\int_passengers.sql
+13:35:05.294969 [debug]: Compiled SQL for node model.Passenger_dbt.dim_passengers at target\compiled\Passenger_dbt\models\marts\dim_passengers.sql
+13:35:05.294970 [debug]: Compiled SQL for node model.Passenger_dbt.stg_passengers at target\compiled\Passenger_dbt\models\staging\stg_passengers.sql
+13:35:05.295062 [debug]: Compiled SQL for node model.Passenger_dbt.dim_bookings at target\compiled\Passenger_dbt\models\marts\dim_bookings.sql
+13:35:05.295110 [debug]: Finished rendering [  0.04s] model PASSENGER_GOLD.dim_passengers [success]
+13:35:05.295228 [debug]: Started analyzing model PASSENGER_GOLD.dim_passengers
+13:35:05.295254 [debug]: Finished rendering [  0.04s] model PASSENGER_SILVER.int_passengers [success]
+13:35:05.295335 [debug]: Started analyzing model PASSENGER_SILVER.int_passengers
+13:35:05.295355 [debug]: Finished rendering [  0.04s] model PASSENGER_SILVER.stg_passengers [success]
+13:35:05.295446 [debug]: Started analyzing model PASSENGER_SILVER.stg_passengers
+13:35:05.295469 [debug]: Finished rendering [  0.04s] model PASSENGER_GOLD.dim_bookings [success]
+13:35:05.295517 [info ]: Finished rendering [  0.04s] (20 nodes, 0 skipped, 0 errors)
+13:35:05.295829 [debug]: Started analyzing model PASSENGER_GOLD.dim_bookings
+13:35:05.295983 [debug]: Finished analyzing [  0.00s] model PASSENGER_GOLD.dim_bookings [success]
+13:35:05.296060 [info ]:  Succeeded model PASSENGER_GOLD.dim_bookings (table) [18 of 20 in 0.04s]
+13:35:05.298035 [debug]: Finished analyzing [  0.00s] model PASSENGER_GOLD.dim_passengers [success]
+13:35:05.298141 [info ]:  Succeeded model PASSENGER_GOLD.dim_passengers (table) [17 of 20 in 0.04s]
+13:35:05.307184 [debug]: Finished analyzing [  0.01s] model PASSENGER_SILVER.int_passengers [success]
+13:35:05.307437 [info ]:  Succeeded model PASSENGER_SILVER.int_passengers (incremental) [19 of 20 in 0.05s]
+13:35:05.317350 [debug]: Finished analyzing [  0.02s] model PASSENGER_SILVER.stg_passengers [success]
+13:35:05.317461 [info ]: Finished analyzing [  0.05s] (20 nodes, 0 skipped, 0 errors)
+13:35:05.317739 [info ]:  Succeeded model PASSENGER_SILVER.stg_passengers (table) [20 of 20 in 0.06s]
+13:35:05.481946 [info ]: New version available 2.0.20 (run `winget install --id dbtLabs.dbt --exact --version 2.0.20`)
+13:35:05.696284 [debug]: DuckDB driver resolved: duckdb_extended 0.21.0.dev+dbt0.0.32
+13:35:07.349016 [info ]: Generated C:\Users\10364841\BUS_BOOKING_DBT\Passenger_dbt\target (reading info_schema/v1/) — no column lineage; rerun with `--static-analysis strict` to include it
+13:35:07.349357 [info ]: Host the contents of C:\Users\10364841\BUS_BOOKING_DBT\Passenger_dbt\target on any static file server. Note that this publishes everything else in the target directory too, including compiled SQL and any stored test failures.
+13:35:07.513233 [info ]: 
+==================== Execution Summary =====================
+Finished 'docs' successfully for target 'dev' [9.8s]
+==================== 2026-12-21T13:35:14.704118Z | 01a298d0-4109-7752-b868-63016ed0af80 ====================
+13:35:14.868260 [debug]: DuckDB driver resolved: duckdb_extended 0.21.0.dev+dbt0.0.32
+13:35:16.448748 [info ]: started
+==================== 2026-12-21T13:37:16.988662Z | 01a298d2-1eb7-7540-9273-a0d4434f992a ====================
+13:37:16.988789 [info ]: dbt 2.0.13
+13:37:16.989180 [info ]: Started loading project
+13:37:17.000048 [info ]: Loading profiles.yml
+13:37:17.001712 [info ]: Finished loading project [  0.01s]
+13:37:17.001954 [info ]: Started debugging
+13:37:17.002044 [info ]: Debugging profile: dev
+13:37:17.002146 [info ]: Debugging dbt version: 2.0.13
+13:37:17.002246 [info ]: Debugging platform: windows x86_64 (windows)
+13:37:17.002372 [info ]: Debugging adapter type: snowflake (remote)
+13:37:17.123032 [info ]: Debugging dependencies:
+  git: OK
+13:37:17.123408 [info ]: Debugging connection:
+  "account": "XK75766.ap-southeast-5.aws",
+  "user": "BALACHANDHARSRIRAM",
+  "database": "BUS_BOOKING_DB",
+  "warehouse": "BUS_BOOKING_WH",
+  "schema": "PASSENGER_DBT_DEV",
+  "role": "ACCOUNTADMIN"
+13:37:17.124129 [debug]: Snowflake driver resolved: snowflake 0.21.0.dev+dbt0.21.21
+13:37:18.866726 [debug]: borrow_tlocal_connection() took 1.742631s
+13:37:18.873573 [debug]: create_debug_span(...).entered() took 1.1618ms
+13:37:18.960001 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 85.2525ms
+13:37:18.960207 [debug]: reader.schema() took 172.6µs
+13:37:18.964855 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 91.2518ms
+13:37:18.965036 [debug]: concat_batches + normalize_result_column_names took 162.8µs
+13:37:18.965421 [debug]: record_current_span_status_from_attrs took 370.3µs
+13:37:18.965553 [debug]: Query executed on node unknown:
+select 1 as id
+13:37:18.965579 [debug]: drop(query_span_guard) (span exit/export) took 147.8µs
+13:37:18.966982 [debug]: adapter.execute() (full call, incl. adbc_execute_with_options) took 100.1976ms
+13:37:18.967504 [info ]: Debugging connection test: OK (1.8s)
+13:37:18.968226 [info ]: Debugged All checks passed!
+13:37:18.968465 [info ]: Finished debugging [  1.97s]
+13:37:18.969241 [info ]: New version available 2.0.20 (run `winget install --id dbtLabs.dbt --exact --version 2.0.20`)
+13:37:19.674788 [info ]: 
+==================== Execution Summary =====================
+Finished 'debug' successfully for target 'dev' [2.7s]
+13:47:59.359243 [info ]: shutdown signal received; draining in-flight requests
+13:47:59.644280 [info ]: 
+==================== Execution Summary =====================
+Finished 'docs' successfully [12m 45s]

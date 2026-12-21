@@ -4,3 +4,4 @@
     UPPER(TRIM({{ column_name }}))
 
 {% endmacro %}
+

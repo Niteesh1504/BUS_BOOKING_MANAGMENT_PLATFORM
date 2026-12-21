@@ -47,8 +47,8 @@
         },
         "stop": {
           "line": 12,
-          "col": 78,
-          "index": 211
+          "col": 58,
+          "index": 191
         }
       }
     },
@@ -69,12 +69,12 @@
         "start": {
           "line": 14,
           "col": 15,
-          "index": 231
+          "index": 211
         },
         "stop": {
           "line": 14,
-          "col": 75,
-          "index": 291
+          "col": 55,
+          "index": 251
         }
       }
     }

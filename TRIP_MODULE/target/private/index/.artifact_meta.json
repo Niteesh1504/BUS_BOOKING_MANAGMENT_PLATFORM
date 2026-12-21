@@ -1,0 +1,20 @@
+{
+  "target_dir": "C:\\Users\\10364835\\dbt_projects\\BUS_BOOKING_DBT_PROJECT\\TRIP_MODULE\\target",
+  "fingerprints": {
+    "manifest.json": {
+      "size": 610318,
+      "modified_secs": 1797859235
+    },
+    "semantic_manifest.json": {
+      "size": 234,
+      "modified_secs": 1797858874
+    },
+    "run_results.json": {
+      "size": 346,
+      "modified_secs": 1797859235
+    }
+  },
+  "write_source": "DirectWrite",
+  "context_dir": null,
+  "context_fingerprints": {}
+}

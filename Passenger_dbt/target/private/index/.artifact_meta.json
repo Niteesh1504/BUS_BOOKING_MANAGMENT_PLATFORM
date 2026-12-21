@@ -1,17 +1,17 @@
 {
-  "target_dir": "C:\\Users\\10364830\\OneDrive - NTT DATA, Inc\\Documents\\Passenger_dbt\\target",
+  "target_dir": "C:\\Users\\10364841\\BUS_BOOKING_DBT\\Passenger_dbt\\target",
   "fingerprints": {
     "run_results.json": {
-      "size": 24006,
-      "modified_secs": 1797780069
-    },
-    "manifest.json": {
-      "size": 656211,
-      "modified_secs": 1797780069
+      "size": 404,
+      "modified_secs": 1797860105
     },
     "semantic_manifest.json": {
       "size": 234,
-      "modified_secs": 1797780061
+      "modified_secs": 1797860098
+    },
+    "manifest.json": {
+      "size": 656211,
+      "modified_secs": 1797860105
     }
   },
   "write_source": "DirectWrite",

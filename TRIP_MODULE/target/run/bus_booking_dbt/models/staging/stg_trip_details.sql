@@ -1,0 +1,94 @@
+
+  create or replace   view BUS_BOOKING_DB.TRIP_SILVER.stg_trip_details
+  
+  
+  
+  
+  as (
+    
+
+WITH SOURCE_DATA AS (
+
+    SELECT *
+    FROM BUS_BOOKING_DB.TRIP_BRONZE.TRIP_DETAILS_CLEAN
+
+),
+
+STANDARDIZED AS (
+
+    SELECT
+        TRIM(TRIP_ID) AS TRIP_ID,
+        TRIM(BUS_ID) AS BUS_ID,
+        TRIM(ROUTE_ID) AS ROUTE_ID,
+
+        
+
+    UPPER(TRIM(SOURCE_CITY))
+
+ AS SOURCE_CITY,
+        
+
+    UPPER(TRIM(DESTINATION_CITY))
+
+ AS DESTINATION_CITY,
+
+        DISTANCE_KM,
+        SCHEDULED_DEPARTURE,
+        SCHEDULED_ARRIVAL,
+
+        ACTUAL_DEPARTURE,
+        ACTUAL_ARRIVAL,
+
+        
+
+    UPPER(TRIM(TRIP_STATUS))
+
+ AS TRIP_STATUS,
+
+        UPDATED_AT,
+
+        SOURCE_BATCH,
+        SOURCE_FILE_NAME,
+        SOURCE_ROW_NUMBER,
+        LOAD_TIMESTAMP,
+        SOURCE_SYSTEM
+
+    FROM SOURCE_DATA
+
+),
+
+DEDUPLICATED AS (
+
+    SELECT *
+
+    FROM STANDARDIZED
+
+    QUALIFY ROW_NUMBER() OVER (
+
+        PARTITION BY
+            TRIP_ID,
+            BUS_ID,
+            ROUTE_ID,
+            SOURCE_CITY,
+            DESTINATION_CITY,
+            DISTANCE_KM,
+            SCHEDULED_DEPARTURE,
+            SCHEDULED_ARRIVAL,
+            ACTUAL_DEPARTURE,
+            ACTUAL_ARRIVAL,
+            TRIP_STATUS,
+            UPDATED_AT
+
+        ORDER BY
+            LOAD_TIMESTAMP DESC,
+            SOURCE_FILE_NAME DESC,
+            SOURCE_ROW_NUMBER DESC
+
+    ) = 1
+
+)
+
+SELECT *
+FROM DEDUPLICATED
+  );
+

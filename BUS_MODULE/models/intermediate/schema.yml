@@ -1,0 +1,63 @@
+version: 2
+
+models:
+
+  - name: dim_bus_details
+    description: SCD Type 2 dimension containing bus history
+
+    columns:
+      - name: BUS_KEY
+        data_tests:
+          - unique
+          - not_null
+
+      - name: BUS_ID
+        data_tests:
+          - not_null
+
+      - name: BUS_STATUS
+        data_tests:
+          - accepted_values:
+              arguments:
+                values:
+                  - ACTIVE
+                  - UNDER MAINTENANCE
+
+      - name: IS_CURRENT
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['Y', 'N']
+
+  - name: fact_bus_operations
+    description: Fact table containing current bus operational metrics
+
+    columns:
+      - name: BUS_KEY
+        data_tests:
+          - unique
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_bus_details')
+                field: BUS_KEY
+
+      - name: BUS_ID
+        data_tests:
+          - not_null
+
+      - name: SEATING_CAPACITY
+        data_tests:
+          - not_null
+
+      - name: ACTIVE_BUS_FLAG
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [0, 1]
+
+      - name: MAINTENANCE_BUS_FLAG
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [0, 1]

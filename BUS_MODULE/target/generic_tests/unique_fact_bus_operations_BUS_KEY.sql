@@ -1,0 +1,1 @@
+{{ test_unique(column_name="BUS_KEY", model=get_where_subquery(ref('fact_bus_operations'))) }}

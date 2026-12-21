@@ -1,0 +1,15 @@
+version: 2
+
+sources:
+  - name: trip_bronze
+    database: BUS_BOOKING_DB
+    schema: TRIP_BRONZE
+
+    tables:
+      - name: TRIP_DETAILS_CLEAN
+        description: Validated trip details records from Snowflake Bronze
+
+        columns:
+          - name: TRIP_ID
+            data_tests:
+              - not_null

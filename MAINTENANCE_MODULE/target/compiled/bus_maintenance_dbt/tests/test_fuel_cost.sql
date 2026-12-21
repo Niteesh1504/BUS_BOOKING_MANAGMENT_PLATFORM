@@ -1,0 +1,3 @@
+SELECT *
+FROM BUS_BOOKING_DB.MAINTENANCE_DBT_DEV.int_maintenance
+WHERE fuel_cost < 0

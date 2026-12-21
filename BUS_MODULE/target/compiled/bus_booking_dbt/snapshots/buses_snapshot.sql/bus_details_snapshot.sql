@@ -1,0 +1,14 @@
+
+
+
+
+SELECT
+    BUS_ID,
+    BUS_NUMBER,
+    BUS_TYPE,
+    SEATING_CAPACITY,
+    OPERATOR_NAME,
+    BUS_STATUS
+
+FROM BUS_BOOKING_DB.BUS_SILVER.int_bus_details
+

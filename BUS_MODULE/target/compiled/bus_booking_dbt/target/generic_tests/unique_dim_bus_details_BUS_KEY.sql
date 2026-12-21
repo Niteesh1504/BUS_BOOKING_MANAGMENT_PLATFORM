@@ -1,0 +1,14 @@
+
+    
+    
+
+select
+    BUS_KEY as unique_field,
+    count(*) as n_records
+
+from BUS_BOOKING_DB.BUS_GOLD.dim_bus_details
+where BUS_KEY is not null
+group by BUS_KEY
+having count(*) > 1
+
+

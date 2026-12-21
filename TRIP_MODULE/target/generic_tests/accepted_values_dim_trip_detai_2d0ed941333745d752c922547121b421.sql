@@ -1,0 +1,1 @@
+{{ test_accepted_values(column_name="TRIP_STATUS", model=get_where_subquery(ref('dim_trip_details')), values=["SCHEDULED","IN PROGRESS","COMPLETED","CANCELLED"]) }}

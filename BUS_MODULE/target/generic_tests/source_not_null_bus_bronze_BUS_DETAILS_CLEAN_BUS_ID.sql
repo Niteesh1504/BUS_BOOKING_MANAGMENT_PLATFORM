@@ -1,0 +1,1 @@
+{{ test_not_null(column_name="BUS_ID", model=get_where_subquery(source('bus_bronze', 'BUS_DETAILS_CLEAN'))) }}

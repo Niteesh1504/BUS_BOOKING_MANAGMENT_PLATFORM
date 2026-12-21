@@ -1,0 +1,1 @@
+{{ test_accepted_values(column_name="MAINTENANCE_BUS_FLAG", model=get_where_subquery(ref('fact_bus_operations')), values=[0,1]) }}

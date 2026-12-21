@@ -1,0 +1,33 @@
+version: 2
+
+models:
+
+  - name: dim_trip_details
+    description: SCD Type 2 dimension containing trip history
+
+    columns:
+      - name: TRIP_KEY
+        data_tests:
+          - unique
+          - not_null
+
+      - name: TRIP_ID
+        data_tests:
+          - not_null
+
+      - name: TRIP_STATUS
+        data_tests:
+          - accepted_values:
+              arguments:
+                values:
+                  - SCHEDULED
+                  - IN PROGRESS
+                  - COMPLETED
+                  - CANCELLED
+
+      - name: IS_CURRENT
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['Y', 'N']
+

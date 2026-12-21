@@ -1,0 +1,14 @@
+version: 2
+
+sources:
+  - name: bus_bronze
+    database: BUS_BOOKING_DB
+    schema: BUS_BRONZE
+
+    tables:
+      - name: BUS_DETAILS_CLEAN
+        description: Validated bus details records from Snowflake Bronze
+        columns:
+          - name: BUS_ID
+            data_tests:
+              - not_null

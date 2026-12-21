@@ -1,0 +1,4 @@
+SELECT *
+FROM {{ ref('dim_bus_details') }}
+WHERE SEATING_CAPACITY IS NULL
+   OR SEATING_CAPACITY <= 0

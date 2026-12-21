@@ -1,0 +1,64 @@
+{{ config(
+    materialized='table'
+) }}
+
+WITH STANDARDIZED_DATA AS (
+
+    SELECT *
+    FROM {{ ref('stg_bus_details') }}
+
+),
+
+DEDUPLICATED AS (
+
+    SELECT *
+    FROM STANDARDIZED_DATA
+
+    QUALIFY ROW_NUMBER() OVER (
+        PARTITION BY BUS_ID, LOAD_TIMESTAMP
+        ORDER BY SOURCE_FILE_NAME DESC, SOURCE_ROW_NUMBER DESC
+    ) = 1
+
+),
+
+BUS_HISTORY AS (
+
+    SELECT
+        BUS_ID,
+        BUS_NUMBER,
+        BUS_TYPE,
+        SEATING_CAPACITY,
+        OPERATOR_NAME,
+        BUS_STATUS,
+
+        LOAD_TIMESTAMP AS VALID_FROM,
+
+        LEAD(LOAD_TIMESTAMP) OVER (
+            PARTITION BY BUS_ID
+            ORDER BY LOAD_TIMESTAMP
+        ) AS VALID_TO
+
+    FROM DEDUPLICATED
+
+)
+
+SELECT
+    ROW_NUMBER() OVER (
+        ORDER BY BUS_ID, VALID_FROM
+    ) AS BUS_KEY,
+
+    BUS_ID,
+    BUS_NUMBER,
+    BUS_TYPE,
+    SEATING_CAPACITY,
+    OPERATOR_NAME,
+    BUS_STATUS,
+    VALID_FROM,
+    VALID_TO,
+
+    CASE
+        WHEN VALID_TO IS NULL THEN 'Y'
+        ELSE 'N'
+    END AS IS_CURRENT
+
+FROM BUS_HISTORY

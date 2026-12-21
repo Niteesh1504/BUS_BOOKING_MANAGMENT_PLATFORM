@@ -1,0 +1,32 @@
+name: bus_booking_dbt
+version: '1.0.0'
+config-version: 2
+
+profile: bus_booking_project_profile
+
+model-paths: ["models"]
+snapshot-paths: ["snapshots"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  bus_booking_dbt:
+    staging:
+      +materialized: view
+      +schema: BUS_SILVER
+
+    intermediate:
+      +materialized: incremental
+      +schema: BUS_SILVER
+
+    marts:
+      +materialized: table
+      +schema: BUS_GOLD
+
+snapshots:
+  bus_booking_dbt:
+    +target_schema: BUS_GOLD

@@ -4,7 +4,7 @@
 
 
 
-create or replace transient  table BUS_BOOKING_DB.MAINTENANCE_DBT_DEV_MAINTENANCE_GOLD.dim_date
+create or replace transient  table BUS_BOOKING_DB.MAINTENANCE_GOLD.dim_date
     
     
     

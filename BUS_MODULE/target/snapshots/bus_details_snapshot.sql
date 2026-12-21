@@ -1,0 +1,1 @@
+{{ snapshot_bus_details_snapshot() }}

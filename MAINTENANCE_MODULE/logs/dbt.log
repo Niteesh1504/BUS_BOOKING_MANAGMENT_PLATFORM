@@ -19634,3 +19634,1990 @@ where MAINTENANCE_COST is null
 Finished 'test' successfully for target 'dev' [2.2s]
 Processed: 8 tests
 Summary: 8 total | 8 success
+==================== 2026-12-21T13:14:12.451465Z | 01a298bc-fdb4-71c2-87e4-f079a64ef569 ====================
+13:14:12.451639 [info ]: dbt 2.0.13
+13:14:12.452051 [info ]: Started loading project
+13:14:12.462972 [info ]: Loading ~/.dbt/profiles.yml
+13:14:12.477091 [debug]:    Started loading packages
+13:14:12.486005 [debug]:     Loaded [  0.01s] packages
+13:14:12.486966 [info ]: Finished loading project [  0.03s]
+13:14:12.487903 [info ]: Started parsing (19 nodes)
+13:14:12.519689 [debug]:    Started building model nodes
+13:14:12.519698 [debug]:    Started building model nodes
+13:14:12.519540 [debug]: Finished parsing models/intermediate/schema.yml [  0.00s]
+13:14:12.519725 [debug]:   Finished [  0.00s] building model nodes
+13:14:12.519725 [debug]:   Finished [  0.00s] building model nodes
+13:14:12.520171 [debug]:    Started resolving data tests
+13:14:12.520211 [debug]:   Finished [  0.00s] resolving data tests
+13:14:12.520213 [debug]:    Started resolving data tests
+13:14:12.520234 [debug]:   Finished [  0.00s] resolving data tests
+13:14:12.520191 [debug]: Finished parsing models/schema.yml [  0.00s]
+13:14:12.520787 [debug]: Finished parsing models/staging/sources.yml [  0.00s]
+13:14:12.527888 [debug]: Finished parsing snapshots\maintenance_snapshot.sql [  0.00s]
+13:14:12.530945 [debug]: Finished parsing models/intermediate/int_maintenance.sql [  0.00s]
+13:14:12.531925 [debug]: Finished parsing models/intermediate/int_maintenance_history.sql [  0.00s]
+13:14:12.532726 [debug]: Finished parsing models/marts/dim_bus.sql [  0.00s]
+13:14:12.533464 [debug]: Finished parsing models/marts/dim_date.sql [  0.00s]
+13:14:12.534264 [debug]: Finished parsing models/marts/dim_fuel.sql [  0.00s]
+13:14:12.535075 [debug]: Finished parsing models/marts/dim_maintenance.sql [  0.00s]
+13:14:12.535945 [debug]: Finished parsing models/marts/fact_maintenance.sql [  0.00s]
+13:14:12.536842 [debug]: Finished parsing models/marts/kpi_datewise_maintenance.sql [  0.00s]
+13:14:12.537733 [debug]: Finished parsing models/marts/kpi_fuel_analysis.sql [  0.00s]
+13:14:12.538476 [debug]: Finished parsing models/marts/kpi_maintenance_cost.sql [  0.00s]
+13:14:12.539163 [debug]: Finished parsing models/marts/mart_maintenance_kpis.sql [  0.00s]
+13:14:12.540518 [debug]: Finished parsing models/staging/stg_maintenance.sql [  0.00s]
+13:14:12.545162 [info ]: Finished parsing [  0.06s] (19 nodes, 0 skipped, 0 errors)
+13:14:12.545672 [error]: [InvalidConfig (dbt1005)]: Found duplicate resource definitions for model named 'int_maintenance' in ['models/intermediate/schema.yml', 'models/schema.yml']
+  --> models/intermediate/schema.yml
+13:14:14.665922 [info ]: New version available 2.0.20 (run `winget install --id dbtLabs.dbt --exact --version 2.0.20`)
+13:14:19.083393 [info ]: 
+==================== Execution Summary =====================
+Finished 'run' with 1 error for target 'dev' [6.6s]
+==================== 2026-12-21T13:15:48.738221Z | 01a298be-75d4-75b0-af93-f8f40dfb36f3 ====================
+13:15:48.738399 [info ]: dbt 2.0.13
+13:15:48.738706 [info ]: Started loading project
+13:15:48.750385 [info ]: Loading ~/.dbt/profiles.yml
+13:15:48.762831 [debug]:    Started loading packages
+13:15:48.770344 [debug]:     Loaded [  0.01s] packages
+13:15:48.771308 [info ]: Finished loading project [  0.03s]
+13:15:48.772280 [info ]: Started parsing (18 nodes)
+13:15:48.805662 [debug]: Finished parsing models/intermediate/schema.yml [  0.00s]
+13:15:48.805938 [debug]:    Started building model nodes
+13:15:48.805949 [debug]:    Started building model nodes
+13:15:48.805969 [debug]:   Finished [  0.00s] building model nodes
+13:15:48.805969 [debug]:   Finished [  0.00s] building model nodes
+13:15:48.806347 [debug]: Finished parsing models/staging/sources.yml [  0.00s]
+13:15:48.806519 [debug]:    Started resolving data tests
+13:15:48.806545 [debug]:    Started resolving data tests
+13:15:48.806560 [debug]:   Finished [  0.00s] resolving data tests
+13:15:48.806568 [debug]:   Finished [  0.00s] resolving data tests
+13:15:48.811903 [debug]: Finished parsing snapshots\maintenance_snapshot.sql [  0.00s]
+13:15:48.815093 [debug]: Finished parsing models/intermediate/int_maintenance.sql [  0.00s]
+13:15:48.815891 [debug]: Finished parsing models/intermediate/int_maintenance_history.sql [  0.00s]
+13:15:48.816639 [debug]: Finished parsing models/marts/dim_bus.sql [  0.00s]
+13:15:48.817440 [debug]: Finished parsing models/marts/dim_date.sql [  0.00s]
+13:15:48.818135 [debug]: Finished parsing models/marts/dim_fuel.sql [  0.00s]
+13:15:48.818840 [debug]: Finished parsing models/marts/dim_maintenance.sql [  0.00s]
+13:15:48.819671 [debug]: Finished parsing models/marts/fact_maintenance.sql [  0.00s]
+13:15:48.820349 [debug]: Finished parsing models/marts/kpi_datewise_maintenance.sql [  0.00s]
+13:15:48.821077 [debug]: Finished parsing models/marts/kpi_fuel_analysis.sql [  0.00s]
+13:15:48.821808 [debug]: Finished parsing models/marts/kpi_maintenance_cost.sql [  0.00s]
+13:15:48.822553 [debug]: Finished parsing models/marts/mart_maintenance_kpis.sql [  0.00s]
+13:15:48.823401 [debug]: Finished parsing models/staging/stg_maintenance.sql [  0.00s]
+13:15:48.823624 [debug]:    Started building model nodes
+13:15:48.840405 [debug]:   Finished [  0.02s] building model nodes
+13:15:48.842075 [debug]:    Started resolving data tests
+13:15:48.842712 [debug]: Finished parsing tests/test_downtime_hours.sql [  0.00s]
+13:15:48.843354 [debug]: Finished parsing tests/test_fuel_cost.sql [  0.00s]
+13:15:48.843983 [debug]: Finished parsing tests/test_maintenance_cost.sql [  0.00s]
+13:15:48.845282 [debug]: Finished parsing target\generic_tests\source_not_null_bus_maintenanc_7aaa44d028b1b5c415b9a56b4ad6dd81.sql [  0.00s]
+13:15:48.846055 [debug]: Finished parsing target\generic_tests\not_null_int_maintenance_BUS_ID.sql [  0.00s]
+13:15:48.846950 [debug]: Finished parsing target\generic_tests\not_null_int_maintenance_FUEL_COST.sql [  0.00s]
+13:15:48.847747 [debug]: Finished parsing target\generic_tests\not_null_int_maintenance_MAINTENANCE_COST.sql [  0.00s]
+13:15:48.848575 [debug]: Finished parsing target\generic_tests\not_null_int_maintenance_MAINTENANCE_DATE.sql [  0.00s]
+13:15:48.849171 [debug]: Finished parsing target\generic_tests\unique_int_maintenance_MAINTENANCE_ID.sql [  0.00s]
+13:15:48.849812 [debug]: Finished parsing target\generic_tests\not_null_int_maintenance_MAINTENANCE_ID.sql [  0.00s]
+13:15:48.850452 [debug]: Finished parsing target\generic_tests\not_null_int_maintenance_UPDATED_AT.sql [  0.00s]
+13:15:48.854249 [debug]:   Finished [  0.01s] resolving data tests
+13:15:48.854955 [debug]:    Started typechecking macros
+13:15:48.938920 [debug]:   Finished [  0.08s] typechecking macros
+13:15:48.940337 [info ]: Finished parsing [  0.17s] (18 nodes, 0 skipped, 0 errors)
+13:15:48.984960 [info ]: Started scheduling
+13:15:48.985222 [info ]: Finished scheduling [  0.00s]
+13:15:48.988578 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "BUS_BOOKING_DB", schema: "MAINTENANCE_BRONZE", table: "MAINTENANCE_CLEAN" }) and interval: None
+13:15:48.989823 [info ]:    Started downloading referenced relations (1 items)
+13:15:48.990365 [debug]: Snowflake driver resolved: snowflake 0.21.0.dev+dbt0.21.21
+13:15:50.780635 [debug]:    Started downloading "BUS_BOOKING_DB"."MAINTENANCE_DBT_DEV"
+13:15:50.780826 [debug]: create_debug_span(...).entered() took 45µs
+13:15:50.924842 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 143.8631ms
+13:15:50.924871 [debug]: reader.schema() took 5µs
+13:15:50.925851 [debug]: batch-consume loop (for res in reader) took 965.1µs
+13:15:50.926759 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 145.9069ms
+13:15:50.926855 [debug]: concat_batches + normalize_result_column_names took 77.8µs
+13:15:50.926888 [debug]: record_current_span_status_from_attrs took 22.9µs
+13:15:50.926911 [debug]: Query executed on node unknown:
+SHOW OBJECTS IN SCHEMA "BUS_BOOKING_DB"."MAINTENANCE_DBT_DEV" LIMIT 10000
+13:15:50.926936 [debug]: drop(query_span_guard) (span exit/export) took 37.6µs
+13:15:50.927072 [debug]: Downloaded [  0.15s] "BUS_BOOKING_DB"."MAINTENANCE_DBT_DEV"
+13:15:50.927685 [info ]:   Finished [  1.94s] downloading referenced relations (1 items)
+13:15:50.931154 [info ]: Started building task graph
+13:15:50.931596 [info ]: Finished building task graph [  0.00s]
+13:15:50.946674 [debug]: create_debug_span(...).entered() took 31.7µs
+13:15:51.062708 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 115.8143ms
+13:15:51.062739 [debug]: reader.schema() took 800ns
+13:15:51.063655 [debug]: batch-consume loop (for res in reader) took 901.5µs
+13:15:51.064397 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 117.6743ms
+13:15:51.064431 [debug]: concat_batches + normalize_result_column_names took 20.4µs
+13:15:51.064438 [debug]: record_current_span_status_from_attrs took 2.8µs
+13:15:51.064445 [debug]: Query executed on node unknown:
+show terse schemas in database BUS_BOOKING_DB
+    limit 10000
+/* {"app": "dbt", "connection_name": "", "dbt_version": "2.0.0", "profile_name": "bus_booking_dbt_profile", "target_name": "dev"} */
+13:15:51.064469 [debug]: drop(query_span_guard) (span exit/export) took 28.9µs
+13:15:51.064962 [info ]: Started rendering (11 nodes)
+13:15:51.065145 [info ]: Started model MAINTENANCE_DBT_DEV.stg_maintenance
+13:15:51.065171 [debug]: Started rendering model MAINTENANCE_DBT_DEV.stg_maintenance
+13:15:51.069960 [debug]: Compiled SQL for node model.bus_maintenance_dbt.stg_maintenance at target\compiled\bus_maintenance_dbt\models\staging\stg_maintenance.sql
+13:15:51.070159 [debug]: Finished rendering [  0.00s] model MAINTENANCE_DBT_DEV.stg_maintenance [success]
+13:15:51.070427 [info ]: Started analyzing (11 nodes)
+13:15:51.070513 [debug]: Started analyzing model MAINTENANCE_DBT_DEV.stg_maintenance
+13:15:51.088454 [debug]: Finished analyzing [  0.02s] model MAINTENANCE_DBT_DEV.stg_maintenance [success]
+13:15:51.088593 [info ]: Started running (11 nodes)
+13:15:51.088673 [info ]: Started running model MAINTENANCE_DBT_DEV.stg_maintenance
+13:15:51.091973 [debug]: Writing runtime sql for node "model.bus_maintenance_dbt.stg_maintenance"
+13:15:51.094124 [debug]: create_debug_span(...).entered() took 15µs
+13:15:51.374762 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 280.5121ms
+13:15:51.374796 [debug]: reader.schema() took 700ns
+13:15:51.376543 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 282.3877ms
+13:15:51.376581 [debug]: concat_batches + normalize_result_column_names took 18.4µs
+13:15:51.376590 [debug]: record_current_span_status_from_attrs took 4.4µs
+13:15:51.376598 [debug]: Query executed on node model.bus_maintenance_dbt.stg_maintenance:
+create or replace   view BUS_BOOKING_DB.MAINTENANCE_DBT_DEV.stg_maintenance
+  
+  
+  
+  
+  as (
+    
+
+WITH SOURCE_DATA AS (
+
+    SELECT *
+    FROM BUS_BOOKING_DB.MAINTENANCE_BRONZE.MAINTENANCE_CLEAN
+
+),
+
+STANDARDIZED AS (
+
+    SELECT
+        TRIM(MAINTENANCE_ID) AS MAINTENANCE_ID,
+        TRIM(BUS_ID) AS BUS_ID,
+
+        MAINTENANCE_DATE,
+
+        
+
+    UPPER(TRIM(MAINTENANCE_TYPE))
+
+ AS MAINTENANCE_TYPE,
+
+        
+
+    UPPER(TRIM(BREAKDOWN_TYPE))
+
+ AS BREAKDOWN_TYPE,
+
+        MAINTENANCE_COST,
+        FUEL_LITERS,
+        FUEL_COST,
+        DOWNTIME_HOURS,
+
+        
+
+    UPPER(TRIM(MAINTENANCE_STATUS))
+
+ AS MAINTENANCE_STATUS,
+
+        ROUND(
+            (MAINTENANCE_COST + FUEL_COST), 2
+        ) AS TOTAL_OPERATIONAL_COST,
+
+        UPDATED_AT,
+        SOURCE_BATCH,
+        SOURCE_FILE_NAME,
+        SOURCE_ROW_NUMBER,
+        LOAD_TIMESTAMP,
+        SOURCE_SYSTEM
+
+    FROM SOURCE_DATA
+
+),
+
+DEDUPLICATED AS (
+
+    SELECT *
+
+    FROM STANDARDIZED
+
+    QUALIFY ROW_NUMBER() OVER (
+
+        PARTITION BY
+            MAINTENANCE_ID,
+            BUS_ID,
+            MAINTENANCE_DATE,
+            MAINTENANCE_TYPE,
+            BREAKDOWN_TYPE,
+            MAINTENANCE_COST,
+            FUEL_LITERS,
+            FUEL_COST,
+            DOWNTIME_HOURS,
+            MAINTENANCE_STATUS,
+            UPDATED_AT
+
+        ORDER BY
+            LOAD_TIMESTAMP DESC,
+            SOURCE_FILE_NAME DESC,
+            SOURCE_ROW_NUMBER DESC
+
+    ) = 1
+
+)
+
+SELECT *
+FROM DEDUPLICATED
+  )
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.bus_maintenance_dbt.stg_maintenance", "profile_name": "bus_booking_dbt_profile", "target_name": "dev"} */
+13:15:51.376623 [debug]: drop(query_span_guard) (span exit/export) took 29.4µs
+13:15:51.378659 [info ]: Finished running [  0.29s] model MAINTENANCE_DBT_DEV.stg_maintenance [success]
+13:15:51.379177 [info ]:  Succeeded model MAINTENANCE_DBT_DEV.stg_maintenance (view) [1 of 11 in 0.31s]
+13:15:51.379743 [info ]: Started model MAINTENANCE_DBT_DEV.int_maintenance
+13:15:51.379758 [debug]: Started rendering model MAINTENANCE_DBT_DEV.int_maintenance
+13:15:51.379786 [info ]: Started model MAINTENANCE_DBT_DEV.int_maintenance_history
+13:15:51.379793 [debug]: Started rendering model MAINTENANCE_DBT_DEV.int_maintenance_history
+13:15:51.386289 [debug]: Compiled SQL for node model.bus_maintenance_dbt.int_maintenance_history at target\compiled\bus_maintenance_dbt\models\intermediate\int_maintenance_history.sql
+13:15:51.386514 [debug]: Compiled SQL for node model.bus_maintenance_dbt.int_maintenance at target\compiled\bus_maintenance_dbt\models\intermediate\int_maintenance.sql
+13:15:51.386407 [debug]: Finished rendering [  0.01s] model MAINTENANCE_DBT_DEV.int_maintenance_history [success]
+13:15:51.386560 [debug]: Started analyzing model MAINTENANCE_DBT_DEV.int_maintenance_history
+13:15:51.386616 [debug]: Finished rendering [  0.01s] model MAINTENANCE_DBT_DEV.int_maintenance [success]
+13:15:51.386701 [debug]: Started analyzing model MAINTENANCE_DBT_DEV.int_maintenance
+13:15:51.392798 [debug]: Finished analyzing [  0.01s] model MAINTENANCE_DBT_DEV.int_maintenance_history [success]
+13:15:51.392976 [info ]: Started running model MAINTENANCE_DBT_DEV.int_maintenance_history
+13:15:51.393446 [debug]: Finished analyzing [  0.01s] model MAINTENANCE_DBT_DEV.int_maintenance [success]
+13:15:51.393542 [info ]: Started running model MAINTENANCE_DBT_DEV.int_maintenance
+13:15:51.395873 [debug]: Writing runtime sql for node "model.bus_maintenance_dbt.int_maintenance_history"
+13:15:51.396806 [debug]: create_debug_span(...).entered() took 21.4µs
+13:15:51.649558 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 252.5837ms
+13:15:51.649594 [debug]: reader.schema() took 600ns
+13:15:51.651222 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 254.3897ms
+13:15:51.651253 [debug]: concat_batches + normalize_result_column_names took 16.7µs
+13:15:51.651260 [debug]: record_current_span_status_from_attrs took 2.9µs
+13:15:51.651267 [debug]: Query executed on node model.bus_maintenance_dbt.int_maintenance:
+create or replace  temporary view BUS_BOOKING_DB.MAINTENANCE_DBT_DEV.int_maintenance__dbt_tmp
+  
+  
+  
+  
+  as (
+    
+
+WITH SOURCE_DATA AS (
+
+    SELECT *
+    FROM BUS_BOOKING_DB.MAINTENANCE_DBT_DEV.stg_maintenance
+
+),
+
+NEW_OR_CHANGED_RECORDS AS (
+
+    SELECT *
+    FROM SOURCE_DATA
+
+    
+
+    WHERE LOAD_TIMESTAMP > (
+        SELECT COALESCE(
+            MAX(LOAD_TIMESTAMP),
+            '1900-01-01'::TIMESTAMP_LTZ
+        )
+        FROM BUS_BOOKING_DB.MAINTENANCE_DBT_DEV.int_maintenance
+    )
+
+    
+
+),
+
+LATEST_MAINTENANCE AS (
+
+    SELECT *
+    FROM NEW_OR_CHANGED_RECORDS
+
+    QUALIFY ROW_NUMBER() OVER (
+        PARTITION BY MAINTENANCE_ID
+        ORDER BY
+            UPDATED_AT DESC,
+            LOAD_TIMESTAMP DESC,
+            SOURCE_ROW_NUMBER DESC
+    ) = 1
+
+)
+
+SELECT
+    MAINTENANCE_ID,
+    BUS_ID,
+    MAINTENANCE_DATE,
+    MAINTENANCE_TYPE,
+    BREAKDOWN_TYPE,
+    MAINTENANCE_COST,
+    FUEL_LITERS,
+    FUEL_COST,
+    DOWNTIME_HOURS,
+    MAINTENANCE_STATUS,
+    TOTAL_OPERATIONAL_COST,
+    UPDATED_AT,
+    SOURCE_BATCH,
+    SOURCE_FILE_NAME,
+    SOURCE_ROW_NUMBER,
+    LOAD_TIMESTAMP,
+    SOURCE_SYSTEM
+
+FROM LATEST_MAINTENANCE
+  )
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.bus_maintenance_dbt.int_maintenance", "profile_name": "bus_booking_dbt_profile", "target_name": "dev"} */
+13:15:51.651287 [debug]: drop(query_span_guard) (span exit/export) took 24.4µs
+13:15:51.652586 [debug]: create_debug_span(...).entered() took 16.2µs
+13:15:51.770687 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 118.018ms
+13:15:51.770716 [debug]: reader.schema() took 500ns
+13:15:51.771875 [debug]: batch-consume loop (for res in reader) took 1.1461ms
+13:15:51.772397 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 119.793ms
+13:15:51.772437 [debug]: concat_batches + normalize_result_column_names took 30.3µs
+13:15:51.772445 [debug]: record_current_span_status_from_attrs took 2.3µs
+13:15:51.772450 [debug]: Query executed on node model.bus_maintenance_dbt.int_maintenance:
+describe table BUS_BOOKING_DB.MAINTENANCE_DBT_DEV.int_maintenance__dbt_tmp
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.bus_maintenance_dbt.int_maintenance", "profile_name": "bus_booking_dbt_profile", "target_name": "dev"} */
+13:15:51.772467 [debug]: drop(query_span_guard) (span exit/export) took 19.2µs
+13:15:51.774083 [debug]: create_debug_span(...).entered() took 10.4µs
+13:15:51.957341 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 183.1998ms
+13:15:51.957366 [debug]: reader.schema() took 500ns
+13:15:51.958142 [debug]: batch-consume loop (for res in reader) took 762.3µs
+13:15:51.958713 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 184.6128ms
+13:15:51.958760 [debug]: concat_batches + normalize_result_column_names took 34.2µs
+13:15:51.958766 [debug]: record_current_span_status_from_attrs took 2.5µs
+13:15:51.958772 [debug]: Query executed on node model.bus_maintenance_dbt.int_maintenance:
+describe table BUS_BOOKING_DB.MAINTENANCE_DBT_DEV.int_maintenance
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.bus_maintenance_dbt.int_maintenance", "profile_name": "bus_booking_dbt_profile", "target_name": "dev"} */
+13:15:51.958790 [debug]: drop(query_span_guard) (span exit/export) took 21.4µs
+13:15:51.960484 [debug]: create_debug_span(...).entered() took 11.3µs
+13:15:52.067795 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 107.235ms
+13:15:52.067825 [debug]: reader.schema() took 500ns
+13:15:52.069001 [debug]: batch-consume loop (for res in reader) took 1.1612ms
+13:15:52.070259 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 109.7447ms
+13:15:52.070349 [debug]: concat_batches + normalize_result_column_names took 58.5µs
+13:15:52.070365 [debug]: record_current_span_status_from_attrs took 4.7µs
+13:15:52.070378 [debug]: Query executed on node model.bus_maintenance_dbt.int_maintenance:
+describe table BUS_BOOKING_DB.MAINTENANCE_DBT_DEV.int_maintenance__dbt_tmp
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.bus_maintenance_dbt.int_maintenance", "profile_name": "bus_booking_dbt_profile", "target_name": "dev"} */
+13:15:52.070420 [debug]: drop(query_span_guard) (span exit/export) took 46.4µs
+13:15:52.072209 [debug]: create_debug_span(...).entered() took 14.5µs
+13:15:52.181319 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 109.0097ms
+13:15:52.181387 [debug]: reader.schema() took 1.2µs
+13:15:52.182990 [debug]: batch-consume loop (for res in reader) took 1.569ms
+13:15:52.184042 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 111.7975ms
+13:15:52.184166 [debug]: concat_batches + normalize_result_column_names took 82.5µs
+13:15:52.184186 [debug]: record_current_span_status_from_attrs took 6.5µs
+13:15:52.184204 [debug]: Query executed on node model.bus_maintenance_dbt.int_maintenance:
+describe table "BUS_BOOKING_DB"."MAINTENANCE_DBT_DEV"."INT_MAINTENANCE"
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.bus_maintenance_dbt.int_maintenance", "profile_name": "bus_booking_dbt_profile", "target_name": "dev"} */
+13:15:52.184258 [debug]: drop(query_span_guard) (span exit/export) took 61.1µs
+13:15:52.185426 [debug]: 
+    In "BUS_BOOKING_DB"."MAINTENANCE_DBT_DEV"."INT_MAINTENANCE":
+        Schema changed: False
+        Source columns not in target: []
+        Target columns not in source: []
+        New column types: []
+  
+13:15:52.190343 [debug]: Writing runtime sql for node "model.bus_maintenance_dbt.int_maintenance"
+13:15:52.192584 [debug]: create_debug_span(...).entered() took 9.7µs
+13:15:52.317160 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 124.5088ms
+13:15:52.317204 [debug]: reader.schema() took 600ns
+13:15:52.320220 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 127.6104ms
+13:15:52.320256 [debug]: concat_batches + normalize_result_column_names took 13µs
+13:15:52.320266 [debug]: record_current_span_status_from_attrs took 3.5µs
+13:15:52.320275 [debug]: Query executed on node model.bus_maintenance_dbt.int_maintenance:
+-- back compat for old kwarg name
+  
+  begin
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.bus_maintenance_dbt.int_maintenance", "profile_name": "bus_booking_dbt_profile", "target_name": "dev"} */
+13:15:52.320303 [debug]: drop(query_span_guard) (span exit/export) took 32.1µs
+13:15:52.320477 [debug]: create_debug_span(...).entered() took 15.2µs
+13:15:53.264438 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 943.8823ms
+13:15:53.264479 [debug]: reader.schema() took 500ns
+13:15:53.265192 [debug]: batch-consume loop (for res in reader) took 700µs
+13:15:53.265945 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 945.4467ms
+13:15:53.265997 [debug]: concat_batches + normalize_result_column_names took 26.2µs
+13:15:53.266010 [debug]: record_current_span_status_from_attrs took 4.2µs
+13:15:53.266023 [debug]: Query executed on node model.bus_maintenance_dbt.int_maintenance:
+
+    
+        
+            
+            
+            
+            
+        
+    
+
+    
+
+    merge into BUS_BOOKING_DB.MAINTENANCE_DBT_DEV.int_maintenance as DBT_INTERNAL_DEST
+        using BUS_BOOKING_DB.MAINTENANCE_DBT_DEV.int_maintenance__dbt_tmp as DBT_INTERNAL_SOURCE
+        on ((DBT_INTERNAL_SOURCE.MAINTENANCE_ID = DBT_INTERNAL_DEST.MAINTENANCE_ID))
+
+    
+    when matched then update set
+        "MAINTENANCE_ID" = DBT_INTERNAL_SOURCE."MAINTENANCE_ID","BUS_ID" = DBT_INTERNAL_SOURCE."BUS_ID","MAINTENANCE_DATE" = DBT_INTERNAL_SOURCE."MAINTENANCE_DATE","MAINTENANCE_TYPE" = DBT_INTERNAL_SOURCE."MAINTENANCE_TYPE","BREAKDOWN_TYPE" = DBT_INTERNAL_SOURCE."BREAKDOWN_TYPE","MAINTENANCE_COST" = DBT_INTERNAL_SOURCE."MAINTENANCE_COST","FUEL_LITERS" = DBT_INTERNAL_SOURCE."FUEL_LITERS","FUEL_COST" = DBT_INTERNAL_SOURCE."FUEL_COST","DOWNTIME_HOURS" = DBT_INTERNAL_SOURCE."DOWNTIME_HOURS","MAINTENANCE_STATUS" = DBT_INTERNAL_SOURCE."MAINTENANCE_STATUS","TOTAL_OPERATIONAL_COST" = DBT_INTERNAL_SOURCE."TOTAL_OPERATIONAL_COST","UPDATED_AT" = DBT_INTERNAL_SOURCE."UPDATED_AT","SOURCE_BATCH" = DBT_INTERNAL_SOURCE."SOURCE_BATCH","SOURCE_FILE_NAME" = DBT_INTERNAL_SOURCE."SOURCE_FILE_NAME","SOURCE_ROW_NUMBER" = DBT_INTERNAL_SOURCE."SOURCE_ROW_NUMBER","LOAD_TIMESTAMP" = DBT_INTERNAL_SOURCE."LOAD_TIMESTAMP","SOURCE_SYSTEM" = DBT_INTERNAL_SOURCE."SOURCE_SYSTEM"
+    
+
+    when not matched then insert
+        ("MAINTENANCE_ID", "BUS_ID", "MAINTENANCE_DATE", "MAINTENANCE_TYPE", "BREAKDOWN_TYPE", "MAINTENANCE_COST", "FUEL_LITERS", "FUEL_COST", "DOWNTIME_HOURS", "MAINTENANCE_STATUS", "TOTAL_OPERATIONAL_COST", "UPDATED_AT", "SOURCE_BATCH", "SOURCE_FILE_NAME", "SOURCE_ROW_NUMBER", "LOAD_TIMESTAMP", "SOURCE_SYSTEM")
+    values
+        ("MAINTENANCE_ID", "BUS_ID", "MAINTENANCE_DATE", "MAINTENANCE_TYPE", "BREAKDOWN_TYPE", "MAINTENANCE_COST", "FUEL_LITERS", "FUEL_COST", "DOWNTIME_HOURS", "MAINTENANCE_STATUS", "TOTAL_OPERATIONAL_COST", "UPDATED_AT", "SOURCE_BATCH", "SOURCE_FILE_NAME", "SOURCE_ROW_NUMBER", "LOAD_TIMESTAMP", "SOURCE_SYSTEM")
+
+
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.bus_maintenance_dbt.int_maintenance", "profile_name": "bus_booking_dbt_profile", "target_name": "dev"} */
+13:15:53.266070 [debug]: drop(query_span_guard) (span exit/export) took 52.6µs
+13:15:53.266267 [debug]: create_debug_span(...).entered() took 13.9µs
+13:15:53.418891 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 152.4659ms
+13:15:53.418958 [debug]: reader.schema() took 1.2µs
+13:15:53.422496 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 156.2042ms
+13:15:53.422521 [debug]: concat_batches + normalize_result_column_names took 10.2µs
+13:15:53.422530 [debug]: record_current_span_status_from_attrs took 3.5µs
+13:15:53.422536 [debug]: Query executed on node model.bus_maintenance_dbt.int_maintenance:
+
+    commit
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.bus_maintenance_dbt.int_maintenance", "profile_name": "bus_booking_dbt_profile", "target_name": "dev"} */
+13:15:53.422558 [debug]: drop(query_span_guard) (span exit/export) took 25µs
+13:15:53.423435 [debug]: Applying DROP to: BUS_BOOKING_DB.MAINTENANCE_DBT_DEV.int_maintenance__dbt_tmp
+13:15:53.424462 [debug]: create_debug_span(...).entered() took 11.4µs
+13:15:53.729929 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 305.3789ms
+13:15:53.730013 [debug]: reader.schema() took 1µs
+13:15:53.733454 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 308.9652ms
+13:15:53.733493 [debug]: concat_batches + normalize_result_column_names took 14.9µs
+13:15:53.733503 [debug]: record_current_span_status_from_attrs took 3.9µs
+13:15:53.733512 [debug]: Query executed on node model.bus_maintenance_dbt.int_maintenance:
+drop view if exists BUS_BOOKING_DB.MAINTENANCE_DBT_DEV.int_maintenance__dbt_tmp cascade
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.bus_maintenance_dbt.int_maintenance", "profile_name": "bus_booking_dbt_profile", "target_name": "dev"} */
+13:15:53.733580 [debug]: drop(query_span_guard) (span exit/export) took 68.4µs
+13:15:53.735476 [info ]: Finished running [  2.34s] model MAINTENANCE_DBT_DEV.int_maintenance [success]
+13:15:53.735803 [info ]:  Succeeded model MAINTENANCE_DBT_DEV.int_maintenance (incremental) [2 of 11 in 2.35s]
+13:15:53.736283 [info ]: Started model MAINTENANCE_GOLD.dim_fuel
+13:15:53.736302 [debug]: Started rendering model MAINTENANCE_GOLD.dim_fuel
+13:15:53.736327 [info ]: Started model MAINTENANCE_GOLD.dim_maintenance
+13:15:53.736337 [debug]: Started rendering model MAINTENANCE_GOLD.dim_maintenance
+13:15:53.736349 [info ]: Started model MAINTENANCE_GOLD.dim_date
+13:15:53.736357 [debug]: Started rendering model MAINTENANCE_GOLD.dim_date
+13:15:53.736374 [info ]: Started model MAINTENANCE_GOLD.dim_bus
+13:15:53.736379 [debug]: Started rendering model MAINTENANCE_GOLD.dim_bus
+13:15:53.741612 [debug]: Compiled SQL for node model.bus_maintenance_dbt.dim_fuel at target\compiled\bus_maintenance_dbt\models\marts\dim_fuel.sql
+13:15:53.741694 [debug]: Finished rendering [  0.01s] model MAINTENANCE_GOLD.dim_fuel [success]
+13:15:53.741783 [debug]: Started analyzing model MAINTENANCE_GOLD.dim_fuel
+13:15:53.743131 [debug]: Compiled SQL for node model.bus_maintenance_dbt.dim_maintenance at target\compiled\bus_maintenance_dbt\models\marts\dim_maintenance.sql
+13:15:53.743195 [debug]: Finished rendering [  0.01s] model MAINTENANCE_GOLD.dim_maintenance [success]
+13:15:53.743260 [debug]: Started analyzing model MAINTENANCE_GOLD.dim_maintenance
+13:15:53.744391 [debug]: Finished analyzing [  0.00s] model MAINTENANCE_GOLD.dim_maintenance [success]
+13:15:53.744488 [info ]: Started running model MAINTENANCE_GOLD.dim_maintenance
+13:15:53.746728 [debug]: Compiled SQL for node model.bus_maintenance_dbt.dim_date at target\compiled\bus_maintenance_dbt\models\marts\dim_date.sql
+13:15:53.746779 [debug]: Compiled SQL for node model.bus_maintenance_dbt.dim_bus at target\compiled\bus_maintenance_dbt\models\marts\dim_bus.sql
+13:15:53.746949 [debug]: Finished rendering [  0.01s] model MAINTENANCE_GOLD.dim_date [success]
+13:15:53.747107 [debug]: Started analyzing model MAINTENANCE_GOLD.dim_date
+13:15:53.747147 [debug]: Finished rendering [  0.01s] model MAINTENANCE_GOLD.dim_bus [success]
+13:15:53.747316 [debug]: Started analyzing model MAINTENANCE_GOLD.dim_bus
+13:15:53.747597 [debug]: create_debug_span(...).entered() took 21.3µs
+13:15:53.750928 [debug]: Finished analyzing [  0.00s] model MAINTENANCE_GOLD.dim_bus [success]
+13:15:53.751082 [info ]: Started running model MAINTENANCE_GOLD.dim_bus
+13:15:53.752916 [debug]: Finished analyzing [  0.01s] model MAINTENANCE_GOLD.dim_fuel [success]
+13:15:53.753011 [info ]: Started running model MAINTENANCE_GOLD.dim_fuel
+13:15:53.756730 [debug]: Finished analyzing [  0.01s] model MAINTENANCE_GOLD.dim_date [success]
+13:15:53.756903 [info ]: Started running model MAINTENANCE_GOLD.dim_date
+13:15:53.950375 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 202.475ms
+13:15:53.950421 [debug]: reader.schema() took 600ns
+13:15:53.952462 [debug]: batch-consume loop (for res in reader) took 2.0197ms
+13:15:53.953443 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 205.8102ms
+13:15:53.953506 [debug]: concat_batches + normalize_result_column_names took 42.7µs
+13:15:53.953515 [debug]: record_current_span_status_from_attrs took 3.4µs
+13:15:53.953523 [debug]: Query executed on node model.bus_maintenance_dbt.dim_maintenance:
+SHOW OBJECTS IN SCHEMA "BUS_BOOKING_DB"."MAINTENANCE_GOLD" LIMIT 10000
+13:15:53.953550 [debug]: drop(query_span_guard) (span exit/export) took 30µs
+13:15:53.955511 [debug]: Writing runtime sql for node "model.bus_maintenance_dbt.dim_maintenance"
+13:15:53.958597 [debug]: create_debug_span(...).entered() took 16.2µs
+13:15:54.659303 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 700.609ms
+13:15:54.659346 [debug]: reader.schema() took 800ns
+13:15:54.662584 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 703.955ms
+13:15:54.662650 [debug]: concat_batches + normalize_result_column_names took 35.7µs
+13:15:54.662669 [debug]: record_current_span_status_from_attrs took 4µs
+13:15:54.662680 [debug]: Query executed on node model.bus_maintenance_dbt.dim_maintenance:
+create or replace transient  table BUS_BOOKING_DB.MAINTENANCE_GOLD.dim_maintenance
+    
+    
+    
+    
+    as (
+
+WITH SOURCE_DATA AS (
+
+    SELECT DISTINCT
+        MAINTENANCE_TYPE,
+        BREAKDOWN_TYPE,
+        MAINTENANCE_STATUS
+
+    FROM BUS_BOOKING_DB.MAINTENANCE_DBT_DEV.int_maintenance
+
+),
+
+DIMENSION_DATA AS (
+
+    SELECT
+        ROW_NUMBER() OVER (
+            ORDER BY
+                MAINTENANCE_TYPE,
+                BREAKDOWN_TYPE,
+                MAINTENANCE_STATUS
+        ) AS MAINTENANCE_KEY,
+
+        MAINTENANCE_TYPE,
+        BREAKDOWN_TYPE,
+        MAINTENANCE_STATUS
+
+    FROM SOURCE_DATA
+
+)
+
+SELECT *
+FROM DIMENSION_DATA
+    )
+
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.bus_maintenance_dbt.dim_maintenance", "profile_name": "bus_booking_dbt_profile", "target_name": "dev"} */
+13:15:54.662711 [debug]: drop(query_span_guard) (span exit/export) took 37µs
+13:15:54.665366 [info ]: Finished running [  0.92s] model MAINTENANCE_GOLD.dim_maintenance [success]
+13:15:54.666500 [info ]:  Succeeded model MAINTENANCE_GOLD.dim_maintenance (table) [5 of 11 in 0.93s]
+13:15:55.435829 [debug]: create_debug_span(...).entered() took 47µs
+13:15:55.445894 [debug]: create_debug_span(...).entered() took 46.7µs
+13:15:55.587403 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 141.3308ms
+13:15:55.587450 [debug]: reader.schema() took 800ns
+13:15:55.589683 [debug]: batch-consume loop (for res in reader) took 2.2125ms
+13:15:55.591117 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 145.1689ms
+13:15:55.591236 [debug]: concat_batches + normalize_result_column_names took 77.1µs
+13:15:55.591264 [debug]: record_current_span_status_from_attrs took 6.6µs
+13:15:55.591295 [debug]: Query executed on node model.bus_maintenance_dbt.dim_bus:
+SHOW OBJECTS IN SCHEMA "BUS_BOOKING_DB"."MAINTENANCE_GOLD" LIMIT 10000
+13:15:55.591358 [debug]: drop(query_span_guard) (span exit/export) took 73.1µs
+13:15:55.593530 [debug]: Writing runtime sql for node "model.bus_maintenance_dbt.dim_bus"
+13:15:55.597077 [debug]: create_debug_span(...).entered() took 14.2µs
+13:15:55.611367 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 175.3488ms
+13:15:55.611430 [debug]: reader.schema() took 1µs
+13:15:55.612888 [debug]: batch-consume loop (for res in reader) took 1.4318ms
+13:15:55.613966 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 178.0888ms
+13:15:55.614049 [debug]: concat_batches + normalize_result_column_names took 52.6µs
+13:15:55.614062 [debug]: record_current_span_status_from_attrs took 3.8µs
+13:15:55.614073 [debug]: Query executed on node model.bus_maintenance_dbt.dim_date:
+SHOW OBJECTS IN SCHEMA "BUS_BOOKING_DB"."MAINTENANCE_GOLD" LIMIT 10000
+13:15:55.614104 [debug]: drop(query_span_guard) (span exit/export) took 35.5µs
+13:15:55.616308 [debug]: Writing runtime sql for node "model.bus_maintenance_dbt.dim_date"
+13:15:55.618867 [debug]: create_debug_span(...).entered() took 12.5µs
+13:15:55.956743 [debug]: create_debug_span(...).entered() took 24.2µs
+13:15:56.039426 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 420.4902ms
+13:15:56.039450 [debug]: reader.schema() took 500ns
+13:15:56.041060 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 422.1673ms
+13:15:56.041102 [debug]: concat_batches + normalize_result_column_names took 19.4µs
+13:15:56.041111 [debug]: record_current_span_status_from_attrs took 3.2µs
+13:15:56.041121 [debug]: Query executed on node model.bus_maintenance_dbt.dim_date:
+create or replace transient  table BUS_BOOKING_DB.MAINTENANCE_GOLD.dim_date
+    
+    
+    
+    
+    as (
+
+WITH SOURCE_DATA AS (
+
+    SELECT DISTINCT
+        MAINTENANCE_DATE
+    FROM BUS_BOOKING_DB.MAINTENANCE_DBT_DEV.int_maintenance
+
+    WHERE MAINTENANCE_DATE IS NOT NULL
+
+),
+
+DATE_ATTRIBUTES AS (
+
+    SELECT
+        MAINTENANCE_DATE,
+
+        TO_NUMBER(
+            TO_CHAR(MAINTENANCE_DATE, 'YYYYMMDD')
+        ) AS DATE_KEY,
+
+        YEAR(MAINTENANCE_DATE) AS YEAR,
+
+        QUARTER(MAINTENANCE_DATE) AS QUARTER,
+
+        MONTH(MAINTENANCE_DATE) AS MONTH,
+
+        MONTHNAME(MAINTENANCE_DATE) AS MONTH_NAME,
+
+        DAY(MAINTENANCE_DATE) AS DAY,
+
+        DAYNAME(MAINTENANCE_DATE) AS DAY_NAME,
+
+        DAYOFWEEKISO(MAINTENANCE_DATE) AS DAY_OF_WEEK,
+
+        WEEKISO(MAINTENANCE_DATE) AS WEEK_NUMBER,
+
+        CASE
+            WHEN DAYOFWEEKISO(MAINTENANCE_DATE) IN (6, 7)
+                THEN 'WEEKEND'
+            ELSE 'WEEKDAY'
+        END AS DAY_TYPE,
+
+        CASE
+            WHEN MONTH(MAINTENANCE_DATE) BETWEEN 1 AND 3
+                THEN 'Q1'
+            WHEN MONTH(MAINTENANCE_DATE) BETWEEN 4 AND 6
+                THEN 'Q2'
+            WHEN MONTH(MAINTENANCE_DATE) BETWEEN 7 AND 9
+                THEN 'Q3'
+            ELSE 'Q4'
+        END AS QUARTER_NAME
+
+    FROM SOURCE_DATA
+
+)
+
+SELECT *
+FROM DATE_ATTRIBUTES
+    )
+
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.bus_maintenance_dbt.dim_date", "profile_name": "bus_booking_dbt_profile", "target_name": "dev"} */
+13:15:56.041159 [debug]: drop(query_span_guard) (span exit/export) took 41.2µs
+13:15:56.042606 [info ]: Finished running [  2.29s] model MAINTENANCE_GOLD.dim_date [success]
+13:15:56.042713 [info ]:  Succeeded model MAINTENANCE_GOLD.dim_date (table) [6 of 11 in 2.30s]
+13:15:56.058167 [debug]: create_debug_span(...).entered() took 20.5µs
+13:15:56.251727 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 654.569ms
+13:15:56.251749 [debug]: reader.schema() took 400ns
+13:15:56.252349 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 194.1108ms
+13:15:56.252362 [debug]: reader.schema() took 200ns
+13:15:56.253305 [debug]: batch-consume loop (for res in reader) took 931.6µs
+13:15:56.253919 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 656.8202ms
+13:15:56.253944 [debug]: concat_batches + normalize_result_column_names took 14.7µs
+13:15:56.253950 [debug]: record_current_span_status_from_attrs took 3.3µs
+13:15:56.253962 [debug]: Query executed on node model.bus_maintenance_dbt.dim_bus:
+create or replace transient  table BUS_BOOKING_DB.MAINTENANCE_GOLD.dim_bus
+    
+    
+    
+    
+    as (
+
+WITH SOURCE_DATA AS (
+
+    SELECT *
+    FROM BUS_BOOKING_DB.MAINTENANCE_DBT_DEV.int_maintenance
+
+),
+
+BUS_AGGREGATION AS (
+
+    SELECT
+        BUS_ID,
+
+        MIN(MAINTENANCE_DATE) AS FIRST_MAINTENANCE_DATE,
+
+        MAX(MAINTENANCE_DATE) AS LAST_MAINTENANCE_DATE,
+
+        COUNT(DISTINCT MAINTENANCE_ID)
+            AS TOTAL_MAINTENANCE_EVENTS,
+
+        COUNT_IF(
+            MAINTENANCE_TYPE = 'PREVENTIVE'
+        ) AS PREVENTIVE_MAINTENANCE_COUNT,
+
+        COUNT_IF(
+            MAINTENANCE_TYPE = 'CORRECTIVE'
+        ) AS CORRECTIVE_MAINTENANCE_COUNT,
+
+        SUM(MAINTENANCE_COST)
+            AS TOTAL_MAINTENANCE_COST,
+
+        SUM(FUEL_COST)
+            AS TOTAL_FUEL_COST,
+
+        SUM(DOWNTIME_HOURS)
+            AS TOTAL_DOWNTIME_HOURS,
+
+        MAX(UPDATED_AT)
+            AS LAST_UPDATED_AT
+
+    FROM SOURCE_DATA
+
+    WHERE BUS_ID IS NOT NULL
+
+    GROUP BY BUS_ID
+
+)
+
+SELECT
+
+    ROW_NUMBER() OVER (
+        ORDER BY BUS_ID
+    ) AS BUS_KEY,
+
+    BUS_ID,
+
+    FIRST_MAINTENANCE_DATE,
+    LAST_MAINTENANCE_DATE,
+
+    TOTAL_MAINTENANCE_EVENTS,
+
+    PREVENTIVE_MAINTENANCE_COUNT,
+    CORRECTIVE_MAINTENANCE_COUNT,
+
+    TOTAL_MAINTENANCE_COST,
+    TOTAL_FUEL_COST,
+    TOTAL_DOWNTIME_HOURS,
+
+    LAST_UPDATED_AT
+
+FROM BUS_AGGREGATION
+    )
+
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.bus_maintenance_dbt.dim_bus", "profile_name": "bus_booking_dbt_profile", "target_name": "dev"} */
+13:15:56.253983 [debug]: drop(query_span_guard) (span exit/export) took 26.1µs
+13:15:56.254489 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 196.3015ms
+13:15:56.254534 [debug]: concat_batches + normalize_result_column_names took 33.5µs
+13:15:56.254540 [debug]: record_current_span_status_from_attrs took 1.4µs
+13:15:56.254544 [debug]: Query executed on node model.bus_maintenance_dbt.dim_fuel:
+SHOW OBJECTS IN SCHEMA "BUS_BOOKING_DB"."MAINTENANCE_GOLD" LIMIT 10000
+13:15:56.254557 [debug]: drop(query_span_guard) (span exit/export) took 14.3µs
+13:15:56.255002 [info ]: Finished running [  2.50s] model MAINTENANCE_GOLD.dim_bus [success]
+13:15:56.255284 [info ]:  Succeeded model MAINTENANCE_GOLD.dim_bus (table) [7 of 11 in 2.52s]
+13:15:56.255715 [debug]: Writing runtime sql for node "model.bus_maintenance_dbt.dim_fuel"
+13:15:56.261747 [debug]: create_debug_span(...).entered() took 19.2µs
+13:15:56.618435 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 661.6146ms
+13:15:56.618464 [debug]: reader.schema() took 400ns
+13:15:56.620195 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 663.4181ms
+13:15:56.620241 [debug]: concat_batches + normalize_result_column_names took 20.9µs
+13:15:56.620251 [debug]: record_current_span_status_from_attrs took 3.9µs
+13:15:56.620262 [debug]: Query executed on node model.bus_maintenance_dbt.int_maintenance_history:
+create or replace transient  table BUS_BOOKING_DB.MAINTENANCE_DBT_DEV.int_maintenance_history
+    
+    
+    
+    
+    as (
+
+WITH STANDARDIZED_DATA AS (
+
+    SELECT *
+    FROM BUS_BOOKING_DB.MAINTENANCE_DBT_DEV.stg_maintenance
+
+),
+
+DEDUPLICATED AS (
+
+    SELECT *
+    FROM STANDARDIZED_DATA
+
+    QUALIFY ROW_NUMBER() OVER (
+        PARTITION BY MAINTENANCE_ID, UPDATED_AT
+        ORDER BY
+            LOAD_TIMESTAMP DESC,
+            SOURCE_ROW_NUMBER DESC
+    ) = 1
+
+),
+
+MAINTENANCE_HISTORY AS (
+
+    SELECT
+        MAINTENANCE_ID,
+        BUS_ID,
+        MAINTENANCE_DATE,
+        MAINTENANCE_TYPE,
+        BREAKDOWN_TYPE,
+        MAINTENANCE_COST,
+        FUEL_LITERS,
+        FUEL_COST,
+        DOWNTIME_HOURS,
+        MAINTENANCE_STATUS,
+        TOTAL_OPERATIONAL_COST,
+        UPDATED_AT,
+
+        UPDATED_AT AS VALID_FROM,
+
+        LEAD(UPDATED_AT) OVER (
+            PARTITION BY MAINTENANCE_ID
+            ORDER BY UPDATED_AT
+        ) AS VALID_TO
+
+    FROM DEDUPLICATED
+
+)
+
+SELECT
+    ROW_NUMBER() OVER (
+        ORDER BY MAINTENANCE_ID, UPDATED_AT
+    ) AS MAINTENANCE_KEY,
+
+    MAINTENANCE_ID,
+    BUS_ID,
+    MAINTENANCE_DATE,
+    MAINTENANCE_TYPE,
+    BREAKDOWN_TYPE,
+    MAINTENANCE_COST,
+    FUEL_LITERS,
+    FUEL_COST,
+    DOWNTIME_HOURS,
+    MAINTENANCE_STATUS,
+    TOTAL_OPERATIONAL_COST,
+    UPDATED_AT,
+    VALID_FROM,
+    VALID_TO,
+
+    CASE
+        WHEN VALID_TO IS NULL THEN 'Y'
+        ELSE 'N'
+    END AS IS_CURRENT
+
+FROM MAINTENANCE_HISTORY
+    )
+
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.bus_maintenance_dbt.int_maintenance_history", "profile_name": "bus_booking_dbt_profile", "target_name": "dev"} */
+13:15:56.620298 [debug]: drop(query_span_guard) (span exit/export) took 40.8µs
+13:15:56.622072 [info ]: Finished running [  5.23s] model MAINTENANCE_DBT_DEV.int_maintenance_history [success]
+13:15:56.622635 [info ]:  Succeeded model MAINTENANCE_DBT_DEV.int_maintenance_history (table) [3 of 11 in 5.24s]
+13:15:56.729916 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 467.9777ms
+13:15:56.730001 [debug]: reader.schema() took 2.8µs
+13:15:56.732470 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 470.6833ms
+13:15:56.732523 [debug]: concat_batches + normalize_result_column_names took 24.4µs
+13:15:56.732536 [debug]: record_current_span_status_from_attrs took 4µs
+13:15:56.732548 [debug]: Query executed on node model.bus_maintenance_dbt.dim_fuel:
+create or replace transient  table BUS_BOOKING_DB.MAINTENANCE_GOLD.dim_fuel
+    
+    
+    
+    
+    as (
+
+WITH SOURCE_DATA AS (
+
+    SELECT *
+    FROM BUS_BOOKING_DB.MAINTENANCE_DBT_DEV.int_maintenance
+
+),
+
+FUEL_CLASSIFICATION AS (
+
+    SELECT
+        MAINTENANCE_ID,
+        BUS_ID,
+        FUEL_LITERS,
+        FUEL_COST,
+
+        CASE
+            WHEN FUEL_LITERS < 40 THEN 'LOW'
+            WHEN FUEL_LITERS < 50 THEN 'MEDIUM'
+            ELSE 'HIGH'
+        END AS FUEL_CONSUMPTION_CATEGORY
+
+    FROM SOURCE_DATA
+
+    WHERE FUEL_LITERS IS NOT NULL
+
+),
+
+FUEL_AGGREGATION AS (
+
+    SELECT
+        FUEL_CONSUMPTION_CATEGORY,
+
+        COUNT(DISTINCT MAINTENANCE_ID)
+            AS TOTAL_MAINTENANCE_EVENTS,
+
+        COUNT(DISTINCT BUS_ID)
+            AS TOTAL_BUSES,
+
+        SUM(FUEL_LITERS)
+            AS TOTAL_FUEL_LITERS,
+
+        SUM(FUEL_COST)
+            AS TOTAL_FUEL_COST,
+
+        ROUND(AVG(FUEL_LITERS), 2)
+            AS AVG_FUEL_LITERS,
+
+        ROUND(AVG(FUEL_COST), 2)
+            AS AVG_FUEL_COST,
+
+        ROUND(
+            SUM(FUEL_COST) / NULLIF(SUM(FUEL_LITERS), 0),
+            2
+        ) AS AVG_COST_PER_LITER
+
+    FROM FUEL_CLASSIFICATION
+
+    GROUP BY FUEL_CONSUMPTION_CATEGORY
+
+)
+
+SELECT
+    CASE
+        WHEN FUEL_CONSUMPTION_CATEGORY = 'LOW' THEN 1
+        WHEN FUEL_CONSUMPTION_CATEGORY = 'MEDIUM' THEN 2
+        WHEN FUEL_CONSUMPTION_CATEGORY = 'HIGH' THEN 3
+    END AS FUEL_KEY,
+
+    FUEL_CONSUMPTION_CATEGORY,
+
+    TOTAL_MAINTENANCE_EVENTS,
+    TOTAL_BUSES,
+    TOTAL_FUEL_LITERS,
+    TOTAL_FUEL_COST,
+    AVG_FUEL_LITERS,
+    AVG_FUEL_COST,
+    AVG_COST_PER_LITER
+
+FROM FUEL_AGGREGATION
+    )
+
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.bus_maintenance_dbt.dim_fuel", "profile_name": "bus_booking_dbt_profile", "target_name": "dev"} */
+13:15:56.732590 [debug]: drop(query_span_guard) (span exit/export) took 47.1µs
+13:15:56.734363 [info ]: Finished running [  2.98s] model MAINTENANCE_GOLD.dim_fuel [success]
+13:15:56.734965 [info ]:  Succeeded model MAINTENANCE_GOLD.dim_fuel (table) [4 of 11 in 3.00s]
+13:15:56.735671 [info ]: Started model MAINTENANCE_GOLD.fact_maintenance
+13:15:56.735691 [debug]: Started rendering model MAINTENANCE_GOLD.fact_maintenance
+13:15:56.743046 [debug]: Compiled SQL for node model.bus_maintenance_dbt.fact_maintenance at target\compiled\bus_maintenance_dbt\models\marts\fact_maintenance.sql
+13:15:56.743202 [debug]: Finished rendering [  0.01s] model MAINTENANCE_GOLD.fact_maintenance [success]
+13:15:56.743575 [debug]: Started analyzing model MAINTENANCE_GOLD.fact_maintenance
+13:15:56.756013 [debug]: Finished analyzing [  0.01s] model MAINTENANCE_GOLD.fact_maintenance [success]
+13:15:56.756153 [info ]: Started running model MAINTENANCE_GOLD.fact_maintenance
+13:15:56.758658 [debug]: Writing runtime sql for node "model.bus_maintenance_dbt.fact_maintenance"
+13:15:56.761925 [debug]: create_debug_span(...).entered() took 25.9µs
+13:15:57.526362 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 764.2183ms
+13:15:57.526386 [debug]: reader.schema() took 400ns
+13:15:57.527717 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 765.7552ms
+13:15:57.527745 [debug]: concat_batches + normalize_result_column_names took 15.6µs
+13:15:57.527751 [debug]: record_current_span_status_from_attrs took 2.6µs
+13:15:57.527757 [debug]: Query executed on node model.bus_maintenance_dbt.fact_maintenance:
+create or replace transient  table BUS_BOOKING_DB.MAINTENANCE_GOLD.fact_maintenance
+    
+    
+    
+    
+    as (
+
+WITH SOURCE_DATA AS (
+
+    SELECT *
+    FROM BUS_BOOKING_DB.MAINTENANCE_DBT_DEV.int_maintenance
+
+),
+
+FACT_DATA AS (
+
+    SELECT
+
+        TRY_TO_NUMBER(
+            REGEXP_SUBSTR(M.MAINTENANCE_ID, '[0-9]+')
+        ) AS MAINTENANCE_ID,
+
+        B.BUS_KEY,
+
+        DM.MAINTENANCE_KEY,
+
+        D.DATE_KEY,
+
+        F.FUEL_KEY,
+
+        M.MAINTENANCE_COST,
+
+        M.FUEL_LITERS,
+
+        M.FUEL_COST,
+
+        M.DOWNTIME_HOURS,
+
+        M.TOTAL_OPERATIONAL_COST
+
+    FROM SOURCE_DATA M
+
+    LEFT JOIN BUS_BOOKING_DB.MAINTENANCE_GOLD.dim_bus B
+        ON M.BUS_ID = B.BUS_ID
+
+    LEFT JOIN BUS_BOOKING_DB.MAINTENANCE_GOLD.dim_maintenance DM
+        ON M.MAINTENANCE_TYPE = DM.MAINTENANCE_TYPE
+        AND M.BREAKDOWN_TYPE = DM.BREAKDOWN_TYPE
+        AND M.MAINTENANCE_STATUS = DM.MAINTENANCE_STATUS
+
+    LEFT JOIN BUS_BOOKING_DB.MAINTENANCE_GOLD.dim_date D
+        ON M.MAINTENANCE_DATE = D.MAINTENANCE_DATE
+
+    LEFT JOIN BUS_BOOKING_DB.MAINTENANCE_GOLD.dim_fuel F
+        ON (
+            CASE
+                WHEN M.FUEL_LITERS < 40 THEN 'LOW'
+                WHEN M.FUEL_LITERS < 50 THEN 'MEDIUM'
+                ELSE 'HIGH'
+            END
+        ) = F.FUEL_CONSUMPTION_CATEGORY
+
+)
+
+SELECT
+
+    ROW_NUMBER() OVER (
+        ORDER BY MAINTENANCE_ID
+    ) AS MAINTENANCE_FACT_KEY,
+
+    MAINTENANCE_ID,
+    BUS_KEY,
+    MAINTENANCE_KEY,
+    DATE_KEY,
+    FUEL_KEY,
+    MAINTENANCE_COST,
+    FUEL_LITERS,
+    FUEL_COST,
+    DOWNTIME_HOURS,
+    TOTAL_OPERATIONAL_COST
+
+FROM FACT_DATA
+    )
+
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.bus_maintenance_dbt.fact_maintenance", "profile_name": "bus_booking_dbt_profile", "target_name": "dev"} */
+13:15:57.527780 [debug]: drop(query_span_guard) (span exit/export) took 26.3µs
+13:15:57.528721 [info ]: Finished running [  0.77s] model MAINTENANCE_GOLD.fact_maintenance [success]
+13:15:57.528800 [info ]:  Succeeded model MAINTENANCE_GOLD.fact_maintenance (table) [8 of 11 in 0.79s]
+13:15:57.529124 [info ]: Started model MAINTENANCE_GOLD.kpi_maintenance_cost
+13:15:57.529134 [debug]: Started rendering model MAINTENANCE_GOLD.kpi_maintenance_cost
+13:15:57.529153 [info ]: Started model MAINTENANCE_GOLD.kpi_fuel_analysis
+13:15:57.529157 [debug]: Started rendering model MAINTENANCE_GOLD.kpi_fuel_analysis
+13:15:57.529175 [info ]: Started model MAINTENANCE_GOLD.kpi_datewise_maintenance
+13:15:57.529180 [debug]: Started rendering model MAINTENANCE_GOLD.kpi_datewise_maintenance
+13:15:57.536183 [debug]: Compiled SQL for node model.bus_maintenance_dbt.kpi_fuel_analysis at target\compiled\bus_maintenance_dbt\models\marts\kpi_fuel_analysis.sql
+13:15:57.536230 [debug]: Compiled SQL for node model.bus_maintenance_dbt.kpi_datewise_maintenance at target\compiled\bus_maintenance_dbt\models\marts\kpi_datewise_maintenance.sql
+13:15:57.536252 [debug]: Compiled SQL for node model.bus_maintenance_dbt.kpi_maintenance_cost at target\compiled\bus_maintenance_dbt\models\marts\kpi_maintenance_cost.sql
+13:15:57.536288 [debug]: Finished rendering [  0.01s] model MAINTENANCE_GOLD.kpi_fuel_analysis [success]
+13:15:57.536389 [debug]: Started analyzing model MAINTENANCE_GOLD.kpi_fuel_analysis
+13:15:57.536409 [debug]: Finished rendering [  0.01s] model MAINTENANCE_GOLD.kpi_datewise_maintenance [success]
+13:15:57.536465 [debug]: Started analyzing model MAINTENANCE_GOLD.kpi_datewise_maintenance
+13:15:57.536479 [debug]: Finished rendering [  0.01s] model MAINTENANCE_GOLD.kpi_maintenance_cost [success]
+13:15:57.536516 [info ]: Finished rendering [  6.47s] (11 nodes, 0 skipped, 0 errors)
+13:15:57.536860 [debug]: Started analyzing model MAINTENANCE_GOLD.kpi_maintenance_cost
+13:15:57.536878 [debug]: Finished analyzing [  0.00s] model MAINTENANCE_GOLD.kpi_fuel_analysis [success]
+13:15:57.536922 [info ]: Started running model MAINTENANCE_GOLD.kpi_fuel_analysis
+13:15:57.537827 [debug]: Finished analyzing [  0.00s] model MAINTENANCE_GOLD.kpi_maintenance_cost [success]
+13:15:57.537909 [info ]: Started running model MAINTENANCE_GOLD.kpi_maintenance_cost
+13:15:57.539032 [debug]: Writing runtime sql for node "model.bus_maintenance_dbt.kpi_fuel_analysis"
+13:15:57.539234 [debug]: Finished analyzing [  0.00s] model MAINTENANCE_GOLD.kpi_datewise_maintenance [success]
+13:15:57.539324 [info ]: Finished analyzing [  6.47s] (11 nodes, 0 skipped, 0 errors)
+13:15:57.539784 [info ]: Started running model MAINTENANCE_GOLD.kpi_datewise_maintenance
+13:15:57.539835 [debug]: Writing runtime sql for node "model.bus_maintenance_dbt.kpi_maintenance_cost"
+13:15:57.541176 [debug]: create_debug_span(...).entered() took 12.8µs
+13:15:57.542087 [debug]: Writing runtime sql for node "model.bus_maintenance_dbt.kpi_datewise_maintenance"
+13:15:57.542102 [debug]: create_debug_span(...).entered() took 11.7µs
+13:15:57.545583 [debug]: create_debug_span(...).entered() took 35.1µs
+13:15:58.066271 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 520.5653ms
+13:15:58.066348 [debug]: reader.schema() took 1µs
+13:15:58.069407 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 523.796ms
+13:15:58.069437 [debug]: concat_batches + normalize_result_column_names took 15.3µs
+13:15:58.069443 [debug]: record_current_span_status_from_attrs took 2.9µs
+13:15:58.069450 [debug]: Query executed on node model.bus_maintenance_dbt.kpi_datewise_maintenance:
+create or replace transient  table BUS_BOOKING_DB.MAINTENANCE_GOLD.kpi_datewise_maintenance
+    
+    
+    
+    
+    as (
+
+WITH SOURCE_DATA AS (
+
+    SELECT
+        F.*,
+        D.YEAR,
+        D.QUARTER,
+        D.MONTH,
+        D.MONTH_NAME
+
+    FROM BUS_BOOKING_DB.MAINTENANCE_GOLD.fact_maintenance F
+
+    LEFT JOIN BUS_BOOKING_DB.MAINTENANCE_GOLD.dim_date D
+        ON F.DATE_KEY = D.DATE_KEY
+
+),
+
+DATE_KPIS AS (
+
+    SELECT
+
+        YEAR,
+        QUARTER,
+        MONTH,
+        MONTH_NAME,
+
+        COUNT(*) AS TOTAL_MAINTENANCE_EVENTS,
+
+        SUM(MAINTENANCE_COST)
+            AS TOTAL_MAINTENANCE_COST,
+
+        SUM(FUEL_COST)
+            AS TOTAL_FUEL_COST,
+
+        SUM(FUEL_LITERS)
+            AS TOTAL_FUEL_CONSUMPTION,
+
+        SUM(DOWNTIME_HOURS)
+            AS TOTAL_DOWNTIME_HOURS,
+
+        SUM(TOTAL_OPERATIONAL_COST)
+            AS TOTAL_OPERATIONAL_COST,
+
+        ROUND(
+            AVG(MAINTENANCE_COST), 2
+        ) AS AVG_MAINTENANCE_COST,
+
+        ROUND(
+            AVG(DOWNTIME_HOURS), 2
+        ) AS AVG_DOWNTIME_HOURS
+
+    FROM SOURCE_DATA
+
+    GROUP BY
+        YEAR,
+        QUARTER,
+        MONTH,
+        MONTH_NAME
+
+)
+
+SELECT *
+FROM DATE_KPIS
+    )
+
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.bus_maintenance_dbt.kpi_datewise_maintenance", "profile_name": "bus_booking_dbt_profile", "target_name": "dev"} */
+13:15:58.069478 [debug]: drop(query_span_guard) (span exit/export) took 31.9µs
+13:15:58.070418 [info ]: Finished running [  0.53s] model MAINTENANCE_GOLD.kpi_datewise_maintenance [success]
+13:15:58.070651 [info ]:  Succeeded model MAINTENANCE_GOLD.kpi_datewise_maintenance (table) [11 of 11 in 0.54s]
+13:15:58.164794 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 622.5191ms
+13:15:58.164872 [debug]: reader.schema() took 1µs
+13:15:58.167290 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 625.1729ms
+13:15:58.167316 [debug]: concat_batches + normalize_result_column_names took 12.1µs
+13:15:58.167322 [debug]: record_current_span_status_from_attrs took 2.5µs
+13:15:58.167328 [debug]: Query executed on node model.bus_maintenance_dbt.kpi_maintenance_cost:
+create or replace transient  table BUS_BOOKING_DB.MAINTENANCE_GOLD.kpi_maintenance_cost
+    
+    
+    
+    
+    as (
+
+WITH SOURCE_DATA AS (
+
+    SELECT *
+    FROM BUS_BOOKING_DB.MAINTENANCE_GOLD.fact_maintenance
+
+),
+
+MAINTENANCE_COST_KPI AS (
+
+    SELECT
+
+        COUNT(*) AS TOTAL_MAINTENANCE_EVENTS,
+
+        SUM(MAINTENANCE_COST)
+            AS TOTAL_MAINTENANCE_COST,
+
+        ROUND(
+            AVG(MAINTENANCE_COST), 2
+        ) AS AVG_MAINTENANCE_COST,
+
+        MAX(MAINTENANCE_COST)
+            AS MAX_MAINTENANCE_COST,
+
+        MIN(MAINTENANCE_COST)
+            AS MIN_MAINTENANCE_COST
+
+    FROM SOURCE_DATA
+
+)
+
+SELECT *
+FROM MAINTENANCE_COST_KPI
+    )
+
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.bus_maintenance_dbt.kpi_maintenance_cost", "profile_name": "bus_booking_dbt_profile", "target_name": "dev"} */
+13:15:58.167350 [debug]: drop(query_span_guard) (span exit/export) took 25.1µs
+13:15:58.168248 [info ]: Finished running [  0.63s] model MAINTENANCE_GOLD.kpi_maintenance_cost [success]
+13:15:58.168433 [info ]:  Succeeded model MAINTENANCE_GOLD.kpi_maintenance_cost (table) [9 of 11 in 0.64s]
+13:15:58.206484 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 665.167ms
+13:15:58.206519 [debug]: reader.schema() took 900ns
+13:15:58.208295 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 667.093ms
+13:15:58.208324 [debug]: concat_batches + normalize_result_column_names took 14.1µs
+13:15:58.208330 [debug]: record_current_span_status_from_attrs took 2.9µs
+13:15:58.208337 [debug]: Query executed on node model.bus_maintenance_dbt.kpi_fuel_analysis:
+create or replace transient  table BUS_BOOKING_DB.MAINTENANCE_GOLD.kpi_fuel_analysis
+    
+    
+    
+    
+    as (
+
+WITH SOURCE_DATA AS (
+
+    SELECT *
+    FROM BUS_BOOKING_DB.MAINTENANCE_GOLD.fact_maintenance
+
+),
+
+FUEL_KPI AS (
+
+    SELECT
+
+        SUM(FUEL_LITERS)
+            AS TOTAL_FUEL_CONSUMPTION,
+
+        SUM(FUEL_COST)
+            AS TOTAL_FUEL_COST,
+
+        ROUND(
+            AVG(FUEL_LITERS), 2
+        ) AS AVG_FUEL_CONSUMPTION,
+
+        ROUND(
+            AVG(FUEL_COST), 2
+        ) AS AVG_FUEL_COST,
+
+        ROUND(
+            SUM(FUEL_COST) /
+            NULLIF(SUM(FUEL_LITERS), 0), 2
+        ) AS AVG_FUEL_COST_PER_LITER,
+
+        MAX(FUEL_COST)
+            AS MAX_FUEL_COST,
+
+        MIN(FUEL_COST)
+            AS MIN_FUEL_COST
+
+    FROM SOURCE_DATA
+
+)
+
+SELECT *
+FROM FUEL_KPI
+    )
+
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.bus_maintenance_dbt.kpi_fuel_analysis", "profile_name": "bus_booking_dbt_profile", "target_name": "dev"} */
+13:15:58.208358 [debug]: drop(query_span_guard) (span exit/export) took 24.7µs
+13:15:58.209266 [info ]: Finished running [  0.67s] model MAINTENANCE_GOLD.kpi_fuel_analysis [success]
+13:15:58.209346 [info ]: Finished running [  7.12s] (11 nodes, 0 skipped, 0 errors)
+13:15:58.209596 [info ]:  Succeeded model MAINTENANCE_GOLD.kpi_fuel_analysis (table) [10 of 11 in 0.68s]
+13:15:58.491549 [info ]: New version available 2.0.20 (run `winget install --id dbtLabs.dbt --exact --version 2.0.20`)
+13:15:58.714475 [info ]: 
+==================== Execution Summary =====================
+Finished 'run' successfully for target 'dev' [10.0s]
+Processed: 11 models
+Summary: 11 total | 11 success
+==================== 2026-12-21T13:16:04.133788Z | 01a298be-b2a0-7922-9864-ba54ae410fff ====================
+13:16:04.133949 [info ]: dbt 2.0.13
+13:16:04.134315 [info ]: Started loading project
+13:16:04.144656 [info ]: Loading ~/.dbt/profiles.yml
+13:16:04.157250 [debug]:    Started loading packages
+13:16:04.164161 [debug]:     Loaded [  0.01s] packages
+13:16:04.165083 [info ]: Finished loading project [  0.03s]
+13:16:04.165914 [info ]: Started parsing (18 nodes)
+13:16:04.195622 [debug]:    Started building model nodes
+13:16:04.195617 [debug]:    Started building model nodes
+13:16:04.195654 [debug]:   Finished [  0.00s] building model nodes
+13:16:04.195654 [debug]:   Finished [  0.00s] building model nodes
+13:16:04.195408 [debug]: Finished parsing models/intermediate/schema.yml [  0.00s]
+13:16:04.196114 [debug]:    Started resolving data tests
+13:16:04.196131 [debug]:    Started resolving data tests
+13:16:04.196154 [debug]:   Finished [  0.00s] resolving data tests
+13:16:04.196154 [debug]:   Finished [  0.00s] resolving data tests
+13:16:04.196424 [debug]: Finished parsing models/staging/sources.yml [  0.00s]
+13:16:04.201476 [debug]: Finished parsing snapshots\maintenance_snapshot.sql [  0.00s]
+13:16:04.204282 [debug]: Finished parsing models/intermediate/int_maintenance.sql [  0.00s]
+13:16:04.205104 [debug]: Finished parsing models/intermediate/int_maintenance_history.sql [  0.00s]
+13:16:04.205879 [debug]: Finished parsing models/marts/dim_bus.sql [  0.00s]
+13:16:04.206580 [debug]: Finished parsing models/marts/dim_date.sql [  0.00s]
+13:16:04.207270 [debug]: Finished parsing models/marts/dim_fuel.sql [  0.00s]
+13:16:04.208159 [debug]: Finished parsing models/marts/dim_maintenance.sql [  0.00s]
+13:16:04.209052 [debug]: Finished parsing models/marts/fact_maintenance.sql [  0.00s]
+13:16:04.209893 [debug]: Finished parsing models/marts/kpi_datewise_maintenance.sql [  0.00s]
+13:16:04.210795 [debug]: Finished parsing models/marts/kpi_fuel_analysis.sql [  0.00s]
+13:16:04.211706 [debug]: Finished parsing models/marts/kpi_maintenance_cost.sql [  0.00s]
+13:16:04.212404 [debug]: Finished parsing models/marts/mart_maintenance_kpis.sql [  0.00s]
+13:16:04.213275 [debug]: Finished parsing models/staging/stg_maintenance.sql [  0.00s]
+13:16:04.213595 [debug]:    Started building model nodes
+13:16:04.226067 [debug]:   Finished [  0.01s] building model nodes
+13:16:04.227670 [debug]:    Started resolving data tests
+13:16:04.228585 [debug]: Finished parsing tests/test_downtime_hours.sql [  0.00s]
+13:16:04.229323 [debug]: Finished parsing tests/test_fuel_cost.sql [  0.00s]
+13:16:04.229929 [debug]: Finished parsing tests/test_maintenance_cost.sql [  0.00s]
+13:16:04.230777 [debug]: Finished parsing target\generic_tests\source_not_null_bus_maintenanc_7aaa44d028b1b5c415b9a56b4ad6dd81.sql [  0.00s]
+13:16:04.231494 [debug]: Finished parsing target\generic_tests\not_null_int_maintenance_BUS_ID.sql [  0.00s]
+13:16:04.232115 [debug]: Finished parsing target\generic_tests\not_null_int_maintenance_FUEL_COST.sql [  0.00s]
+13:16:04.232781 [debug]: Finished parsing target\generic_tests\not_null_int_maintenance_MAINTENANCE_COST.sql [  0.00s]
+13:16:04.233416 [debug]: Finished parsing target\generic_tests\not_null_int_maintenance_MAINTENANCE_DATE.sql [  0.00s]
+13:16:04.233991 [debug]: Finished parsing target\generic_tests\unique_int_maintenance_MAINTENANCE_ID.sql [  0.00s]
+13:16:04.234606 [debug]: Finished parsing target\generic_tests\not_null_int_maintenance_MAINTENANCE_ID.sql [  0.00s]
+13:16:04.235187 [debug]: Finished parsing target\generic_tests\not_null_int_maintenance_UPDATED_AT.sql [  0.00s]
+13:16:04.238537 [debug]:   Finished [  0.01s] resolving data tests
+13:16:04.238984 [debug]:    Started typechecking macros
+13:16:04.324624 [debug]:   Finished [  0.09s] typechecking macros
+13:16:04.326741 [info ]: Finished parsing [  0.16s] (18 nodes, 0 skipped, 0 errors)
+13:16:04.329296 [info ]: Started scheduling
+13:16:04.329541 [info ]: Finished scheduling [  0.00s]
+13:16:04.332466 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "BUS_BOOKING_DB", schema: "MAINTENANCE_BRONZE", table: "MAINTENANCE_CLEAN" }) and interval: None
+13:16:04.332488 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "BUS_BOOKING_DB", schema: "MAINTENANCE_DBT_DEV", table: "INT_MAINTENANCE" }) and interval: None
+13:16:04.335584 [info ]: Started building task graph
+13:16:04.335910 [info ]: Finished building task graph [  0.00s]
+13:16:04.351250 [info ]: Started rendering (11 nodes)
+13:16:04.351376 [info ]: Started test dbt_test__audit.unique_int_maintenance_MAINTENANCE_ID
+13:16:04.351395 [debug]: Started rendering test dbt_test__audit.unique_int_maintenance_MAINTENANCE_ID
+13:16:04.351430 [info ]: Started test dbt_test__audit.test_maintenance_cost
+13:16:04.351438 [debug]: Started rendering test dbt_test__audit.test_maintenance_cost
+13:16:04.351448 [info ]: Started test dbt_test__audit.test_fuel_cost
+13:16:04.351453 [debug]: Started rendering test dbt_test__audit.test_fuel_cost
+13:16:04.351460 [info ]: Started test dbt_test__audit.test_downtime_hours
+13:16:04.351464 [debug]: Started rendering test dbt_test__audit.test_downtime_hours
+13:16:04.351473 [info ]: Started test dbt_test__audit.source_not_null_bus_maintenance_bronze_MAINTENANCE_CLEAN_MAINTENANCE_ID
+13:16:04.351478 [debug]: Started rendering test dbt_test__audit.source_not_null_bus_maintenance_bronze_MAINTENANCE_CLEAN_MAINTENANCE_ID
+13:16:04.351498 [info ]: Started test dbt_test__audit.not_null_int_maintenance_UPDATED_AT
+13:16:04.351502 [debug]: Started rendering test dbt_test__audit.not_null_int_maintenance_UPDATED_AT
+13:16:04.351522 [info ]: Started test dbt_test__audit.not_null_int_maintenance_MAINTENANCE_ID
+13:16:04.351525 [debug]: Started rendering test dbt_test__audit.not_null_int_maintenance_MAINTENANCE_ID
+13:16:04.351535 [info ]: Started test dbt_test__audit.not_null_int_maintenance_MAINTENANCE_DATE
+13:16:04.351539 [debug]: Started rendering test dbt_test__audit.not_null_int_maintenance_MAINTENANCE_DATE
+13:16:04.351547 [info ]: Started test dbt_test__audit.not_null_int_maintenance_MAINTENANCE_COST
+13:16:04.351550 [debug]: Started rendering test dbt_test__audit.not_null_int_maintenance_MAINTENANCE_COST
+13:16:04.351563 [info ]: Started test dbt_test__audit.not_null_int_maintenance_FUEL_COST
+13:16:04.351567 [debug]: Started rendering test dbt_test__audit.not_null_int_maintenance_FUEL_COST
+13:16:04.351577 [info ]: Started test dbt_test__audit.not_null_int_maintenance_BUS_ID
+13:16:04.351580 [debug]: Started rendering test dbt_test__audit.not_null_int_maintenance_BUS_ID
+13:16:04.359351 [debug]: Compiled SQL for node test.bus_maintenance_dbt.test_fuel_cost at target\compiled\bus_maintenance_dbt\tests\test_fuel_cost.sql
+13:16:04.359351 [debug]: Compiled SQL for node test.bus_maintenance_dbt.test_downtime_hours at target\compiled\bus_maintenance_dbt\tests\test_downtime_hours.sql
+13:16:04.360059 [debug]: Compiled SQL for node test.bus_maintenance_dbt.test_maintenance_cost at target\compiled\bus_maintenance_dbt\tests\test_maintenance_cost.sql
+13:16:04.359728 [debug]: Finished rendering [  0.01s] test dbt_test__audit.test_fuel_cost [success]
+13:16:04.360350 [info ]: Started analyzing (11 nodes)
+13:16:04.360624 [debug]: Started analyzing test dbt_test__audit.test_fuel_cost
+13:16:04.360704 [debug]: Finished rendering [  0.01s] test dbt_test__audit.test_downtime_hours [success]
+13:16:04.361129 [debug]: Started analyzing test dbt_test__audit.test_downtime_hours
+13:16:04.361179 [debug]: Finished rendering [  0.01s] test dbt_test__audit.test_maintenance_cost [success]
+13:16:04.361358 [debug]: Started analyzing test dbt_test__audit.test_maintenance_cost
+13:16:04.362616 [debug]: Compiled SQL for node test.bus_maintenance_dbt.unique_int_maintenance_MAINTENANCE_ID.496db50115 at target\compiled\bus_maintenance_dbt\target\generic_tests\unique_int_maintenance_MAINTENANCE_ID.sql
+13:16:04.362593 [debug]: Compiled SQL for node test.bus_maintenance_dbt.not_null_int_maintenance_UPDATED_AT.c33e0487b1 at target\compiled\bus_maintenance_dbt\target\generic_tests\not_null_int_maintenance_UPDATED_AT.sql
+13:16:04.362922 [debug]: Finished rendering [  0.01s] test dbt_test__audit.unique_int_maintenance_MAINTENANCE_ID [success]
+13:16:04.363051 [debug]: Started analyzing test dbt_test__audit.unique_int_maintenance_MAINTENANCE_ID
+13:16:04.363076 [debug]: Finished rendering [  0.01s] test dbt_test__audit.not_null_int_maintenance_UPDATED_AT [success]
+13:16:04.363202 [debug]: Started analyzing test dbt_test__audit.not_null_int_maintenance_UPDATED_AT
+13:16:04.363863 [debug]: Compiled SQL for node test.bus_maintenance_dbt.not_null_int_maintenance_MAINTENANCE_DATE.bf7639b128 at target\compiled\bus_maintenance_dbt\target\generic_tests\not_null_int_maintenance_MAINTENANCE_DATE.sql
+13:16:04.364109 [debug]: Finished rendering [  0.01s] test dbt_test__audit.not_null_int_maintenance_MAINTENANCE_DATE [success]
+13:16:04.364207 [debug]: Started analyzing test dbt_test__audit.not_null_int_maintenance_MAINTENANCE_DATE
+13:16:04.364478 [debug]: Compiled SQL for node test.bus_maintenance_dbt.source_not_null_bus_maintenance_bronze_MAINTENANCE_CLEAN_MAINTENANCE_ID.6d57e63bc3 at target\compiled\bus_maintenance_dbt\target\generic_tests\source_not_null_bus_maintenanc_7aaa44d028b1b5c415b9a56b4ad6dd81.sql
+13:16:04.364670 [debug]: Compiled SQL for node test.bus_maintenance_dbt.not_null_int_maintenance_MAINTENANCE_ID.60d858c3f9 at target\compiled\bus_maintenance_dbt\target\generic_tests\not_null_int_maintenance_MAINTENANCE_ID.sql
+13:16:04.364643 [debug]: Finished rendering [  0.01s] test dbt_test__audit.source_not_null_bus_maintenance_bronze_MAINTENANCE_CLEAN_MAINTENANCE_ID [success]
+13:16:04.364709 [debug]: Compiled SQL for node test.bus_maintenance_dbt.not_null_int_maintenance_MAINTENANCE_COST.806e1117af at target\compiled\bus_maintenance_dbt\target\generic_tests\not_null_int_maintenance_MAINTENANCE_COST.sql
+13:16:04.364725 [debug]: Started analyzing test dbt_test__audit.source_not_null_bus_maintenance_bronze_MAINTENANCE_CLEAN_MAINTENANCE_ID
+13:16:04.364748 [debug]: Finished rendering [  0.01s] test dbt_test__audit.not_null_int_maintenance_MAINTENANCE_ID [success]
+13:16:04.364842 [debug]: Started analyzing test dbt_test__audit.not_null_int_maintenance_MAINTENANCE_ID
+13:16:04.364867 [debug]: Finished rendering [  0.01s] test dbt_test__audit.not_null_int_maintenance_MAINTENANCE_COST [success]
+13:16:04.364951 [debug]: Started analyzing test dbt_test__audit.not_null_int_maintenance_MAINTENANCE_COST
+13:16:04.365329 [debug]: Compiled SQL for node test.bus_maintenance_dbt.not_null_int_maintenance_BUS_ID.fcab76061c at target\compiled\bus_maintenance_dbt\target\generic_tests\not_null_int_maintenance_BUS_ID.sql
+13:16:04.365415 [debug]: Compiled SQL for node test.bus_maintenance_dbt.not_null_int_maintenance_FUEL_COST.0594f60389 at target\compiled\bus_maintenance_dbt\target\generic_tests\not_null_int_maintenance_FUEL_COST.sql
+13:16:04.365559 [debug]: Finished rendering [  0.01s] test dbt_test__audit.not_null_int_maintenance_BUS_ID [success]
+13:16:04.365708 [debug]: Started analyzing test dbt_test__audit.not_null_int_maintenance_BUS_ID
+13:16:04.365730 [debug]: Finished rendering [  0.01s] test dbt_test__audit.not_null_int_maintenance_FUEL_COST [success]
+13:16:04.365852 [info ]: Finished rendering [  0.01s] (11 nodes, 0 skipped, 0 errors)
+13:16:04.366157 [debug]: Started analyzing test dbt_test__audit.not_null_int_maintenance_FUEL_COST
+13:16:04.367596 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_int_maintenance_FUEL_COST [success]
+13:16:04.367720 [info ]: Started running (11 nodes)
+13:16:04.367818 [info ]: Started running test dbt_test__audit.not_null_int_maintenance_FUEL_COST
+13:16:04.367841 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_int_maintenance_BUS_ID [success]
+13:16:04.367921 [info ]: Started running test dbt_test__audit.not_null_int_maintenance_BUS_ID
+13:16:04.367942 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_int_maintenance_MAINTENANCE_ID [success]
+13:16:04.368029 [info ]: Started running test dbt_test__audit.not_null_int_maintenance_MAINTENANCE_ID
+13:16:04.368052 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.source_not_null_bus_maintenance_bronze_MAINTENANCE_CLEAN_MAINTENANCE_ID [success]
+13:16:04.368138 [info ]: Started running test dbt_test__audit.source_not_null_bus_maintenance_bronze_MAINTENANCE_CLEAN_MAINTENANCE_ID
+13:16:04.368159 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_int_maintenance_UPDATED_AT [success]
+13:16:04.368258 [info ]: Started running test dbt_test__audit.not_null_int_maintenance_UPDATED_AT
+13:16:04.368291 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_int_maintenance_MAINTENANCE_DATE [success]
+13:16:04.368392 [info ]: Started running test dbt_test__audit.not_null_int_maintenance_MAINTENANCE_DATE
+13:16:04.368414 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_int_maintenance_MAINTENANCE_COST [success]
+13:16:04.368507 [info ]: Started running test dbt_test__audit.not_null_int_maintenance_MAINTENANCE_COST
+13:16:04.368565 [debug]: Finished analyzing [  0.01s] test dbt_test__audit.test_maintenance_cost [success]
+13:16:04.368711 [info ]: Started running test dbt_test__audit.test_maintenance_cost
+13:16:04.368743 [debug]: Finished analyzing [  0.01s] test dbt_test__audit.test_fuel_cost [success]
+13:16:04.368859 [info ]: Started running test dbt_test__audit.test_fuel_cost
+13:16:04.368888 [debug]: Finished analyzing [  0.01s] test dbt_test__audit.test_downtime_hours [success]
+13:16:04.369019 [info ]: Started running test dbt_test__audit.test_downtime_hours
+13:16:04.370268 [debug]: Writing runtime sql for node "test.bus_maintenance_dbt.source_not_null_bus_maintenance_bronze_MAINTENANCE_CLEAN_MAINTENANCE_ID.6d57e63bc3"
+13:16:04.370296 [debug]: Writing runtime sql for node "test.bus_maintenance_dbt.not_null_int_maintenance_MAINTENANCE_DATE.bf7639b128"
+13:16:04.370301 [debug]: Writing runtime sql for node "test.bus_maintenance_dbt.not_null_int_maintenance_UPDATED_AT.c33e0487b1"
+13:16:04.370332 [debug]: Writing runtime sql for node "test.bus_maintenance_dbt.not_null_int_maintenance_FUEL_COST.0594f60389"
+13:16:04.370518 [debug]: Writing runtime sql for node "test.bus_maintenance_dbt.not_null_int_maintenance_MAINTENANCE_COST.806e1117af"
+13:16:04.370549 [debug]: Writing runtime sql for node "test.bus_maintenance_dbt.not_null_int_maintenance_BUS_ID.fcab76061c"
+13:16:04.370684 [debug]: Finished analyzing [  0.01s] test dbt_test__audit.unique_int_maintenance_MAINTENANCE_ID [success]
+13:16:04.370808 [debug]: Writing runtime sql for node "test.bus_maintenance_dbt.not_null_int_maintenance_MAINTENANCE_ID.60d858c3f9"
+13:16:04.370828 [debug]: Writing runtime sql for node "test.bus_maintenance_dbt.test_downtime_hours"
+13:16:04.370864 [debug]: Writing runtime sql for node "test.bus_maintenance_dbt.test_fuel_cost"
+13:16:04.370817 [info ]: Finished analyzing [  0.01s] (11 nodes, 0 skipped, 0 errors)
+13:16:04.370978 [debug]: Writing runtime sql for node "test.bus_maintenance_dbt.test_maintenance_cost"
+13:16:04.371039 [info ]: Started running test dbt_test__audit.unique_int_maintenance_MAINTENANCE_ID
+13:16:04.372368 [debug]: Writing runtime sql for node "test.bus_maintenance_dbt.unique_int_maintenance_MAINTENANCE_ID.496db50115"
+13:16:04.374752 [debug]: Snowflake driver resolved: snowflake 0.21.0.dev+dbt0.21.21
+13:16:05.060466 [debug]: create_debug_span(...).entered() took 30.7µs
+13:16:05.168964 [debug]: create_debug_span(...).entered() took 28.9µs
+13:16:05.179837 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 119.2572ms
+13:16:05.179869 [debug]: reader.schema() took 3.4µs
+13:16:05.181696 [debug]: batch-consume loop (for res in reader) took 1.8141ms
+13:16:05.182503 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 122.0146ms
+13:16:05.182540 [debug]: concat_batches + normalize_result_column_names took 24.1µs
+13:16:05.182551 [debug]: record_current_span_status_from_attrs took 7µs
+13:16:05.182559 [debug]: Query executed on node test.bus_maintenance_dbt.unique_int_maintenance_MAINTENANCE_ID.496db50115:
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    MAINTENANCE_ID as unique_field,
+    count(*) as n_records
+
+from BUS_BOOKING_DB.MAINTENANCE_DBT_DEV.int_maintenance
+where MAINTENANCE_ID is not null
+group by MAINTENANCE_ID
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "test.bus_maintenance_dbt.unique_int_maintenance_MAINTENANCE_ID.496db50115", "profile_name": "bus_booking_dbt_profile", "target_name": "dev"} */
+13:16:05.182582 [debug]: drop(query_span_guard) (span exit/export) took 28.4µs
+13:16:05.183596 [info ]: Finished running [  0.81s] test dbt_test__audit.unique_int_maintenance_MAINTENANCE_ID [pass]
+13:16:05.183792 [info ]:     Passed test  unique_int_maintenance_MAINTENANCE_ID [1 of 11 in 0.83s]
+13:16:05.211416 [debug]: create_debug_span(...).entered() took 59.7µs
+13:16:05.235202 [debug]: create_debug_span(...).entered() took 27.4µs
+13:16:05.236241 [debug]: create_debug_span(...).entered() took 16.7µs
+13:16:05.266963 [debug]: create_debug_span(...).entered() took 27.5µs
+13:16:05.288482 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 119.4045ms
+13:16:05.288521 [debug]: reader.schema() took 600ns
+13:16:05.289676 [debug]: batch-consume loop (for res in reader) took 1.1374ms
+13:16:05.290197 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 121.2026ms
+13:16:05.290215 [debug]: concat_batches + normalize_result_column_names took 8µs
+13:16:05.290221 [debug]: record_current_span_status_from_attrs took 3µs
+13:16:05.290228 [debug]: Query executed on node test.bus_maintenance_dbt.not_null_int_maintenance_UPDATED_AT.c33e0487b1:
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select UPDATED_AT
+from BUS_BOOKING_DB.MAINTENANCE_DBT_DEV.int_maintenance
+where UPDATED_AT is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "test.bus_maintenance_dbt.not_null_int_maintenance_UPDATED_AT.c33e0487b1", "profile_name": "bus_booking_dbt_profile", "target_name": "dev"} */
+13:16:05.290249 [debug]: drop(query_span_guard) (span exit/export) took 24.7µs
+13:16:05.290972 [info ]: Finished running [  0.92s] test dbt_test__audit.not_null_int_maintenance_UPDATED_AT [pass]
+13:16:05.291185 [info ]:     Passed test  not_null_int_maintenance_UPDATED_AT [6 of 11 in 0.94s]
+13:16:05.329110 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 117.4304ms
+13:16:05.329143 [debug]: reader.schema() took 500ns
+13:16:05.330090 [debug]: batch-consume loop (for res in reader) took 935.6µs
+13:16:05.330852 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 119.3763ms
+13:16:05.330875 [debug]: concat_batches + normalize_result_column_names took 9.9µs
+13:16:05.330883 [debug]: record_current_span_status_from_attrs took 4µs
+13:16:05.330892 [debug]: Query executed on node test.bus_maintenance_dbt.not_null_int_maintenance_MAINTENANCE_DATE.bf7639b128:
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select MAINTENANCE_DATE
+from BUS_BOOKING_DB.MAINTENANCE_DBT_DEV.int_maintenance
+where MAINTENANCE_DATE is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "test.bus_maintenance_dbt.not_null_int_maintenance_MAINTENANCE_DATE.bf7639b128", "profile_name": "bus_booking_dbt_profile", "target_name": "dev"} */
+13:16:05.330916 [debug]: drop(query_span_guard) (span exit/export) took 30.8µs
+13:16:05.331081 [debug]: create_debug_span(...).entered() took 22.3µs
+13:16:05.331651 [info ]: Finished running [  0.96s] test dbt_test__audit.not_null_int_maintenance_MAINTENANCE_DATE [pass]
+13:16:05.331823 [info ]:     Passed test  not_null_int_maintenance_MAINTENANCE_DATE [8 of 11 in 0.98s]
+13:16:05.336133 [debug]: create_debug_span(...).entered() took 17.2µs
+13:16:05.352651 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 116.3434ms
+13:16:05.352673 [debug]: reader.schema() took 500ns
+13:16:05.353453 [debug]: batch-consume loop (for res in reader) took 767.4µs
+13:16:05.354041 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 117.7797ms
+13:16:05.354062 [debug]: concat_batches + normalize_result_column_names took 8.3µs
+13:16:05.354069 [debug]: record_current_span_status_from_attrs took 3.3µs
+13:16:05.354076 [debug]: Query executed on node test.bus_maintenance_dbt.not_null_int_maintenance_MAINTENANCE_ID.60d858c3f9:
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select MAINTENANCE_ID
+from BUS_BOOKING_DB.MAINTENANCE_DBT_DEV.int_maintenance
+where MAINTENANCE_ID is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "test.bus_maintenance_dbt.not_null_int_maintenance_MAINTENANCE_ID.60d858c3f9", "profile_name": "bus_booking_dbt_profile", "target_name": "dev"} */
+13:16:05.354100 [debug]: drop(query_span_guard) (span exit/export) took 28.2µs
+13:16:05.354861 [info ]: Finished running [  0.99s] test dbt_test__audit.not_null_int_maintenance_MAINTENANCE_ID [pass]
+13:16:05.354965 [info ]:     Passed test  not_null_int_maintenance_MAINTENANCE_ID [7 of 11 in 1.00s]
+13:16:05.368826 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 133.5287ms
+13:16:05.368847 [debug]: reader.schema() took 400ns
+13:16:05.369678 [debug]: batch-consume loop (for res in reader) took 819.8µs
+13:16:05.370326 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 135.1003ms
+13:16:05.370345 [debug]: concat_batches + normalize_result_column_names took 7.3µs
+13:16:05.370352 [debug]: record_current_span_status_from_attrs took 3.4µs
+13:16:05.370359 [debug]: Query executed on node test.bus_maintenance_dbt.test_downtime_hours:
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  SELECT *
+FROM BUS_BOOKING_DB.MAINTENANCE_DBT_DEV.int_maintenance
+WHERE downtime_hours < 0
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "test.bus_maintenance_dbt.test_downtime_hours", "profile_name": "bus_booking_dbt_profile", "target_name": "dev"} */
+13:16:05.370379 [debug]: drop(query_span_guard) (span exit/export) took 23.5µs
+13:16:05.371074 [info ]: Finished running [  1.00s] test dbt_test__audit.test_downtime_hours [pass]
+13:16:05.371172 [info ]:     Passed test  test_downtime_hours [4 of 11 in 1.02s]
+13:16:05.406343 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 139.2657ms
+13:16:05.406370 [debug]: reader.schema() took 500ns
+13:16:05.407152 [debug]: batch-consume loop (for res in reader) took 769.8µs
+13:16:05.407656 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 140.663ms
+13:16:05.407676 [debug]: concat_batches + normalize_result_column_names took 8µs
+13:16:05.407684 [debug]: record_current_span_status_from_attrs took 3µs
+13:16:05.407691 [debug]: Query executed on node test.bus_maintenance_dbt.test_maintenance_cost:
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  SELECT *
+FROM BUS_BOOKING_DB.MAINTENANCE_DBT_DEV.int_maintenance
+WHERE maintenance_cost < 0
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "test.bus_maintenance_dbt.test_maintenance_cost", "profile_name": "bus_booking_dbt_profile", "target_name": "dev"} */
+13:16:05.407712 [debug]: drop(query_span_guard) (span exit/export) took 24.9µs
+13:16:05.408415 [info ]: Finished running [  1.04s] test dbt_test__audit.test_maintenance_cost [pass]
+13:16:05.408639 [info ]:     Passed test  test_maintenance_cost [2 of 11 in 1.05s]
+13:16:05.422444 [debug]: create_debug_span(...).entered() took 24.5µs
+13:16:05.422444 [debug]: create_debug_span(...).entered() took 27.5µs
+13:16:05.425774 [debug]: create_debug_span(...).entered() took 41.2µs
+13:16:05.489213 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 158.039ms
+13:16:05.489234 [debug]: reader.schema() took 500ns
+13:16:05.490081 [debug]: batch-consume loop (for res in reader) took 837.9µs
+13:16:05.490750 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 159.6459ms
+13:16:05.490769 [debug]: concat_batches + normalize_result_column_names took 8.4µs
+13:16:05.490776 [debug]: record_current_span_status_from_attrs took 3.6µs
+13:16:05.490782 [debug]: Query executed on node test.bus_maintenance_dbt.not_null_int_maintenance_BUS_ID.fcab76061c:
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select BUS_ID
+from BUS_BOOKING_DB.MAINTENANCE_DBT_DEV.int_maintenance
+where BUS_ID is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "test.bus_maintenance_dbt.not_null_int_maintenance_BUS_ID.fcab76061c", "profile_name": "bus_booking_dbt_profile", "target_name": "dev"} */
+13:16:05.490804 [debug]: drop(query_span_guard) (span exit/export) took 25.7µs
+13:16:05.491577 [info ]: Finished running [  1.12s] test dbt_test__audit.not_null_int_maintenance_BUS_ID [pass]
+13:16:05.491796 [info ]:     Passed test  not_null_int_maintenance_BUS_ID [11 of 11 in 1.14s]
+13:16:05.503887 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 167.6796ms
+13:16:05.503920 [debug]: reader.schema() took 500ns
+13:16:05.504974 [debug]: batch-consume loop (for res in reader) took 1.0401ms
+13:16:05.505559 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 169.4061ms
+13:16:05.505579 [debug]: concat_batches + normalize_result_column_names took 8.3µs
+13:16:05.505584 [debug]: record_current_span_status_from_attrs took 2.5µs
+13:16:05.505590 [debug]: Query executed on node test.bus_maintenance_dbt.test_fuel_cost:
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  SELECT *
+FROM BUS_BOOKING_DB.MAINTENANCE_DBT_DEV.int_maintenance
+WHERE fuel_cost < 0
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "test.bus_maintenance_dbt.test_fuel_cost", "profile_name": "bus_booking_dbt_profile", "target_name": "dev"} */
+13:16:05.505609 [debug]: drop(query_span_guard) (span exit/export) took 22.2µs
+13:16:05.506299 [info ]: Finished running [  1.14s] test dbt_test__audit.test_fuel_cost [pass]
+13:16:05.506493 [info ]:     Passed test  test_fuel_cost [3 of 11 in 1.15s]
+13:16:05.576336 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 150.4385ms
+13:16:05.576385 [debug]: reader.schema() took 700ns
+13:16:05.579069 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 156.5021ms
+13:16:05.579108 [debug]: reader.schema() took 600ns
+13:16:05.579201 [debug]: batch-consume loop (for res in reader) took 2.7848ms
+13:16:05.580210 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 154.4055ms
+13:16:05.580217 [debug]: batch-consume loop (for res in reader) took 1.0944ms
+13:16:05.580228 [debug]: concat_batches + normalize_result_column_names took 7.1µs
+13:16:05.580235 [debug]: record_current_span_status_from_attrs took 3.1µs
+13:16:05.580241 [debug]: Query executed on node test.bus_maintenance_dbt.not_null_int_maintenance_FUEL_COST.0594f60389:
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select FUEL_COST
+from BUS_BOOKING_DB.MAINTENANCE_DBT_DEV.int_maintenance
+where FUEL_COST is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "test.bus_maintenance_dbt.not_null_int_maintenance_FUEL_COST.0594f60389", "profile_name": "bus_booking_dbt_profile", "target_name": "dev"} */
+13:16:05.580265 [debug]: drop(query_span_guard) (span exit/export) took 26.8µs
+13:16:05.580892 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 158.4235ms
+13:16:05.580908 [debug]: concat_batches + normalize_result_column_names took 5.6µs
+13:16:05.580912 [debug]: record_current_span_status_from_attrs took 1.7µs
+13:16:05.580917 [debug]: Query executed on node test.bus_maintenance_dbt.not_null_int_maintenance_MAINTENANCE_COST.806e1117af:
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select MAINTENANCE_COST
+from BUS_BOOKING_DB.MAINTENANCE_DBT_DEV.int_maintenance
+where MAINTENANCE_COST is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "test.bus_maintenance_dbt.not_null_int_maintenance_MAINTENANCE_COST.806e1117af", "profile_name": "bus_booking_dbt_profile", "target_name": "dev"} */
+13:16:05.580931 [debug]: drop(query_span_guard) (span exit/export) took 16.5µs
+13:16:05.581010 [info ]: Finished running [  1.21s] test dbt_test__audit.not_null_int_maintenance_FUEL_COST [pass]
+13:16:05.581471 [info ]:     Passed test  not_null_int_maintenance_FUEL_COST [10 of 11 in 1.23s]
+13:16:05.582554 [info ]: Finished running [  1.21s] test dbt_test__audit.not_null_int_maintenance_MAINTENANCE_COST [pass]
+13:16:05.582701 [info ]:     Passed test  not_null_int_maintenance_MAINTENANCE_COST [9 of 11 in 1.23s]
+13:16:05.616782 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 194.218ms
+13:16:05.616820 [debug]: reader.schema() took 600ns
+13:16:05.617937 [debug]: batch-consume loop (for res in reader) took 1.0999ms
+13:16:05.618507 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 196.0379ms
+13:16:05.618527 [debug]: concat_batches + normalize_result_column_names took 8.3µs
+13:16:05.618534 [debug]: record_current_span_status_from_attrs took 3.3µs
+13:16:05.618542 [debug]: Query executed on node test.bus_maintenance_dbt.source_not_null_bus_maintenance_bronze_MAINTENANCE_CLEAN_MAINTENANCE_ID.6d57e63bc3:
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select MAINTENANCE_ID
+from BUS_BOOKING_DB.MAINTENANCE_BRONZE.MAINTENANCE_CLEAN
+where MAINTENANCE_ID is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "test.bus_maintenance_dbt.source_not_null_bus_maintenance_bronze_MAINTENANCE_CLEAN_MAINTENANCE_ID.6d57e63bc3", "profile_name": "bus_booking_dbt_profile", "target_name": "dev"} */
+13:16:05.618565 [debug]: drop(query_span_guard) (span exit/export) took 27.6µs
+13:16:05.619294 [info ]: Finished running [  1.25s] test dbt_test__audit.source_not_null_bus_maintenance_bronze_MAINTENANCE_CLEAN_MAINTENANCE_ID [pass]
+13:16:05.619397 [info ]: Finished running [  1.25s] (11 nodes, 0 skipped, 0 errors)
+13:16:05.619593 [info ]:     Passed test  source_not_null_bus_maintenance_bronze_MAINTENANCE_CLEAN_MAINTENANCE_ID [5 of 11 in 1.27s]
+13:16:05.698172 [info ]: New version available 2.0.20 (run `winget install --id dbtLabs.dbt --exact --version 2.0.20`)
+13:16:06.089364 [info ]: 
+==================== Execution Summary =====================
+Finished 'test' successfully for target 'dev' [2.0s]
+Processed: 11 tests
+Summary: 11 total | 11 success
+==================== 2026-12-21T13:28:04.226788Z | 01a298c9-af7c-76f1-9e6f-8d81e214aeb0 ====================
+13:28:04.410644 [info ]: Running compile; pass `--no-compile` to export the existing index instead.
+13:28:04.607786 [info ]: dbt 2.0.13
+13:28:04.608188 [debug]: Partial parse: kind filter = None, unique_id filter = None
+13:28:04.635577 [debug]: Partial parse: partial-load fast path — no file changes
+13:28:04.684900 [info ]: Started scheduling
+13:28:04.686848 [info ]: Finished scheduling [  0.00s]
+13:28:04.693600 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "BUS_BOOKING_DB", schema: "MAINTENANCE_BRONZE", table: "MAINTENANCE_CLEAN" }) and interval: None
+13:28:04.695967 [info ]:    Started downloading referenced relations (1 items)
+13:28:04.696833 [debug]: Snowflake driver resolved: snowflake 0.21.0.dev+dbt0.21.21
+13:28:07.012243 [debug]:    Started downloading "BUS_BOOKING_DB"."MAINTENANCE_DBT_DEV"
+13:28:07.012523 [debug]: create_debug_span(...).entered() took 76µs
+13:28:07.129782 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 116.7836ms
+13:28:07.129806 [debug]: reader.schema() took 2.4µs
+13:28:07.130589 [debug]: batch-consume loop (for res in reader) took 774.9µs
+13:28:07.131222 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 118.6703ms
+13:28:07.131278 [debug]: concat_batches + normalize_result_column_names took 46.4µs
+13:28:07.131296 [debug]: record_current_span_status_from_attrs took 11.3µs
+13:28:07.131305 [debug]: Query executed on node unknown:
+SHOW OBJECTS IN SCHEMA "BUS_BOOKING_DB"."MAINTENANCE_DBT_DEV" LIMIT 10000
+13:28:07.131323 [debug]: drop(query_span_guard) (span exit/export) took 24.2µs
+13:28:07.131398 [debug]: Downloaded [  0.12s] "BUS_BOOKING_DB"."MAINTENANCE_DBT_DEV"
+13:28:07.132338 [info ]:   Finished [  2.44s] downloading referenced relations (1 items)
+13:28:07.135283 [info ]: Started building task graph
+13:28:07.135864 [info ]: Finished building task graph [  0.00s]
+13:28:07.146545 [info ]: Started rendering (23 nodes)
+13:28:07.146788 [info ]: Started test dbt_test__audit.unique_int_maintenance_MAINTENANCE_ID
+13:28:07.146805 [debug]: Started rendering test dbt_test__audit.unique_int_maintenance_MAINTENANCE_ID
+13:28:07.146854 [info ]: Started test dbt_test__audit.test_maintenance_cost
+13:28:07.146862 [debug]: Started rendering test dbt_test__audit.test_maintenance_cost
+13:28:07.146874 [info ]: Started test dbt_test__audit.test_fuel_cost
+13:28:07.146878 [debug]: Started rendering test dbt_test__audit.test_fuel_cost
+13:28:07.146886 [info ]: Started test dbt_test__audit.test_downtime_hours
+13:28:07.146890 [debug]: Started rendering test dbt_test__audit.test_downtime_hours
+13:28:07.146899 [info ]: Started test dbt_test__audit.source_not_null_bus_maintenance_bronze_MAINTENANCE_CLEAN_MAINTENANCE_ID
+13:28:07.146903 [debug]: Started rendering test dbt_test__audit.source_not_null_bus_maintenance_bronze_MAINTENANCE_CLEAN_MAINTENANCE_ID
+13:28:07.146928 [info ]: Started test dbt_test__audit.not_null_int_maintenance_UPDATED_AT
+13:28:07.146932 [debug]: Started rendering test dbt_test__audit.not_null_int_maintenance_UPDATED_AT
+13:28:07.146945 [info ]: Started test dbt_test__audit.not_null_int_maintenance_MAINTENANCE_ID
+13:28:07.146957 [debug]: Started rendering test dbt_test__audit.not_null_int_maintenance_MAINTENANCE_ID
+13:28:07.146968 [info ]: Started test dbt_test__audit.not_null_int_maintenance_MAINTENANCE_DATE
+13:28:07.146972 [debug]: Started rendering test dbt_test__audit.not_null_int_maintenance_MAINTENANCE_DATE
+13:28:07.146979 [info ]: Started test dbt_test__audit.not_null_int_maintenance_MAINTENANCE_COST
+13:28:07.146983 [debug]: Started rendering test dbt_test__audit.not_null_int_maintenance_MAINTENANCE_COST
+13:28:07.146992 [info ]: Started test dbt_test__audit.not_null_int_maintenance_FUEL_COST
+13:28:07.146998 [debug]: Started rendering test dbt_test__audit.not_null_int_maintenance_FUEL_COST
+13:28:07.147009 [info ]: Started test dbt_test__audit.not_null_int_maintenance_BUS_ID
+13:28:07.147030 [debug]: Started rendering test dbt_test__audit.not_null_int_maintenance_BUS_ID
+13:28:07.147060 [info ]: Started snapshot MAINTENANCE_GOLD.maintenance_snapshot
+13:28:07.147065 [debug]: Started rendering snapshot MAINTENANCE_GOLD.maintenance_snapshot
+13:28:07.147077 [info ]: Started model MAINTENANCE_GOLD.kpi_maintenance_cost
+13:28:07.147081 [debug]: Started rendering model MAINTENANCE_GOLD.kpi_maintenance_cost
+13:28:07.147090 [info ]: Started model MAINTENANCE_GOLD.kpi_fuel_analysis
+13:28:07.147093 [debug]: Started rendering model MAINTENANCE_GOLD.kpi_fuel_analysis
+13:28:07.147100 [info ]: Started model MAINTENANCE_GOLD.kpi_datewise_maintenance
+13:28:07.147112 [debug]: Started rendering model MAINTENANCE_GOLD.kpi_datewise_maintenance
+13:28:07.147124 [info ]: Started model MAINTENANCE_DBT_DEV.int_maintenance_history
+13:28:07.147134 [debug]: Started rendering model MAINTENANCE_DBT_DEV.int_maintenance_history
+13:28:07.147152 [info ]: Started model MAINTENANCE_GOLD.fact_maintenance
+13:28:07.147157 [debug]: Started rendering model MAINTENANCE_GOLD.fact_maintenance
+13:28:07.147165 [info ]: Started model MAINTENANCE_GOLD.dim_maintenance
+13:28:07.147168 [debug]: Started rendering model MAINTENANCE_GOLD.dim_maintenance
+13:28:07.147176 [info ]: Started model MAINTENANCE_GOLD.dim_fuel
+13:28:07.147181 [debug]: Started rendering model MAINTENANCE_GOLD.dim_fuel
+13:28:07.147188 [info ]: Started model MAINTENANCE_GOLD.dim_date
+13:28:07.147192 [debug]: Started rendering model MAINTENANCE_GOLD.dim_date
+13:28:07.147206 [info ]: Started model MAINTENANCE_GOLD.dim_bus
+13:28:07.147210 [debug]: Started rendering model MAINTENANCE_GOLD.dim_bus
+13:28:07.147216 [info ]: Started model MAINTENANCE_DBT_DEV.int_maintenance
+13:28:07.147221 [debug]: Started rendering model MAINTENANCE_DBT_DEV.int_maintenance
+13:28:07.147234 [info ]: Started model MAINTENANCE_DBT_DEV.stg_maintenance
+13:28:07.147238 [debug]: Started rendering model MAINTENANCE_DBT_DEV.stg_maintenance
+13:28:07.156210 [debug]: Compiled SQL for node test.bus_maintenance_dbt.test_maintenance_cost at target\compiled\bus_maintenance_dbt\tests\test_maintenance_cost.sql
+13:28:07.159291 [debug]: Compiled SQL for node test.bus_maintenance_dbt.unique_int_maintenance_MAINTENANCE_ID.496db50115 at target\compiled\bus_maintenance_dbt\target\generic_tests\unique_int_maintenance_MAINTENANCE_ID.sql
+13:28:07.162270 [debug]: Compiled SQL for node model.bus_maintenance_dbt.stg_maintenance at target\compiled\bus_maintenance_dbt\models\staging\stg_maintenance.sql
+13:28:07.162969 [debug]: Compiled SQL for node snapshot.bus_maintenance_dbt.maintenance_snapshot at target\compiled\bus_maintenance_dbt\snapshots\maintenance_snapshot.sql\maintenance_snapshot.sql
+13:28:07.158583 [debug]: Finished rendering [  0.01s] test dbt_test__audit.test_maintenance_cost [success]
+13:28:07.163443 [info ]: Started analyzing (23 nodes)
+13:28:07.164175 [debug]: Started analyzing test dbt_test__audit.test_maintenance_cost
+13:28:07.164232 [debug]: Finished rendering [  0.02s] test dbt_test__audit.unique_int_maintenance_MAINTENANCE_ID [success]
+13:28:07.166152 [debug]: Started analyzing test dbt_test__audit.unique_int_maintenance_MAINTENANCE_ID
+13:28:07.166201 [debug]: Finished rendering [  0.02s] model MAINTENANCE_DBT_DEV.stg_maintenance [success]
+13:28:07.167712 [debug]: Started analyzing model MAINTENANCE_DBT_DEV.stg_maintenance
+13:28:07.168218 [debug]: Compiled SQL for node test.bus_maintenance_dbt.not_null_int_maintenance_MAINTENANCE_COST.806e1117af at target\compiled\bus_maintenance_dbt\target\generic_tests\not_null_int_maintenance_MAINTENANCE_COST.sql
+13:28:07.169113 [debug]: Compiled SQL for node test.bus_maintenance_dbt.test_fuel_cost at target\compiled\bus_maintenance_dbt\tests\test_fuel_cost.sql
+13:28:07.169854 [debug]: Compiled SQL for node test.bus_maintenance_dbt.not_null_int_maintenance_MAINTENANCE_DATE.bf7639b128 at target\compiled\bus_maintenance_dbt\target\generic_tests\not_null_int_maintenance_MAINTENANCE_DATE.sql
+13:28:07.167751 [debug]: Finished rendering [  0.02s] snapshot MAINTENANCE_GOLD.maintenance_snapshot [success]
+13:28:07.170279 [debug]: Started analyzing snapshot MAINTENANCE_GOLD.maintenance_snapshot
+13:28:07.173204 [debug]: Compiled SQL for node test.bus_maintenance_dbt.test_downtime_hours at target\compiled\bus_maintenance_dbt\tests\test_downtime_hours.sql
+13:28:07.174024 [debug]: Compiled SQL for node test.bus_maintenance_dbt.not_null_int_maintenance_MAINTENANCE_ID.60d858c3f9 at target\compiled\bus_maintenance_dbt\target\generic_tests\not_null_int_maintenance_MAINTENANCE_ID.sql
+13:28:07.170333 [debug]: Finished rendering [  0.02s] test dbt_test__audit.not_null_int_maintenance_MAINTENANCE_COST [success]
+13:28:07.174509 [debug]: Started analyzing test dbt_test__audit.not_null_int_maintenance_MAINTENANCE_COST
+13:28:07.174554 [debug]: Finished rendering [  0.03s] test dbt_test__audit.test_fuel_cost [success]
+13:28:07.175337 [debug]: Started analyzing test dbt_test__audit.test_fuel_cost
+13:28:07.175381 [debug]: Finished rendering [  0.03s] test dbt_test__audit.not_null_int_maintenance_MAINTENANCE_DATE [success]
+13:28:07.176113 [debug]: Started analyzing test dbt_test__audit.not_null_int_maintenance_MAINTENANCE_DATE
+13:28:07.176183 [debug]: Finished rendering [  0.03s] test dbt_test__audit.test_downtime_hours [success]
+13:28:07.176751 [debug]: Started analyzing test dbt_test__audit.test_downtime_hours
+13:28:07.176786 [debug]: Finished rendering [  0.03s] test dbt_test__audit.not_null_int_maintenance_MAINTENANCE_ID [success]
+13:28:07.177581 [debug]: Started analyzing test dbt_test__audit.not_null_int_maintenance_MAINTENANCE_ID
+13:28:07.177634 [debug]: Finished analyzing [  0.01s] snapshot MAINTENANCE_GOLD.maintenance_snapshot [success]
+13:28:07.178423 [info ]:  Succeeded snapshot MAINTENANCE_GOLD.maintenance_snapshot (snapshot) [12 of 23 in 0.03s]
+13:28:07.181699 [debug]: Compiled SQL for node model.bus_maintenance_dbt.kpi_datewise_maintenance at target\compiled\bus_maintenance_dbt\models\marts\kpi_datewise_maintenance.sql
+13:28:07.180590 [debug]: Finished analyzing [  0.02s] test dbt_test__audit.test_maintenance_cost [success]
+13:28:07.182662 [debug]: Compiled SQL for node model.bus_maintenance_dbt.kpi_fuel_analysis at target\compiled\bus_maintenance_dbt\models\marts\kpi_fuel_analysis.sql
+13:28:07.182995 [debug]: Compiled SQL for node test.bus_maintenance_dbt.not_null_int_maintenance_UPDATED_AT.c33e0487b1 at target\compiled\bus_maintenance_dbt\target\generic_tests\not_null_int_maintenance_UPDATED_AT.sql
+13:28:07.183090 [debug]: Compiled SQL for node model.bus_maintenance_dbt.int_maintenance at target\compiled\bus_maintenance_dbt\models\intermediate\int_maintenance.sql
+13:28:07.183303 [debug]: Compiled SQL for node model.bus_maintenance_dbt.int_maintenance_history at target\compiled\bus_maintenance_dbt\models\intermediate\int_maintenance_history.sql
+13:28:07.182294 [info ]:  Succeeded test  test_maintenance_cost (tests/test_maintenance_cost.sql) [2 of 23 in 0.03s]
+13:28:07.184689 [debug]: Finished analyzing [  0.01s] test dbt_test__audit.not_null_int_maintenance_MAINTENANCE_COST [success]
+13:28:07.189090 [debug]: Compiled SQL for node test.bus_maintenance_dbt.source_not_null_bus_maintenance_bronze_MAINTENANCE_CLEAN_MAINTENANCE_ID.6d57e63bc3 at target\compiled\bus_maintenance_dbt\target\generic_tests\source_not_null_bus_maintenanc_7aaa44d028b1b5c415b9a56b4ad6dd81.sql
+13:28:07.189381 [debug]: Compiled SQL for node test.bus_maintenance_dbt.not_null_int_maintenance_BUS_ID.fcab76061c at target\compiled\bus_maintenance_dbt\target\generic_tests\not_null_int_maintenance_BUS_ID.sql
+13:28:07.189528 [debug]: Compiled SQL for node test.bus_maintenance_dbt.not_null_int_maintenance_FUEL_COST.0594f60389 at target\compiled\bus_maintenance_dbt\target\generic_tests\not_null_int_maintenance_FUEL_COST.sql
+13:28:07.185894 [info ]:  Succeeded test  not_null_int_maintenance_MAINTENANCE_COST (models/intermediate/schema.yml:23:13) [9 of 23 in 0.03s]
+13:28:07.190215 [debug]: Finished analyzing [  0.01s] test dbt_test__audit.test_fuel_cost [success]
+13:28:07.190931 [info ]:  Succeeded test  test_fuel_cost (tests/test_fuel_cost.sql) [3 of 23 in 0.04s]
+13:28:07.191978 [debug]: Finished analyzing [  0.02s] test dbt_test__audit.not_null_int_maintenance_MAINTENANCE_DATE [success]
+13:28:07.192528 [info ]:  Succeeded test  not_null_int_maintenance_MAINTENANCE_DATE (models/intermediate/schema.yml:19:13) [8 of 23 in 0.04s]
+13:28:07.197344 [debug]: Compiled SQL for node model.bus_maintenance_dbt.dim_maintenance at target\compiled\bus_maintenance_dbt\models\marts\dim_maintenance.sql
+13:28:07.197322 [debug]: Compiled SQL for node model.bus_maintenance_dbt.dim_fuel at target\compiled\bus_maintenance_dbt\models\marts\dim_fuel.sql
+13:28:07.197537 [debug]: Compiled SQL for node model.bus_maintenance_dbt.kpi_maintenance_cost at target\compiled\bus_maintenance_dbt\models\marts\kpi_maintenance_cost.sql
+13:28:07.197846 [debug]: Compiled SQL for node model.bus_maintenance_dbt.fact_maintenance at target\compiled\bus_maintenance_dbt\models\marts\fact_maintenance.sql
+13:28:07.193959 [debug]: Finished analyzing [  0.02s] test dbt_test__audit.test_downtime_hours [success]
+13:28:07.198045 [debug]: Compiled SQL for node model.bus_maintenance_dbt.dim_date at target\compiled\bus_maintenance_dbt\models\marts\dim_date.sql
+13:28:07.198198 [debug]: Compiled SQL for node model.bus_maintenance_dbt.dim_bus at target\compiled\bus_maintenance_dbt\models\marts\dim_bus.sql
+13:28:07.198052 [info ]:  Succeeded test  test_downtime_hours (tests/test_downtime_hours.sql) [4 of 23 in 0.05s]
+13:28:07.199189 [debug]: Finished analyzing [  0.03s] test dbt_test__audit.unique_int_maintenance_MAINTENANCE_ID [success]
+13:28:07.199696 [info ]:  Succeeded test  unique_int_maintenance_MAINTENANCE_ID (models/intermediate/schema.yml:10:13) [1 of 23 in 0.05s]
+13:28:07.200330 [debug]: Finished rendering [  0.05s] model MAINTENANCE_GOLD.kpi_datewise_maintenance [success]
+13:28:07.200475 [debug]: Started analyzing model MAINTENANCE_GOLD.kpi_datewise_maintenance
+13:28:07.200509 [debug]: Finished rendering [  0.05s] model MAINTENANCE_GOLD.kpi_fuel_analysis [success]
+13:28:07.200639 [debug]: Started analyzing model MAINTENANCE_GOLD.kpi_fuel_analysis
+13:28:07.200669 [debug]: Finished rendering [  0.05s] test dbt_test__audit.not_null_int_maintenance_UPDATED_AT [success]
+13:28:07.200769 [debug]: Started analyzing test dbt_test__audit.not_null_int_maintenance_UPDATED_AT
+13:28:07.200794 [debug]: Finished rendering [  0.05s] model MAINTENANCE_DBT_DEV.int_maintenance [success]
+13:28:07.200898 [debug]: Started analyzing model MAINTENANCE_DBT_DEV.int_maintenance
+13:28:07.200934 [debug]: Finished rendering [  0.05s] model MAINTENANCE_DBT_DEV.int_maintenance_history [success]
+13:28:07.201061 [debug]: Started analyzing model MAINTENANCE_DBT_DEV.int_maintenance_history
+13:28:07.201088 [debug]: Finished rendering [  0.05s] test dbt_test__audit.source_not_null_bus_maintenance_bronze_MAINTENANCE_CLEAN_MAINTENANCE_ID [success]
+13:28:07.201203 [debug]: Started analyzing test dbt_test__audit.source_not_null_bus_maintenance_bronze_MAINTENANCE_CLEAN_MAINTENANCE_ID
+13:28:07.201234 [debug]: Finished rendering [  0.05s] test dbt_test__audit.not_null_int_maintenance_BUS_ID [success]
+13:28:07.201327 [debug]: Started analyzing test dbt_test__audit.not_null_int_maintenance_BUS_ID
+13:28:07.201352 [debug]: Finished rendering [  0.05s] test dbt_test__audit.not_null_int_maintenance_FUEL_COST [success]
+13:28:07.201490 [debug]: Started analyzing test dbt_test__audit.not_null_int_maintenance_FUEL_COST
+13:28:07.201518 [debug]: Finished rendering [  0.05s] model MAINTENANCE_GOLD.kpi_maintenance_cost [success]
+13:28:07.201636 [debug]: Started analyzing model MAINTENANCE_GOLD.kpi_maintenance_cost
+13:28:07.201664 [debug]: Finished rendering [  0.05s] model MAINTENANCE_GOLD.dim_maintenance [success]
+13:28:07.201787 [debug]: Started analyzing model MAINTENANCE_GOLD.dim_maintenance
+13:28:07.201891 [debug]: Finished rendering [  0.05s] model MAINTENANCE_GOLD.dim_fuel [success]
+13:28:07.202177 [debug]: Started analyzing model MAINTENANCE_GOLD.dim_fuel
+13:28:07.202223 [debug]: Finished rendering [  0.06s] model MAINTENANCE_GOLD.fact_maintenance [success]
+13:28:07.203324 [debug]: Started analyzing model MAINTENANCE_GOLD.fact_maintenance
+13:28:07.203373 [debug]: Finished rendering [  0.06s] model MAINTENANCE_GOLD.dim_date [success]
+13:28:07.204435 [debug]: Started analyzing model MAINTENANCE_GOLD.dim_date
+13:28:07.204477 [debug]: Finished rendering [  0.06s] model MAINTENANCE_GOLD.dim_bus [success]
+13:28:07.206777 [info ]: Finished rendering [  0.06s] (23 nodes, 0 skipped, 0 errors)
+13:28:07.207715 [debug]: Started analyzing model MAINTENANCE_GOLD.dim_bus
+13:28:07.207831 [debug]: Finished analyzing [  0.03s] test dbt_test__audit.not_null_int_maintenance_MAINTENANCE_ID [success]
+13:28:07.209068 [info ]:  Succeeded test  not_null_int_maintenance_MAINTENANCE_ID (models/intermediate/schema.yml:11:13) [7 of 23 in 0.06s]
+13:28:07.210365 [debug]: Finished analyzing [  0.04s] model MAINTENANCE_DBT_DEV.stg_maintenance [success]
+13:28:07.210563 [info ]:  Succeeded model MAINTENANCE_DBT_DEV.stg_maintenance (view) [23 of 23 in 0.06s]
+13:28:07.211433 [debug]: Finished analyzing [  0.01s] test dbt_test__audit.not_null_int_maintenance_UPDATED_AT [success]
+13:28:07.211573 [info ]:  Succeeded test  not_null_int_maintenance_UPDATED_AT (models/intermediate/schema.yml:31:13) [6 of 23 in 0.06s]
+13:28:07.212578 [debug]: Finished analyzing [  0.01s] test dbt_test__audit.source_not_null_bus_maintenance_bronze_MAINTENANCE_CLEAN_MAINTENANCE_ID [success]
+13:28:07.212806 [info ]:  Succeeded test  source_not_null_bus_maintenance_bronze_MAINTENANCE_CLEAN_MAINTENANCE_ID (models/staging/sources.yml:14:17) [5 of 23 in 0.07s]
+13:28:07.213523 [debug]: Finished analyzing [  0.01s] test dbt_test__audit.not_null_int_maintenance_BUS_ID [success]
+13:28:07.213661 [info ]:  Succeeded test  not_null_int_maintenance_BUS_ID (models/intermediate/schema.yml:15:13) [11 of 23 in 0.07s]
+13:28:07.214678 [debug]: Finished analyzing [  0.01s] test dbt_test__audit.not_null_int_maintenance_FUEL_COST [success]
+13:28:07.214862 [info ]:  Succeeded test  not_null_int_maintenance_FUEL_COST (models/intermediate/schema.yml:27:13) [10 of 23 in 0.07s]
+13:28:07.215462 [debug]: Finished analyzing [  0.01s] model MAINTENANCE_GOLD.kpi_maintenance_cost [success]
+13:28:07.215585 [info ]:  Succeeded model MAINTENANCE_GOLD.kpi_maintenance_cost (table) [13 of 23 in 0.07s]
+13:28:07.216371 [debug]: Finished analyzing [  0.01s] model MAINTENANCE_GOLD.dim_maintenance [success]
+13:28:07.216527 [info ]:  Succeeded model MAINTENANCE_GOLD.dim_maintenance (table) [18 of 23 in 0.07s]
+13:28:07.217164 [debug]: Finished analyzing [  0.02s] model MAINTENANCE_GOLD.kpi_fuel_analysis [success]
+13:28:07.217299 [info ]:  Succeeded model MAINTENANCE_GOLD.kpi_fuel_analysis (table) [14 of 23 in 0.07s]
+13:28:07.218302 [debug]: Finished analyzing [  0.02s] model MAINTENANCE_DBT_DEV.int_maintenance [success]
+13:28:07.218916 [info ]:  Succeeded model MAINTENANCE_DBT_DEV.int_maintenance (incremental) [22 of 23 in 0.07s]
+13:28:07.220021 [debug]: Finished analyzing [  0.02s] model MAINTENANCE_GOLD.kpi_datewise_maintenance [success]
+13:28:07.220154 [info ]:  Succeeded model MAINTENANCE_GOLD.kpi_datewise_maintenance (table) [15 of 23 in 0.07s]
+13:28:07.220837 [debug]: Finished analyzing [  0.02s] model MAINTENANCE_DBT_DEV.int_maintenance_history [success]
+13:28:07.220987 [info ]:  Succeeded model MAINTENANCE_DBT_DEV.int_maintenance_history (table) [16 of 23 in 0.07s]
+13:28:07.221737 [debug]: Finished analyzing [  0.02s] model MAINTENANCE_GOLD.dim_fuel [success]
+13:28:07.222098 [info ]:  Succeeded model MAINTENANCE_GOLD.dim_fuel (table) [19 of 23 in 0.07s]
+13:28:07.223056 [debug]: Finished analyzing [  0.02s] model MAINTENANCE_GOLD.dim_bus [success]
+13:28:07.223201 [info ]:  Succeeded model MAINTENANCE_GOLD.dim_bus (table) [21 of 23 in 0.07s]
+13:28:07.223754 [debug]: Finished analyzing [  0.02s] model MAINTENANCE_GOLD.dim_date [success]
+13:28:07.223881 [info ]:  Succeeded model MAINTENANCE_GOLD.dim_date (table) [20 of 23 in 0.07s]
+13:28:07.227580 [debug]: Finished analyzing [  0.02s] model MAINTENANCE_GOLD.fact_maintenance [success]
+13:28:07.227777 [info ]: Finished analyzing [  0.06s] (23 nodes, 0 skipped, 0 errors)
+13:28:07.228355 [info ]:  Succeeded model MAINTENANCE_GOLD.fact_maintenance (table) [17 of 23 in 0.08s]
+13:28:07.763742 [debug]: DuckDB driver resolved: duckdb_extended 0.21.0.dev+dbt0.0.32
+13:28:14.972342 [info ]: Generated C:\Users\10364841\BUS_BOOKING_DBT\MAINTENANCE_MODULE\target (reading info_schema/v1/) — no column lineage; rerun with `--static-analysis strict` to include it
+13:28:14.972543 [info ]: Host the contents of C:\Users\10364841\BUS_BOOKING_DBT\MAINTENANCE_MODULE\target on any static file server. Note that this publishes everything else in the target directory too, including compiled SQL and any stored test failures.
+13:28:15.163626 [info ]: 
+==================== Execution Summary =====================
+Finished 'docs' successfully [10.9s]
+==================== 2026-12-21T13:28:20.536799Z | 01a298c9-ef31-7e41-a776-1b27f74af2e3 ====================
+13:28:20.790364 [debug]: DuckDB driver resolved: duckdb_extended 0.21.0.dev+dbt0.0.32
+13:28:22.579422 [info ]: started
+13:30:50.358417 [info ]: shutdown signal received; draining in-flight requests

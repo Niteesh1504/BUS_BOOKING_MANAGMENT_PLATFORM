@@ -1,17 +1,17 @@
 {
   "target_dir": "C:\\Users\\10364841\\BUS_BOOKING_DBT\\MAINTENANCE_MODULE\\target",
   "fingerprints": {
-    "manifest.json": {
-      "size": 670865,
-      "modified_secs": 1797776882
-    },
     "semantic_manifest.json": {
       "size": 234,
-      "modified_secs": 1797776874
+      "modified_secs": 1797858964
+    },
+    "manifest.json": {
+      "size": 676941,
+      "modified_secs": 1797859687
     },
     "run_results.json": {
-      "size": 22330,
-      "modified_secs": 1797776882
+      "size": 404,
+      "modified_secs": 1797859687
     }
   },
   "write_source": "DirectWrite",

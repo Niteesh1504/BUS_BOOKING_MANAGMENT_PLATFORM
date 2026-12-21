@@ -4,7 +4,7 @@
 
 
 
-create or replace transient  table BUS_BOOKING_DB.MAINTENANCE_DBT_DEV_MAINTENANCE_GOLD.kpi_fuel_analysis
+create or replace transient  table BUS_BOOKING_DB.MAINTENANCE_GOLD.kpi_fuel_analysis
     
     
     
@@ -14,7 +14,7 @@ create or replace transient  table BUS_BOOKING_DB.MAINTENANCE_DBT_DEV_MAINTENANC
 WITH SOURCE_DATA AS (
 
     SELECT *
-    FROM BUS_BOOKING_DB.MAINTENANCE_DBT_DEV_MAINTENANCE_GOLD.fact_maintenance
+    FROM BUS_BOOKING_DB.MAINTENANCE_GOLD.fact_maintenance
 
 ),
 

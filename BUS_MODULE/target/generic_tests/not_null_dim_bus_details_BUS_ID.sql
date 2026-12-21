@@ -1,0 +1,1 @@
+{{ test_not_null(column_name="BUS_ID", model=get_where_subquery(ref('dim_bus_details'))) }}

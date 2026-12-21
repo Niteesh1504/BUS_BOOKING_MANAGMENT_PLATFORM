@@ -1,0 +1,1 @@
+{{ snapshot_trip_details_snapshot() }}
