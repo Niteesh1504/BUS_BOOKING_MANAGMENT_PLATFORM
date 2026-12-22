@@ -14,7 +14,7 @@ create or replace transient  table BUS_BOOKING_DB.MAINTENANCE_GOLD.dim_bus
 WITH SOURCE_DATA AS (
 
     SELECT *
-    FROM BUS_BOOKING_DB.MAINTENANCE_DBT_DEV.int_maintenance
+    FROM BUS_BOOKING_DB.MAINTENANCE_SILVER.int_maintenance
 
 ),
 

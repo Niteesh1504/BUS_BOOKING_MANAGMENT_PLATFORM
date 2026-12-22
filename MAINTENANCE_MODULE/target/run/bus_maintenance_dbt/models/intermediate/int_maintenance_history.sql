@@ -4,7 +4,7 @@
 
 
 
-create or replace transient  table BUS_BOOKING_DB.MAINTENANCE_DBT_DEV.int_maintenance_history
+create or replace transient  table BUS_BOOKING_DB.MAINTENANCE_SILVER.int_maintenance_history
     
     
     
@@ -14,7 +14,7 @@ create or replace transient  table BUS_BOOKING_DB.MAINTENANCE_DBT_DEV.int_mainte
 WITH STANDARDIZED_DATA AS (
 
     SELECT *
-    FROM BUS_BOOKING_DB.MAINTENANCE_DBT_DEV.stg_maintenance
+    FROM BUS_BOOKING_DB.MAINTENANCE_SILVER.stg_maintenance
 
 ),
 

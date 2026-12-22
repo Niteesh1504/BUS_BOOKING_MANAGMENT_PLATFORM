@@ -17,9 +17,11 @@ models:
   bus_maintenance_dbt:
     staging:
       +materialized: view
+      +schema: MAINTENANCE_SILVER
 
     intermediate:
       +materialized: incremental
+      +schema: MAINTENANCE_SILVER
 
     marts:
       +materialized: table

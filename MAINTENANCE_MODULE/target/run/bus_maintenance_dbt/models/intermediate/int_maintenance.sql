@@ -12,8 +12,8 @@
 
     
 
-    merge into BUS_BOOKING_DB.MAINTENANCE_DBT_DEV.int_maintenance as DBT_INTERNAL_DEST
-        using BUS_BOOKING_DB.MAINTENANCE_DBT_DEV.int_maintenance__dbt_tmp as DBT_INTERNAL_SOURCE
+    merge into BUS_BOOKING_DB.MAINTENANCE_SILVER.int_maintenance as DBT_INTERNAL_DEST
+        using BUS_BOOKING_DB.MAINTENANCE_SILVER.int_maintenance__dbt_tmp as DBT_INTERNAL_SOURCE
         on ((DBT_INTERNAL_SOURCE.MAINTENANCE_ID = DBT_INTERNAL_DEST.MAINTENANCE_ID))
 
     

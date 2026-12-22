@@ -3,7 +3,7 @@
 WITH SOURCE_DATA AS (
 
     SELECT *
-    FROM BUS_BOOKING_DB.MAINTENANCE_DBT_DEV.stg_maintenance
+    FROM BUS_BOOKING_DB.MAINTENANCE_SILVER.stg_maintenance
 
 ),
 
@@ -19,7 +19,7 @@ NEW_OR_CHANGED_RECORDS AS (
             MAX(LOAD_TIMESTAMP),
             '1900-01-01'::TIMESTAMP_LTZ
         )
-        FROM BUS_BOOKING_DB.MAINTENANCE_DBT_DEV.int_maintenance
+        FROM BUS_BOOKING_DB.MAINTENANCE_SILVER.int_maintenance
     )
 
     

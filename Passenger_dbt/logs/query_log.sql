@@ -1,10 +1,10 @@
--- created_at: 2026-12-21T13:37:18.872683700+00:00
--- finished_at: 2026-12-21T13:37:18.965553700+00:00
--- elapsed: 92ms
+-- created_at: 2026-12-22T10:37:25.392650700+00:00
+-- finished_at: 2026-12-22T10:37:25.521463700+00:00
+-- elapsed: 128ms
 -- outcome: success
 -- dialect: snowflake
 -- node_id: not available
--- query_id: 01c93832-0001-8d7d-0000-39a10013983a
+-- query_id: 01c93d1e-000e-4842-0003-631e001b2ce2
 -- desc: not provided
 select 1 as id;
 

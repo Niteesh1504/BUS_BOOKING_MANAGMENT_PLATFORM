@@ -1,0 +1,57 @@
+bus_booking_project_profile:
+  target: dev
+
+  outputs:
+    dev:
+      type: snowflake
+      account: NRYVJTS-BV89073
+      user: NITEESH
+      password: "Nitees_h@123456"
+      role: ACCOUNTADMIN
+      database: BUS_BOOKING_DB
+      warehouse: BUS_BOOKING_WH
+      schema: BUS_DBT_DEV
+      threads: 5
+
+bus_booking_dbt_profile:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      threads: 16
+      account: NRYVJTS-BV89073
+      user: NITEESH
+      database: BUS_BOOKING_DB
+      warehouse: BUS_BOOKING_WH
+      schema: MAINTENANCE_DBT_DEV
+      password: Nitees_h@123456
+      role: ACCOUNTADMIN
+
+bus_booking_project_2_profile:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      account: NRYVJTS-BV89073
+      user: NITEESH
+      password: "Nitees_h@123456"
+      role: ACCOUNTADMIN
+      database: BUS_BOOKING_DB
+      warehouse: BUS_BOOKING_WH
+      schema: TRIP_DBT_DEV
+      threads: 5
+
+Passenger_profile:
+  target: dev
+
+  outputs:
+    dev:
+      type: snowflake
+      account: NRYVJTS-BV89073
+      user: NITEESH
+      password: "Nitees_h@123456"
+      role: ACCOUNTADMIN
+      database: BUS_BOOKING_DB
+      warehouse: BUS_BOOKING_WH
+      schema: PASSENGER_DBT_DEV
+      threads: 5

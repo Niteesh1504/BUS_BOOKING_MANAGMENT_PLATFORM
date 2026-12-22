@@ -1,5 +1,5 @@
 
-  create or replace   view BUS_BOOKING_DB.MAINTENANCE_DBT_DEV.stg_maintenance
+  create or replace   view BUS_BOOKING_DB.MAINTENANCE_SILVER.stg_maintenance
   
   
   
