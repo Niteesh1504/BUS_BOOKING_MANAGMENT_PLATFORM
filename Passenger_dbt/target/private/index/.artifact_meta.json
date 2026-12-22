@@ -1,17 +1,17 @@
 {
   "target_dir": "C:\\Users\\10364841\\BUS_BOOKING_DBT\\Passenger_dbt\\target",
   "fingerprints": {
+    "manifest.json": {
+      "size": 656211,
+      "modified_secs": 1797932016
+    },
     "run_results.json": {
-      "size": 404,
-      "modified_secs": 1797860105
+      "size": 23987,
+      "modified_secs": 1797932016
     },
     "semantic_manifest.json": {
       "size": 234,
-      "modified_secs": 1797860098
-    },
-    "manifest.json": {
-      "size": 656211,
-      "modified_secs": 1797860105
+      "modified_secs": 1797932004
     }
   },
   "write_source": "DirectWrite",

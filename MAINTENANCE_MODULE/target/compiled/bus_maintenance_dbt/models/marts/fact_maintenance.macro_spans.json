@@ -47,8 +47,8 @@
         },
         "stop": {
           "line": 6,
-          "col": 60,
-          "index": 102
+          "col": 59,
+          "index": 101
         }
       }
     },
@@ -69,12 +69,12 @@
         "start": {
           "line": 38,
           "col": 15,
-          "index": 540
+          "index": 539
         },
         "stop": {
           "line": 38,
           "col": 54,
-          "index": 579
+          "index": 578
         }
       }
     },
@@ -95,12 +95,12 @@
         "start": {
           "line": 41,
           "col": 15,
-          "index": 631
+          "index": 630
         },
         "stop": {
           "line": 41,
           "col": 62,
-          "index": 678
+          "index": 677
         }
       }
     },
@@ -121,12 +121,12 @@
         "start": {
           "line": 46,
           "col": 15,
-          "index": 860
+          "index": 859
         },
         "stop": {
           "line": 46,
           "col": 55,
-          "index": 900
+          "index": 899
         }
       }
     },
@@ -147,12 +147,12 @@
         "start": {
           "line": 49,
           "col": 15,
-          "index": 972
+          "index": 971
         },
         "stop": {
           "line": 49,
           "col": 55,
-          "index": 1012
+          "index": 1011
         }
       }
     }

@@ -88765,3 +88765,3668 @@ Finished 'debug' successfully for target 'dev' [2.7s]
 13:47:59.644280 [info ]: 
 ==================== Execution Summary =====================
 Finished 'docs' successfully [12m 45s]
+==================== 2026-12-22T09:28:17.314845Z | 01a29d14-849c-7681-a2ef-d898d4ac3a97 ====================
+09:28:17.315011 [info ]: dbt 2.0.13
+09:28:17.315341 [info ]: Started loading project
+09:28:17.324993 [info ]: Loading profiles.yml
+09:28:17.326008 [info ]: Finished loading project [  0.01s]
+09:28:17.326159 [info ]: Started debugging
+09:28:17.326229 [info ]: Debugging profile: dev
+09:28:17.326341 [info ]: Debugging dbt version: 2.0.13
+09:28:17.326438 [info ]: Debugging platform: windows x86_64 (windows)
+09:28:17.326540 [info ]: Debugging adapter type: snowflake (remote)
+09:28:17.462738 [info ]: Debugging dependencies:
+  git: OK
+09:28:17.463106 [info ]: Debugging connection:
+  "account": "NRYVJTS-BV89073",
+  "user": "NITEESH",
+  "database": "BUS_BOOKING_DB",
+  "warehouse": "BUS_BOOKING_WH",
+  "schema": "PASSENGER_DBT_DEV",
+  "role": "ACCOUNTADMIN"
+09:28:17.463840 [debug]: Snowflake driver resolved: snowflake 0.21.0.dev+dbt0.21.21
+09:28:22.372796 [debug]: borrow_tlocal_connection() took 4.9090144s
+09:28:22.374239 [debug]: create_debug_span(...).entered() took 42.3µs
+09:28:22.481598 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 107.2527ms
+09:28:22.481658 [debug]: reader.schema() took 6.5µs
+09:28:22.489651 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 115.3862ms
+09:28:22.489762 [debug]: concat_batches + normalize_result_column_names took 70.8µs
+09:28:22.489842 [debug]: record_current_span_status_from_attrs took 59.1µs
+09:28:22.489883 [debug]: Query executed on node unknown:
+select 1 as id
+09:28:22.489924 [debug]: drop(query_span_guard) (span exit/export) took 58.4µs
+09:28:22.490243 [debug]: adapter.execute() (full call, incl. adbc_execute_with_options) took 117.4178ms
+09:28:22.490314 [info ]: Debugging connection test: OK (5.0s)
+09:28:22.491305 [info ]: Debugged All checks passed!
+09:28:22.491659 [info ]: Finished debugging [  5.17s]
+09:28:22.493000 [info ]: New version available 2.0.20 (run `winget install --id dbtLabs.dbt --exact --version 2.0.20`)
+09:28:22.689222 [info ]: 
+==================== Execution Summary =====================
+Finished 'debug' successfully for target 'dev' [5.4s]
+==================== 2026-12-22T09:28:30.098618Z | 01a29d14-b5f2-78f1-9cc4-7e17793cc8cd ====================
+09:28:30.098786 [info ]: dbt 2.0.13
+09:28:30.099108 [info ]: Started loading project
+09:28:30.108594 [info ]: Loading profiles.yml
+09:28:30.122489 [debug]:    Started loading packages
+09:28:30.134181 [debug]:     Loaded [  0.01s] packages
+09:28:30.135301 [info ]: Finished loading project [  0.04s]
+09:28:30.136217 [info ]: Started parsing (9 nodes)
+09:28:30.168584 [debug]: Finished parsing models/staging/sources.yml [  0.00s]
+09:28:30.168868 [debug]:    Started building model nodes
+09:28:30.168896 [debug]:    Started building model nodes
+09:28:30.168906 [debug]:   Finished [  0.00s] building model nodes
+09:28:30.168912 [debug]:   Finished [  0.00s] building model nodes
+09:28:30.169427 [debug]:    Started resolving data tests
+09:28:30.169428 [debug]:    Started resolving data tests
+09:28:30.169496 [debug]:   Finished [  0.00s] resolving data tests
+09:28:30.169503 [debug]:   Finished [  0.00s] resolving data tests
+09:28:30.169682 [debug]: Finished parsing tests/schema.yml [  0.00s]
+09:28:30.173988 [debug]: Finished parsing snapshots\passenger_snapshot.sql [  0.00s]
+09:28:30.177696 [debug]: Finished parsing models/intermediate/int_passenger_history.sql [  0.00s]
+09:28:30.179421 [debug]: Finished parsing models/intermediate/int_passengers.sql [  0.00s]
+09:28:30.180954 [debug]: Finished parsing models/marts/dim_bookings.sql [  0.00s]
+09:28:30.182912 [debug]: Finished parsing models/marts/dim_passengers.sql [  0.00s]
+09:28:30.184385 [debug]: Finished parsing models/marts/fact_booking_revenue.sql [  0.00s]
+09:28:30.185613 [debug]: Finished parsing models/staging/stg_passengers.sql [  0.00s]
+09:28:30.185849 [debug]:    Started building model nodes
+09:28:30.206780 [debug]:   Finished [  0.02s] building model nodes
+09:28:30.208303 [debug]:    Started resolving data tests
+09:28:30.209188 [debug]: Finished parsing target\generic_tests\not_null_int_passenger_history_booking_id.sql [  0.00s]
+09:28:30.209970 [debug]: Finished parsing target\generic_tests\not_null_int_passenger_history_is_current.sql [  0.00s]
+09:28:30.210549 [debug]: Finished parsing target\generic_tests\not_null_int_passenger_history_valid_from.sql [  0.00s]
+09:28:30.211142 [debug]: Finished parsing target\generic_tests\not_null_int_passengers_booking_id.sql [  0.00s]
+09:28:30.211856 [debug]: Finished parsing target\generic_tests\unique_int_passengers_booking_id.sql [  0.00s]
+09:28:30.212498 [debug]: Finished parsing target\generic_tests\not_null_stg_passengers_booking_id.sql [  0.00s]
+09:28:30.213223 [debug]: Finished parsing target\generic_tests\accepted_values_stg_passengers_f87c3668137960d1cc163748442007fd.sql [  0.00s]
+09:28:30.213771 [debug]: Finished parsing target\generic_tests\not_null_stg_passengers_email_id.sql [  0.00s]
+09:28:30.214320 [debug]: Finished parsing target\generic_tests\not_null_stg_passengers_passenger_id.sql [  0.00s]
+09:28:30.214937 [debug]: Finished parsing target\generic_tests\not_null_stg_passengers_passenger_name.sql [  0.00s]
+09:28:30.215553 [debug]: Finished parsing target\generic_tests\accepted_values_stg_passengers_0df2f4065098cd0614126c2d036d4b5b.sql [  0.00s]
+09:28:30.216192 [debug]: Finished parsing target\generic_tests\not_null_stg_passengers_ticket_price.sql [  0.00s]
+09:28:30.216813 [debug]: Finished parsing target\generic_tests\not_null_stg_passengers_trip_id.sql [  0.00s]
+09:28:30.219215 [debug]:   Finished [  0.01s] resolving data tests
+09:28:30.219675 [debug]:    Started typechecking macros
+09:28:30.301252 [debug]:   Finished [  0.08s] typechecking macros
+09:28:30.302622 [info ]: Finished parsing [  0.17s] (9 nodes, 0 skipped, 0 errors)
+09:28:30.353749 [info ]: Started scheduling
+09:28:30.354089 [info ]: Finished scheduling [  0.00s]
+09:28:30.357457 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "BUS_BOOKING_DB", schema: "PASSENGER_BRONZE", table: "PASSENGERS_REVENUE_VALID" }) and interval: None
+09:28:30.358893 [info ]:    Started downloading referenced relations (1 items)
+09:28:30.359631 [debug]: Snowflake driver resolved: snowflake 0.21.0.dev+dbt0.21.21
+09:28:31.850166 [debug]:    Started downloading "BUS_BOOKING_DB"."PASSENGER_SILVER"
+09:28:31.850239 [debug]: create_debug_span(...).entered() took 15.7µs
+09:28:32.116705 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 266.3795ms
+09:28:32.116748 [debug]: reader.schema() took 4.8µs
+09:28:32.118098 [debug]: batch-consume loop (for res in reader) took 1.3316ms
+09:28:32.119543 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 269.2856ms
+09:28:32.119648 [debug]: concat_batches + normalize_result_column_names took 78.9µs
+09:28:32.119680 [debug]: record_current_span_status_from_attrs took 20.4µs
+09:28:32.119702 [debug]: Query executed on node unknown:
+SHOW OBJECTS IN SCHEMA "BUS_BOOKING_DB"."PASSENGER_SILVER" LIMIT 10000
+09:28:32.119749 [debug]: drop(query_span_guard) (span exit/export) took 54.3µs
+09:28:32.119808 [debug]: Downloaded [  0.27s] "BUS_BOOKING_DB"."PASSENGER_SILVER"
+09:28:32.120399 [info ]:   Finished [  1.76s] downloading referenced relations (1 items)
+09:28:32.124527 [info ]: Started building task graph
+09:28:32.125311 [info ]: Finished building task graph [  0.00s]
+09:28:32.143985 [debug]: create_debug_span(...).entered() took 12.5µs
+09:28:32.265488 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 121.3911ms
+09:28:32.265510 [debug]: reader.schema() took 400ns
+09:28:32.266417 [debug]: batch-consume loop (for res in reader) took 895.6µs
+09:28:32.266993 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 122.9884ms
+09:28:32.267032 [debug]: concat_batches + normalize_result_column_names took 24.9µs
+09:28:32.267039 [debug]: record_current_span_status_from_attrs took 2.7µs
+09:28:32.267045 [debug]: Query executed on node unknown:
+show terse schemas in database BUS_BOOKING_DB
+    limit 10000
+/* {"app": "dbt", "connection_name": "", "dbt_version": "2.0.0", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:28:32.267065 [debug]: drop(query_span_guard) (span exit/export) took 22.1µs
+09:28:32.267568 [info ]: Started rendering (20 nodes)
+09:28:32.267750 [info ]: Started model PASSENGER_SILVER.stg_passengers
+09:28:32.267777 [debug]: Started rendering model PASSENGER_SILVER.stg_passengers
+09:28:32.272815 [debug]: Compiled SQL for node model.Passenger_dbt.stg_passengers at target\compiled\Passenger_dbt\models\staging\stg_passengers.sql
+09:28:32.273097 [debug]: Finished rendering [  0.01s] model PASSENGER_SILVER.stg_passengers [success]
+09:28:32.273380 [info ]: Started analyzing (20 nodes)
+09:28:32.273647 [debug]: Started analyzing model PASSENGER_SILVER.stg_passengers
+09:28:32.312385 [debug]: Finished analyzing [  0.04s] model PASSENGER_SILVER.stg_passengers [success]
+09:28:32.312748 [info ]: Started running (20 nodes)
+09:28:32.312819 [info ]: Started running model PASSENGER_SILVER.stg_passengers
+09:28:32.316446 [debug]: Writing runtime sql for node "model.Passenger_dbt.stg_passengers"
+09:28:32.318677 [debug]: create_debug_span(...).entered() took 12.3µs
+09:28:33.593383 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 1.2745771s
+09:28:33.593489 [debug]: reader.schema() took 1µs
+09:28:33.598379 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 1.279682s
+09:28:33.598438 [debug]: concat_batches + normalize_result_column_names took 37µs
+09:28:33.598449 [debug]: record_current_span_status_from_attrs took 6.9µs
+09:28:33.598464 [debug]: Query executed on node model.Passenger_dbt.stg_passengers:
+create or replace transient  table BUS_BOOKING_DB.PASSENGER_SILVER.stg_passengers
+    
+    
+    
+    
+    as (
+
+
+WITH SOURCE_DATA AS (
+
+    SELECT
+        TRIM(BOOKING_ID) AS BOOKING_ID,
+
+        TRIM(TRIP_ID) AS TRIP_ID,
+
+        TRIM(PASSENGER_ID) AS PASSENGER_ID,
+
+        INITCAP(TRIM(PASSENGER_NAME)) AS PASSENGER_NAME,
+        TRIM(PHONE_NO) AS PHONE_NO,
+       
+        LOWER(TRIM(EMAIL_ID)) AS EMAIL_ID,
+
+        COALESCE(
+            TRY_TO_TIMESTAMP_NTZ(
+                TRIM(TO_VARCHAR(BOOKING_DATE)),
+                'MM/DD/YYYY HH24:MI'
+            ),
+            TRY_TO_TIMESTAMP_NTZ(
+                TRIM(TO_VARCHAR(BOOKING_DATE))
+            )
+        ) AS BOOKING_DATE,
+
+        UPPER(TRIM(SEAT_NUMBER)) AS SEAT_NUMBER,
+
+        TRY_TO_DECIMAL(
+            TO_VARCHAR(TICKET_PRICE), 12, 2
+        ) AS TICKET_PRICE,
+
+        UPPER(TRIM(BOOKING_STATUS)) AS BOOKING_STATUS,
+
+        COALESCE(
+            TRY_TO_TIMESTAMP_NTZ(
+                TRIM(TO_VARCHAR(UPDATED_AT)),
+                'MM/DD/YYYY HH24:MI'
+            ),
+            TRY_TO_TIMESTAMP_NTZ(
+                TRIM(TO_VARCHAR(UPDATED_AT))
+            )
+        ) AS UPDATED_AT,
+
+        TRIM(PAYMENT_ID) AS PAYMENT_ID,
+
+        COALESCE(
+            TRY_TO_TIMESTAMP_NTZ(
+                TRIM(TO_VARCHAR(PAYMENT_DATE)),
+                'MM/DD/YYYY HH24:MI'
+            ),
+            TRY_TO_TIMESTAMP_NTZ(
+                TRIM(TO_VARCHAR(PAYMENT_DATE))
+            )
+        ) AS PAYMENT_DATE,
+
+        UPPER(TRIM(PAYMENT_METHOD)) AS PAYMENT_METHOD,
+
+        UPPER(TRIM(PAYMENT_STATUS)) AS PAYMENT_STATUS,
+
+        SOURCE_BATCH,
+
+        SOURCE_FILE_NAME,
+
+        SOURCE_ROW_NUMBER,
+
+        LOAD_TIMESTAMP,
+
+        SOURCE_SYSTEM
+
+    FROM BUS_BOOKING_DB.PASSENGER_BRONZE.passengers_revenue_valid
+
+),
+
+RANKED_DATA AS (
+
+    SELECT *
+
+    FROM SOURCE_DATA
+
+    QUALIFY ROW_NUMBER() OVER (
+
+        PARTITION BY BOOKING_ID, UPDATED_AT
+
+        ORDER BY
+            LOAD_TIMESTAMP DESC NULLS LAST,
+            SOURCE_ROW_NUMBER DESC NULLS LAST
+
+    ) = 1
+
+),
+
+HISTORY_DATA AS (
+
+    SELECT
+        *,
+
+        UPDATED_AT AS VALID_FROM,
+
+        LEAD(UPDATED_AT) OVER (
+
+            PARTITION BY BOOKING_ID
+
+            ORDER BY UPDATED_AT ASC
+
+        ) AS VALID_TO,
+
+        ROW_NUMBER() OVER (
+
+            PARTITION BY BOOKING_ID
+
+            ORDER BY UPDATED_AT DESC
+
+        ) AS CURRENT_RANK
+
+    FROM RANKED_DATA
+
+)
+
+SELECT
+    * EXCLUDE (CURRENT_RANK),
+
+    CASE
+        WHEN CURRENT_RANK = 1 THEN TRUE
+        ELSE FALSE
+    END AS IS_CURRENT
+
+FROM HISTORY_DATA
+    )
+
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.Passenger_dbt.stg_passengers", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:28:33.598503 [debug]: drop(query_span_guard) (span exit/export) took 50.3µs
+09:28:33.600686 [info ]: Finished running [  1.29s] model PASSENGER_SILVER.stg_passengers [success]
+09:28:33.601018 [info ]:  Succeeded model PASSENGER_SILVER.stg_passengers (table) [1 of 20 in 1.33s]
+09:28:33.601509 [info ]: Started model PASSENGER_SILVER.int_passengers
+09:28:33.601530 [debug]: Started rendering model PASSENGER_SILVER.int_passengers
+09:28:33.601576 [info ]: Started test dbt_test__audit.not_null_stg_passengers_booking_id
+09:28:33.601586 [debug]: Started rendering test dbt_test__audit.not_null_stg_passengers_booking_id
+09:28:33.601601 [info ]: Started test dbt_test__audit.not_null_stg_passengers_email_id
+09:28:33.601609 [debug]: Started rendering test dbt_test__audit.not_null_stg_passengers_email_id
+09:28:33.601621 [info ]: Started test dbt_test__audit.not_null_stg_passengers_ticket_price
+09:28:33.601627 [debug]: Started rendering test dbt_test__audit.not_null_stg_passengers_ticket_price
+09:28:33.601638 [info ]: Started test dbt_test__audit.not_null_stg_passengers_passenger_name
+09:28:33.601644 [debug]: Started rendering test dbt_test__audit.not_null_stg_passengers_passenger_name
+09:28:33.601656 [info ]: Started model PASSENGER_SILVER.int_passenger_history
+09:28:33.601664 [debug]: Started rendering model PASSENGER_SILVER.int_passenger_history
+09:28:33.601676 [info ]: Started test dbt_test__audit.accepted_values_stg_passengers_booking_status__COMPLETED__CANCELLED__PENDING
+09:28:33.601682 [debug]: Started rendering test dbt_test__audit.accepted_values_stg_passengers_booking_status__COMPLETED__CANCELLED__PENDING
+09:28:33.601693 [info ]: Started test dbt_test__audit.not_null_stg_passengers_trip_id
+09:28:33.601699 [debug]: Started rendering test dbt_test__audit.not_null_stg_passengers_trip_id
+09:28:33.601709 [info ]: Started test dbt_test__audit.not_null_stg_passengers_passenger_id
+09:28:33.601714 [debug]: Started rendering test dbt_test__audit.not_null_stg_passengers_passenger_id
+09:28:33.601727 [info ]: Started test dbt_test__audit.accepted_values_stg_passengers_payment_status__SUCCESS__FAILED__PENDING__REFUNDED
+09:28:33.601732 [debug]: Started rendering test dbt_test__audit.accepted_values_stg_passengers_payment_status__SUCCESS__FAILED__PENDING__REFUNDED
+09:28:33.609233 [debug]: Compiled SQL for node model.Passenger_dbt.int_passenger_history at target\compiled\Passenger_dbt\models\intermediate\int_passenger_history.sql
+09:28:33.609418 [debug]: Finished rendering [  0.01s] model PASSENGER_SILVER.int_passenger_history [success]
+09:28:33.609613 [debug]: Started analyzing model PASSENGER_SILVER.int_passenger_history
+09:28:33.610036 [debug]: Compiled SQL for node model.Passenger_dbt.int_passengers at target\compiled\Passenger_dbt\models\intermediate\int_passengers.sql
+09:28:33.610503 [debug]: Finished rendering [  0.01s] model PASSENGER_SILVER.int_passengers [success]
+09:28:33.610694 [debug]: Started analyzing model PASSENGER_SILVER.int_passengers
+09:28:33.611545 [debug]: Finished analyzing [  0.00s] model PASSENGER_SILVER.int_passengers [success]
+09:28:33.613946 [debug]: Compiled SQL for node test.Passenger_dbt.not_null_stg_passengers_booking_id.4dea3e3ae6 at target\compiled\Passenger_dbt\target\generic_tests\not_null_stg_passengers_booking_id.sql
+09:28:33.614152 [debug]: Finished rendering [  0.01s] test dbt_test__audit.not_null_stg_passengers_booking_id [success]
+09:28:33.614635 [debug]: Started analyzing test dbt_test__audit.not_null_stg_passengers_booking_id
+09:28:33.614682 [debug]: Compiled SQL for node test.Passenger_dbt.not_null_stg_passengers_email_id.68cd771f9c at target\compiled\Passenger_dbt\target\generic_tests\not_null_stg_passengers_email_id.sql
+09:28:33.615178 [debug]: Compiled SQL for node test.Passenger_dbt.accepted_values_stg_passengers_payment_status__SUCCESS__FAILED__PENDING__REFUNDED.3c142d23be at target\compiled\Passenger_dbt\target\generic_tests\accepted_values_stg_passengers_0df2f4065098cd0614126c2d036d4b5b.sql
+09:28:33.615494 [debug]: Finished rendering [  0.01s] test dbt_test__audit.not_null_stg_passengers_email_id [success]
+09:28:33.615764 [debug]: Started analyzing test dbt_test__audit.not_null_stg_passengers_email_id
+09:28:33.615808 [debug]: Finished rendering [  0.01s] test dbt_test__audit.accepted_values_stg_passengers_payment_status__SUCCESS__FAILED__PENDING__REFUNDED [success]
+09:28:33.616132 [debug]: Started analyzing test dbt_test__audit.accepted_values_stg_passengers_payment_status__SUCCESS__FAILED__PENDING__REFUNDED
+09:28:33.616178 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_stg_passengers_booking_id [success]
+09:28:33.616430 [info ]: Started running test dbt_test__audit.not_null_stg_passengers_booking_id
+09:28:33.616497 [debug]: Finished analyzing [  0.01s] model PASSENGER_SILVER.int_passenger_history [success]
+09:28:33.616788 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_stg_passengers_email_id [success]
+09:28:33.617025 [info ]: Started running test dbt_test__audit.not_null_stg_passengers_email_id
+09:28:33.619960 [debug]: Compiled SQL for node test.Passenger_dbt.not_null_stg_passengers_trip_id.6f720d984f at target\compiled\Passenger_dbt\target\generic_tests\not_null_stg_passengers_trip_id.sql
+09:28:33.619988 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.accepted_values_stg_passengers_payment_status__SUCCESS__FAILED__PENDING__REFUNDED [success]
+09:28:33.620126 [info ]: Started running test dbt_test__audit.accepted_values_stg_passengers_payment_status__SUCCESS__FAILED__PENDING__REFUNDED
+09:28:33.620148 [debug]: Finished rendering [  0.02s] test dbt_test__audit.not_null_stg_passengers_trip_id [success]
+09:28:33.620195 [debug]: Started analyzing test dbt_test__audit.not_null_stg_passengers_trip_id
+09:28:33.620309 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_stg_passengers_trip_id [success]
+09:28:33.620384 [info ]: Started running test dbt_test__audit.not_null_stg_passengers_trip_id
+09:28:33.621685 [debug]: Writing runtime sql for node "test.Passenger_dbt.not_null_stg_passengers_booking_id.4dea3e3ae6"
+09:28:33.623958 [debug]: Compiled SQL for node test.Passenger_dbt.not_null_stg_passengers_ticket_price.d2d0839b54 at target\compiled\Passenger_dbt\target\generic_tests\not_null_stg_passengers_ticket_price.sql
+09:28:33.624086 [debug]: Finished rendering [  0.02s] test dbt_test__audit.not_null_stg_passengers_ticket_price [success]
+09:28:33.624201 [debug]: Compiled SQL for node test.Passenger_dbt.not_null_stg_passengers_passenger_name.042f514cc0 at target\compiled\Passenger_dbt\target\generic_tests\not_null_stg_passengers_passenger_name.sql
+09:28:33.624248 [debug]: Started analyzing test dbt_test__audit.not_null_stg_passengers_ticket_price
+09:28:33.624366 [debug]: Finished rendering [  0.02s] test dbt_test__audit.not_null_stg_passengers_passenger_name [success]
+09:28:33.624518 [debug]: Started analyzing test dbt_test__audit.not_null_stg_passengers_passenger_name
+09:28:33.624548 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_stg_passengers_ticket_price [success]
+09:28:33.624625 [info ]: Started running test dbt_test__audit.not_null_stg_passengers_ticket_price
+09:28:33.624767 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_stg_passengers_passenger_name [success]
+09:28:33.624902 [info ]: Started running test dbt_test__audit.not_null_stg_passengers_passenger_name
+09:28:33.625163 [debug]: Compiled SQL for node test.Passenger_dbt.accepted_values_stg_passengers_booking_status__COMPLETED__CANCELLED__PENDING.e0da1e7863 at target\compiled\Passenger_dbt\target\generic_tests\accepted_values_stg_passengers_f87c3668137960d1cc163748442007fd.sql
+09:28:33.625346 [debug]: Finished rendering [  0.02s] test dbt_test__audit.accepted_values_stg_passengers_booking_status__COMPLETED__CANCELLED__PENDING [success]
+09:28:33.625684 [debug]: Started analyzing test dbt_test__audit.accepted_values_stg_passengers_booking_status__COMPLETED__CANCELLED__PENDING
+09:28:33.626090 [debug]: Writing runtime sql for node "test.Passenger_dbt.not_null_stg_passengers_email_id.68cd771f9c"
+09:28:33.626088 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.accepted_values_stg_passengers_booking_status__COMPLETED__CANCELLED__PENDING [success]
+09:28:33.626274 [info ]: Started running test dbt_test__audit.accepted_values_stg_passengers_booking_status__COMPLETED__CANCELLED__PENDING
+09:28:33.626346 [debug]: Writing runtime sql for node "test.Passenger_dbt.accepted_values_stg_passengers_payment_status__SUCCESS__FAILED__PENDING__REFUNDED.3c142d23be"
+09:28:33.626337 [debug]: Compiled SQL for node test.Passenger_dbt.not_null_stg_passengers_passenger_id.01a6cf89ee at target\compiled\Passenger_dbt\target\generic_tests\not_null_stg_passengers_passenger_id.sql
+09:28:33.626481 [debug]: Finished rendering [  0.02s] test dbt_test__audit.not_null_stg_passengers_passenger_id [success]
+09:28:33.626630 [debug]: Started analyzing test dbt_test__audit.not_null_stg_passengers_passenger_id
+09:28:33.626862 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_stg_passengers_passenger_id [success]
+09:28:33.627059 [info ]: Started running test dbt_test__audit.not_null_stg_passengers_passenger_id
+09:28:33.627263 [debug]: Writing runtime sql for node "test.Passenger_dbt.not_null_stg_passengers_trip_id.6f720d984f"
+09:28:33.628246 [debug]: Writing runtime sql for node "test.Passenger_dbt.not_null_stg_passengers_ticket_price.d2d0839b54"
+09:28:33.629307 [debug]: create_debug_span(...).entered() took 13µs
+09:28:33.683861 [debug]: Started thread pool wait
+09:28:33.683862 [debug]: Started thread pool wait
+09:28:33.683861 [debug]: Started thread pool wait
+09:28:33.830850 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 201.4225ms
+09:28:33.830914 [debug]: reader.schema() took 900ns
+09:28:33.842476 [debug]: batch-consume loop (for res in reader) took 11.5383ms
+09:28:33.843951 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 214.5837ms
+09:28:33.844047 [debug]: concat_batches + normalize_result_column_names took 48.9µs
+09:28:33.844090 [debug]: record_current_span_status_from_attrs took 14.2µs
+09:28:33.844138 [debug]: Query executed on node test.Passenger_dbt.not_null_stg_passengers_email_id.68cd771f9c:
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select email_id
+from BUS_BOOKING_DB.PASSENGER_SILVER.stg_passengers
+where email_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "test.Passenger_dbt.not_null_stg_passengers_email_id.68cd771f9c", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:28:33.844232 [debug]: drop(query_span_guard) (span exit/export) took 108.4µs
+09:28:33.845565 [debug]: Finished thread pool wait [  0.16s]
+09:28:33.845692 [info ]: Finished running [  0.23s] test dbt_test__audit.not_null_stg_passengers_email_id [pass]
+09:28:33.846020 [info ]:     Passed test  not_null_stg_passengers_email_id [4 of 20 in 0.24s]
+09:28:33.847118 [debug]: Writing runtime sql for node "test.Passenger_dbt.not_null_stg_passengers_passenger_name.042f514cc0"
+09:28:33.849284 [debug]: create_debug_span(...).entered() took 8.7µs
+09:28:34.087580 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 238.2383ms
+09:28:34.087601 [debug]: reader.schema() took 400ns
+09:28:34.088304 [debug]: batch-consume loop (for res in reader) took 692.3µs
+09:28:34.088832 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 239.5314ms
+09:28:34.088850 [debug]: concat_batches + normalize_result_column_names took 7.7µs
+09:28:34.088856 [debug]: record_current_span_status_from_attrs took 2.6µs
+09:28:34.088863 [debug]: Query executed on node test.Passenger_dbt.not_null_stg_passengers_passenger_name.042f514cc0:
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select passenger_name
+from BUS_BOOKING_DB.PASSENGER_SILVER.stg_passengers
+where passenger_name is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "test.Passenger_dbt.not_null_stg_passengers_passenger_name.042f514cc0", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:28:34.088881 [debug]: drop(query_span_guard) (span exit/export) took 22µs
+09:28:34.089496 [debug]: Finished thread pool wait [  0.41s]
+09:28:34.089611 [info ]: Finished running [  0.30s] test dbt_test__audit.not_null_stg_passengers_passenger_name [pass]
+09:28:34.089909 [info ]:     Passed test  not_null_stg_passengers_passenger_name [6 of 20 in 0.33s]
+09:28:34.090771 [debug]: Writing runtime sql for node "test.Passenger_dbt.accepted_values_stg_passengers_booking_status__COMPLETED__CANCELLED__PENDING.e0da1e7863"
+09:28:34.093103 [debug]: create_debug_span(...).entered() took 10.8µs
+09:28:34.298916 [debug]: create_debug_span(...).entered() took 57.8µs
+09:28:34.302204 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 209.0278ms
+09:28:34.302251 [debug]: reader.schema() took 800ns
+09:28:34.305407 [debug]: batch-consume loop (for res in reader) took 3.1277ms
+09:28:34.306641 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 213.5183ms
+09:28:34.306677 [debug]: concat_batches + normalize_result_column_names took 17.5µs
+09:28:34.306688 [debug]: record_current_span_status_from_attrs took 3.7µs
+09:28:34.306701 [debug]: Query executed on node test.Passenger_dbt.accepted_values_stg_passengers_booking_status__COMPLETED__CANCELLED__PENDING.e0da1e7863:
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with all_values as (
+
+    select
+        booking_status as value_field,
+        count(*) as n_records
+
+    from BUS_BOOKING_DB.PASSENGER_SILVER.stg_passengers
+    group by booking_status
+
+)
+
+select *
+from all_values
+where value_field not in (
+    'COMPLETED','CANCELLED','PENDING'
+)
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "test.Passenger_dbt.accepted_values_stg_passengers_booking_status__COMPLETED__CANCELLED__PENDING.e0da1e7863", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:28:34.306759 [debug]: drop(query_span_guard) (span exit/export) took 63.3µs
+09:28:34.307905 [debug]: Finished thread pool wait [  0.62s]
+09:28:34.308043 [info ]: Finished running [  0.28s] test dbt_test__audit.accepted_values_stg_passengers_booking_status__COMPLETED__CANCELLED__PENDING [pass]
+09:28:34.308547 [info ]:     Passed test  accepted_values_stg_passengers_booking_status__COMPLETED__CANCELLED__PENDING [8 of 20 in 0.30s]
+09:28:34.310450 [debug]: Writing runtime sql for node "test.Passenger_dbt.not_null_stg_passengers_passenger_id.01a6cf89ee"
+09:28:34.313634 [debug]: create_debug_span(...).entered() took 10.5µs
+09:28:34.314431 [debug]: create_debug_span(...).entered() took 15.8µs
+09:28:34.452713 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 153.5092ms
+09:28:34.452780 [debug]: reader.schema() took 1µs
+09:28:34.454760 [debug]: batch-consume loop (for res in reader) took 1.9556ms
+09:28:34.455587 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 156.6042ms
+09:28:34.455605 [debug]: concat_batches + normalize_result_column_names took 7.2µs
+09:28:34.455611 [debug]: record_current_span_status_from_attrs took 2.6µs
+09:28:34.455617 [debug]: Query executed on node test.Passenger_dbt.not_null_stg_passengers_booking_id.4dea3e3ae6:
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select booking_id
+from BUS_BOOKING_DB.PASSENGER_SILVER.stg_passengers
+where booking_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "test.Passenger_dbt.not_null_stg_passengers_booking_id.4dea3e3ae6", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:28:34.455638 [debug]: drop(query_span_guard) (span exit/export) took 23.5µs
+09:28:34.456317 [info ]: Finished running [  0.84s] test dbt_test__audit.not_null_stg_passengers_booking_id [pass]
+09:28:34.456561 [info ]:     Passed test  not_null_stg_passengers_booking_id [3 of 20 in 0.85s]
+09:28:34.462220 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 147.7236ms
+09:28:34.462239 [debug]: reader.schema() took 300ns
+09:28:34.463121 [debug]: batch-consume loop (for res in reader) took 868.7µs
+09:28:34.463930 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 149.4781ms
+09:28:34.463954 [debug]: concat_batches + normalize_result_column_names took 8.6µs
+09:28:34.463961 [debug]: record_current_span_status_from_attrs took 2.1µs
+09:28:34.463969 [debug]: Query executed on node test.Passenger_dbt.not_null_stg_passengers_ticket_price.d2d0839b54:
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select ticket_price
+from BUS_BOOKING_DB.PASSENGER_SILVER.stg_passengers
+where ticket_price is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "test.Passenger_dbt.not_null_stg_passengers_ticket_price.d2d0839b54", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:28:34.463991 [debug]: drop(query_span_guard) (span exit/export) took 25.6µs
+09:28:34.464876 [info ]: Finished running [  0.84s] test dbt_test__audit.not_null_stg_passengers_ticket_price [pass]
+09:28:34.465008 [info ]:     Passed test  not_null_stg_passengers_ticket_price [5 of 20 in 0.86s]
+09:28:34.477078 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 163.3721ms
+09:28:34.477108 [debug]: reader.schema() took 700ns
+09:28:34.477923 [debug]: batch-consume loop (for res in reader) took 805µs
+09:28:34.478783 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 165.1253ms
+09:28:34.478816 [debug]: concat_batches + normalize_result_column_names took 12.2µs
+09:28:34.478827 [debug]: record_current_span_status_from_attrs took 3.7µs
+09:28:34.478837 [debug]: Query executed on node test.Passenger_dbt.not_null_stg_passengers_passenger_id.01a6cf89ee:
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select passenger_id
+from BUS_BOOKING_DB.PASSENGER_SILVER.stg_passengers
+where passenger_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "test.Passenger_dbt.not_null_stg_passengers_passenger_id.01a6cf89ee", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:28:34.478869 [debug]: drop(query_span_guard) (span exit/export) took 37µs
+09:28:34.479669 [info ]: Finished running [  0.23s] test dbt_test__audit.not_null_stg_passengers_passenger_id [pass]
+09:28:34.479830 [info ]:     Passed test  not_null_stg_passengers_passenger_id [10 of 20 in 0.25s]
+09:28:34.665428 [debug]: create_debug_span(...).entered() took 56.5µs
+09:28:34.735658 [debug]: create_debug_span(...).entered() took 23.8µs
+09:28:34.841872 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 176.1536ms
+09:28:34.841941 [debug]: reader.schema() took 1µs
+09:28:34.845705 [debug]: batch-consume loop (for res in reader) took 3.7263ms
+09:28:34.848645 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 183.1533ms
+09:28:34.848708 [debug]: concat_batches + normalize_result_column_names took 21.3µs
+09:28:34.848728 [debug]: record_current_span_status_from_attrs took 6.3µs
+09:28:34.848746 [debug]: Query executed on node test.Passenger_dbt.not_null_stg_passengers_trip_id.6f720d984f:
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select trip_id
+from BUS_BOOKING_DB.PASSENGER_SILVER.stg_passengers
+where trip_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "test.Passenger_dbt.not_null_stg_passengers_trip_id.6f720d984f", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:28:34.848824 [debug]: drop(query_span_guard) (span exit/export) took 85.6µs
+09:28:34.850878 [info ]: Finished running [  1.23s] test dbt_test__audit.not_null_stg_passengers_trip_id [pass]
+09:28:34.851571 [info ]:     Passed test  not_null_stg_passengers_trip_id [9 of 20 in 1.25s]
+09:28:34.926208 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 190.4414ms
+09:28:34.926274 [debug]: reader.schema() took 1µs
+09:28:34.929370 [debug]: batch-consume loop (for res in reader) took 3.0559ms
+09:28:34.931966 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 196.2593ms
+09:28:34.932033 [debug]: concat_batches + normalize_result_column_names took 27.5µs
+09:28:34.932051 [debug]: record_current_span_status_from_attrs took 6.6µs
+09:28:34.932071 [debug]: Query executed on node test.Passenger_dbt.accepted_values_stg_passengers_payment_status__SUCCESS__FAILED__PENDING__REFUNDED.3c142d23be:
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with all_values as (
+
+    select
+        payment_status as value_field,
+        count(*) as n_records
+
+    from BUS_BOOKING_DB.PASSENGER_SILVER.stg_passengers
+    group by payment_status
+
+)
+
+select *
+from all_values
+where value_field not in (
+    'SUCCESS','FAILED','PENDING','REFUNDED'
+)
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "test.Passenger_dbt.accepted_values_stg_passengers_payment_status__SUCCESS__FAILED__PENDING__REFUNDED.3c142d23be", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:28:34.932131 [debug]: drop(query_span_guard) (span exit/export) took 69.3µs
+09:28:34.934217 [info ]: Finished running [  1.31s] test dbt_test__audit.accepted_values_stg_passengers_payment_status__SUCCESS__FAILED__PENDING__REFUNDED [pass]
+09:28:34.935331 [info ]:     Passed test  accepted_values_stg_passengers_payment_status__SUCCESS__FAILED__PENDING__REFUNDED [11 of 20 in 1.33s]
+09:28:34.936800 [info ]: Started running model PASSENGER_SILVER.int_passenger_history
+09:28:34.936870 [info ]: Started running model PASSENGER_SILVER.int_passengers
+09:28:34.942204 [debug]: Writing runtime sql for node "model.Passenger_dbt.int_passenger_history"
+09:28:34.943033 [debug]: Writing runtime sql for node "model.Passenger_dbt.int_passengers"
+09:28:34.944891 [debug]: create_debug_span(...).entered() took 11.3µs
+09:28:34.945242 [debug]: create_debug_span(...).entered() took 8.8µs
+09:28:35.489414 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 544.4118ms
+09:28:35.489437 [debug]: reader.schema() took 700ns
+09:28:35.490926 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 546.0134ms
+09:28:35.490957 [debug]: concat_batches + normalize_result_column_names took 18.6µs
+09:28:35.490964 [debug]: record_current_span_status_from_attrs took 2.9µs
+09:28:35.490971 [debug]: Query executed on node model.Passenger_dbt.int_passenger_history:
+create or replace transient  table BUS_BOOKING_DB.PASSENGER_SILVER.int_passenger_history
+    
+    
+    
+    
+    as (
+
+
+WITH STANDARDIZED_DATA AS (
+
+    SELECT *
+    FROM BUS_BOOKING_DB.PASSENGER_SILVER.stg_passengers
+
+),
+
+DEDUPLICATED AS (
+
+    SELECT *
+    FROM STANDARDIZED_DATA
+
+    QUALIFY ROW_NUMBER() OVER (
+        PARTITION BY BOOKING_ID, UPDATED_AT
+        ORDER BY
+            LOAD_TIMESTAMP DESC NULLS LAST,
+            SOURCE_ROW_NUMBER DESC NULLS LAST
+    ) = 1
+
+),
+
+PASSENGER_HISTORY AS (
+
+    SELECT
+
+        BOOKING_ID,
+        TRIP_ID,
+        PASSENGER_ID,
+        PASSENGER_NAME,
+        PHONE_NO,
+        EMAIL_ID,
+        BOOKING_DATE,
+        SEAT_NUMBER,
+        TICKET_PRICE,
+        BOOKING_STATUS,
+        UPDATED_AT,
+        PAYMENT_ID,
+        PAYMENT_DATE,
+        PAYMENT_METHOD,
+        PAYMENT_STATUS,
+
+        SOURCE_BATCH,
+        SOURCE_FILE_NAME,
+        SOURCE_ROW_NUMBER,
+        LOAD_TIMESTAMP,
+        SOURCE_SYSTEM,
+
+        UPDATED_AT AS VALID_FROM,
+
+        LEAD(UPDATED_AT) OVER (
+            PARTITION BY BOOKING_ID
+            ORDER BY UPDATED_AT
+        ) AS VALID_TO
+
+    FROM DEDUPLICATED
+
+)
+
+SELECT
+
+    ROW_NUMBER() OVER (
+        ORDER BY BOOKING_ID, UPDATED_AT
+    ) AS BOOKING_KEY,
+
+    BOOKING_ID,
+    TRIP_ID,
+    PASSENGER_ID,
+    PASSENGER_NAME,
+    PHONE_NO,
+    EMAIL_ID,
+    BOOKING_DATE,
+    SEAT_NUMBER,
+    TICKET_PRICE,
+    BOOKING_STATUS,
+    UPDATED_AT,
+    PAYMENT_ID,
+    PAYMENT_DATE,
+    PAYMENT_METHOD,
+    PAYMENT_STATUS,
+
+    SOURCE_BATCH,
+    SOURCE_FILE_NAME,
+    SOURCE_ROW_NUMBER,
+    LOAD_TIMESTAMP,
+    SOURCE_SYSTEM,
+
+    VALID_FROM,
+    VALID_TO,
+
+    CASE
+        WHEN VALID_TO IS NULL THEN 'Y'
+        ELSE 'N'
+    END AS IS_CURRENT
+
+FROM PASSENGER_HISTORY
+    )
+
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.Passenger_dbt.int_passenger_history", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:28:35.490989 [debug]: drop(query_span_guard) (span exit/export) took 22.2µs
+09:28:35.491937 [info ]: Finished running [  0.56s] model PASSENGER_SILVER.int_passenger_history [success]
+09:28:35.492195 [info ]:  Succeeded model PASSENGER_SILVER.int_passenger_history (table) [7 of 20 in 0.57s]
+09:28:35.492518 [info ]: Started test dbt_test__audit.not_null_int_passenger_history_booking_id
+09:28:35.492528 [debug]: Started rendering test dbt_test__audit.not_null_int_passenger_history_booking_id
+09:28:35.492552 [info ]: Started test dbt_test__audit.not_null_int_passenger_history_valid_from
+09:28:35.492557 [debug]: Started rendering test dbt_test__audit.not_null_int_passenger_history_valid_from
+09:28:35.492567 [info ]: Started test dbt_test__audit.not_null_int_passenger_history_is_current
+09:28:35.492573 [debug]: Started rendering test dbt_test__audit.not_null_int_passenger_history_is_current
+09:28:35.499443 [debug]: Compiled SQL for node test.Passenger_dbt.not_null_int_passenger_history_booking_id.86a799ccf5 at target\compiled\Passenger_dbt\target\generic_tests\not_null_int_passenger_history_booking_id.sql
+09:28:35.499443 [debug]: Compiled SQL for node test.Passenger_dbt.not_null_int_passenger_history_valid_from.a13f1344c0 at target\compiled\Passenger_dbt\target\generic_tests\not_null_int_passenger_history_valid_from.sql
+09:28:35.499689 [debug]: Compiled SQL for node test.Passenger_dbt.not_null_int_passenger_history_is_current.867a89644d at target\compiled\Passenger_dbt\target\generic_tests\not_null_int_passenger_history_is_current.sql
+09:28:35.499551 [debug]: Finished rendering [  0.01s] test dbt_test__audit.not_null_int_passenger_history_valid_from [success]
+09:28:35.499825 [debug]: Started analyzing test dbt_test__audit.not_null_int_passenger_history_valid_from
+09:28:35.499846 [debug]: Finished rendering [  0.01s] test dbt_test__audit.not_null_int_passenger_history_booking_id [success]
+09:28:35.499930 [debug]: Started analyzing test dbt_test__audit.not_null_int_passenger_history_booking_id
+09:28:35.499951 [debug]: Finished rendering [  0.01s] test dbt_test__audit.not_null_int_passenger_history_is_current [success]
+09:28:35.500001 [debug]: Started analyzing test dbt_test__audit.not_null_int_passenger_history_is_current
+09:28:35.500015 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_int_passenger_history_valid_from [success]
+09:28:35.500069 [info ]: Started running test dbt_test__audit.not_null_int_passenger_history_valid_from
+09:28:35.500086 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_int_passenger_history_booking_id [success]
+09:28:35.500162 [info ]: Started running test dbt_test__audit.not_null_int_passenger_history_booking_id
+09:28:35.500189 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_int_passenger_history_is_current [success]
+09:28:35.500249 [info ]: Started running test dbt_test__audit.not_null_int_passenger_history_is_current
+09:28:35.501433 [debug]: Writing runtime sql for node "test.Passenger_dbt.not_null_int_passenger_history_booking_id.86a799ccf5"
+09:28:35.501499 [debug]: Writing runtime sql for node "test.Passenger_dbt.not_null_int_passenger_history_valid_from.a13f1344c0"
+09:28:35.501588 [debug]: Writing runtime sql for node "test.Passenger_dbt.not_null_int_passenger_history_is_current.867a89644d"
+09:28:35.503700 [debug]: create_debug_span(...).entered() took 10.6µs
+09:28:35.503721 [debug]: create_debug_span(...).entered() took 8.3µs
+09:28:35.503743 [debug]: create_debug_span(...).entered() took 9.6µs
+09:28:35.570626 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 625.2994ms
+09:28:35.570647 [debug]: reader.schema() took 400ns
+09:28:35.571848 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 626.586ms
+09:28:35.571877 [debug]: concat_batches + normalize_result_column_names took 14.3µs
+09:28:35.571883 [debug]: record_current_span_status_from_attrs took 2.6µs
+09:28:35.571890 [debug]: Query executed on node model.Passenger_dbt.int_passengers:
+create or replace transient  table BUS_BOOKING_DB.PASSENGER_SILVER.int_passengers
+    
+    
+    
+    
+    as (
+
+
+WITH SOURCE_DATA AS (
+
+    SELECT *
+    FROM BUS_BOOKING_DB.PASSENGER_SILVER.stg_passengers
+
+),
+
+NEW_OR_CHANGED_RECORDS AS (
+
+    SELECT *
+    FROM SOURCE_DATA
+
+    
+
+),
+
+LATEST_PASSENGER AS (
+
+    SELECT *
+    FROM NEW_OR_CHANGED_RECORDS
+
+    QUALIFY ROW_NUMBER() OVER (
+        PARTITION BY BOOKING_ID
+        ORDER BY
+            UPDATED_AT DESC NULLS LAST,
+            LOAD_TIMESTAMP DESC NULLS LAST,
+            SOURCE_ROW_NUMBER DESC NULLS LAST
+    ) = 1
+
+)
+
+SELECT
+    BOOKING_ID,
+    TRIP_ID,
+    PASSENGER_ID,
+    PASSENGER_NAME,
+    PHONE_NO,
+    EMAIL_ID,
+    BOOKING_DATE,
+    SEAT_NUMBER,
+    TICKET_PRICE,
+    BOOKING_STATUS,
+    UPDATED_AT,
+    PAYMENT_ID,
+    PAYMENT_DATE,
+    PAYMENT_METHOD,
+    PAYMENT_STATUS,
+    SOURCE_BATCH,
+    SOURCE_FILE_NAME,
+    SOURCE_ROW_NUMBER,
+    LOAD_TIMESTAMP,
+    SOURCE_SYSTEM
+
+FROM LATEST_PASSENGER
+    )
+
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.Passenger_dbt.int_passengers", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:28:35.571912 [debug]: drop(query_span_guard) (span exit/export) took 24.7µs
+09:28:35.572607 [debug]: Applying DROP to: BUS_BOOKING_DB.PASSENGER_SILVER.int_passengers__dbt_tmp
+09:28:35.573422 [debug]: create_debug_span(...).entered() took 9.5µs
+09:28:35.708331 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 204.4878ms
+09:28:35.708402 [debug]: reader.schema() took 1µs
+09:28:35.711527 [debug]: batch-consume loop (for res in reader) took 3.0585ms
+09:28:35.714034 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 210.2763ms
+09:28:35.714059 [debug]: concat_batches + normalize_result_column_names took 10.1µs
+09:28:35.714067 [debug]: record_current_span_status_from_attrs took 3.6µs
+09:28:35.714076 [debug]: Query executed on node test.Passenger_dbt.not_null_int_passenger_history_is_current.867a89644d:
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select is_current
+from BUS_BOOKING_DB.PASSENGER_SILVER.int_passenger_history
+where is_current is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "test.Passenger_dbt.not_null_int_passenger_history_is_current.867a89644d", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:28:35.714102 [debug]: drop(query_span_guard) (span exit/export) took 31.3µs
+09:28:35.715099 [info ]: Finished running [  0.21s] test dbt_test__audit.not_null_int_passenger_history_is_current [pass]
+09:28:35.715266 [info ]:     Passed test  not_null_int_passenger_history_is_current [14 of 20 in 0.22s]
+09:28:35.717228 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 143.726ms
+09:28:35.717285 [debug]: reader.schema() took 900ns
+09:28:35.721966 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 148.5103ms
+09:28:35.722038 [debug]: concat_batches + normalize_result_column_names took 25.7µs
+09:28:35.722059 [debug]: record_current_span_status_from_attrs took 6.8µs
+09:28:35.722081 [debug]: Query executed on node model.Passenger_dbt.int_passengers:
+drop view if exists BUS_BOOKING_DB.PASSENGER_SILVER.int_passengers__dbt_tmp cascade
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.Passenger_dbt.int_passengers", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:28:35.722139 [debug]: drop(query_span_guard) (span exit/export) took 65.1µs
+09:28:35.723554 [info ]: Finished running [  0.79s] model PASSENGER_SILVER.int_passengers [success]
+09:28:35.723657 [info ]:  Succeeded model PASSENGER_SILVER.int_passengers (incremental) [2 of 20 in 0.79s]
+09:28:35.724216 [info ]: Started model PASSENGER_GOLD.dim_bookings
+09:28:35.724231 [debug]: Started rendering model PASSENGER_GOLD.dim_bookings
+09:28:35.724257 [info ]: Started model PASSENGER_GOLD.dim_passengers
+09:28:35.724265 [debug]: Started rendering model PASSENGER_GOLD.dim_passengers
+09:28:35.724287 [info ]: Started test dbt_test__audit.not_null_int_passengers_booking_id
+09:28:35.724294 [debug]: Started rendering test dbt_test__audit.not_null_int_passengers_booking_id
+09:28:35.724332 [info ]: Started snapshot PASSENGER_SNAPSHOTS.passenger_snapshot
+09:28:35.724340 [debug]: Started rendering snapshot PASSENGER_SNAPSHOTS.passenger_snapshot
+09:28:35.724410 [info ]: Started model PASSENGER_GOLD.fact_booking_revenue
+09:28:35.724455 [debug]: Started rendering model PASSENGER_GOLD.fact_booking_revenue
+09:28:35.724498 [info ]: Started test dbt_test__audit.unique_int_passengers_booking_id
+09:28:35.724509 [debug]: Started rendering test dbt_test__audit.unique_int_passengers_booking_id
+09:28:35.734074 [debug]: Compiled SQL for node model.Passenger_dbt.dim_passengers at target\compiled\Passenger_dbt\models\marts\dim_passengers.sql
+09:28:35.734307 [debug]: Compiled SQL for node test.Passenger_dbt.not_null_int_passengers_booking_id.8ebc5d754c at target\compiled\Passenger_dbt\target\generic_tests\not_null_int_passengers_booking_id.sql
+09:28:35.734351 [debug]: Finished rendering [  0.01s] model PASSENGER_GOLD.dim_passengers [success]
+09:28:35.734566 [debug]: Started analyzing model PASSENGER_GOLD.dim_passengers
+09:28:35.734635 [debug]: Finished rendering [  0.01s] test dbt_test__audit.not_null_int_passengers_booking_id [success]
+09:28:35.734985 [debug]: Started analyzing test dbt_test__audit.not_null_int_passengers_booking_id
+09:28:35.735288 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_int_passengers_booking_id [success]
+09:28:35.735486 [info ]: Started running test dbt_test__audit.not_null_int_passengers_booking_id
+09:28:35.735893 [debug]: Compiled SQL for node model.Passenger_dbt.dim_bookings at target\compiled\Passenger_dbt\models\marts\dim_bookings.sql
+09:28:35.736018 [debug]: Finished rendering [  0.01s] model PASSENGER_GOLD.dim_bookings [success]
+09:28:35.736137 [debug]: Started analyzing model PASSENGER_GOLD.dim_bookings
+09:28:35.736354 [debug]: Finished analyzing [  0.00s] model PASSENGER_GOLD.dim_bookings [success]
+09:28:35.740710 [debug]: Finished analyzing [  0.01s] model PASSENGER_GOLD.dim_passengers [success]
+09:28:35.743053 [debug]: Compiled SQL for node snapshot.Passenger_dbt.passenger_snapshot at target\compiled\Passenger_dbt\snapshots\passenger_snapshot.sql\passenger_snapshot.sql
+09:28:35.743185 [debug]: Compiled SQL for node test.Passenger_dbt.unique_int_passengers_booking_id.b83b38930b at target\compiled\Passenger_dbt\target\generic_tests\unique_int_passengers_booking_id.sql
+09:28:35.743244 [debug]: Compiled SQL for node model.Passenger_dbt.fact_booking_revenue at target\compiled\Passenger_dbt\models\marts\fact_booking_revenue.sql
+09:28:35.743179 [debug]: Finished rendering [  0.02s] snapshot PASSENGER_SNAPSHOTS.passenger_snapshot [success]
+09:28:35.743365 [debug]: Started analyzing snapshot PASSENGER_SNAPSHOTS.passenger_snapshot
+09:28:35.743405 [debug]: Finished rendering [  0.02s] test dbt_test__audit.unique_int_passengers_booking_id [success]
+09:28:35.743508 [debug]: Started analyzing test dbt_test__audit.unique_int_passengers_booking_id
+09:28:35.743537 [debug]: Finished rendering [  0.02s] model PASSENGER_GOLD.fact_booking_revenue [success]
+09:28:35.743639 [info ]: Finished rendering [  3.48s] (20 nodes, 0 skipped, 0 errors)
+09:28:35.744485 [debug]: Started analyzing model PASSENGER_GOLD.fact_booking_revenue
+09:28:35.744520 [debug]: Finished analyzing [  0.00s] snapshot PASSENGER_SNAPSHOTS.passenger_snapshot [success]
+09:28:35.744854 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.unique_int_passengers_booking_id [success]
+09:28:35.745037 [info ]: Started running test dbt_test__audit.unique_int_passengers_booking_id
+09:28:35.745643 [debug]: Writing runtime sql for node "test.Passenger_dbt.not_null_int_passengers_booking_id.8ebc5d754c"
+09:28:35.747351 [debug]: Writing runtime sql for node "test.Passenger_dbt.unique_int_passengers_booking_id.b83b38930b"
+09:28:35.747376 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 243.5547ms
+09:28:35.747390 [debug]: reader.schema() took 500ns
+09:28:35.747510 [debug]: Finished analyzing [  0.00s] model PASSENGER_GOLD.fact_booking_revenue [success]
+09:28:35.747721 [info ]: Finished analyzing [  3.47s] (20 nodes, 0 skipped, 0 errors)
+09:28:35.749120 [debug]: batch-consume loop (for res in reader) took 1.7144ms
+09:28:35.750733 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 246.9872ms
+09:28:35.750746 [debug]: create_debug_span(...).entered() took 59.4µs
+09:28:35.750781 [debug]: concat_batches + normalize_result_column_names took 17.9µs
+09:28:35.750793 [debug]: record_current_span_status_from_attrs took 4.9µs
+09:28:35.750806 [debug]: Query executed on node test.Passenger_dbt.not_null_int_passenger_history_booking_id.86a799ccf5:
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select booking_id
+from BUS_BOOKING_DB.PASSENGER_SILVER.int_passenger_history
+where booking_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "test.Passenger_dbt.not_null_int_passenger_history_booking_id.86a799ccf5", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:28:35.750847 [debug]: drop(query_span_guard) (span exit/export) took 49.4µs
+09:28:35.751759 [debug]: create_debug_span(...).entered() took 11.9µs
+09:28:35.751769 [info ]: Finished running [  0.25s] test dbt_test__audit.not_null_int_passenger_history_booking_id [pass]
+09:28:35.751881 [info ]:     Passed test  not_null_int_passenger_history_booking_id [12 of 20 in 0.26s]
+09:28:35.752588 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 248.7727ms
+09:28:35.752599 [debug]: reader.schema() took 300ns
+09:28:35.753307 [debug]: batch-consume loop (for res in reader) took 700.8µs
+09:28:35.753840 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 250.1101ms
+09:28:35.753856 [debug]: concat_batches + normalize_result_column_names took 5.8µs
+09:28:35.753861 [debug]: record_current_span_status_from_attrs took 1.6µs
+09:28:35.753865 [debug]: Query executed on node test.Passenger_dbt.not_null_int_passenger_history_valid_from.a13f1344c0:
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select valid_from
+from BUS_BOOKING_DB.PASSENGER_SILVER.int_passenger_history
+where valid_from is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "test.Passenger_dbt.not_null_int_passenger_history_valid_from.a13f1344c0", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:28:35.753879 [debug]: drop(query_span_guard) (span exit/export) took 15.7µs
+09:28:35.754410 [info ]: Finished running [  0.25s] test dbt_test__audit.not_null_int_passenger_history_valid_from [pass]
+09:28:35.754466 [info ]:     Passed test  not_null_int_passenger_history_valid_from [13 of 20 in 0.26s]
+09:28:35.947836 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 195.9768ms
+09:28:35.947905 [debug]: reader.schema() took 1µs
+09:28:35.949018 [debug]: batch-consume loop (for res in reader) took 1.0863ms
+09:28:35.950194 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 198.411ms
+09:28:35.950226 [debug]: concat_batches + normalize_result_column_names took 12.3µs
+09:28:35.950237 [debug]: record_current_span_status_from_attrs took 3.6µs
+09:28:35.950247 [debug]: Query executed on node test.Passenger_dbt.unique_int_passengers_booking_id.b83b38930b:
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    booking_id as unique_field,
+    count(*) as n_records
+
+from BUS_BOOKING_DB.PASSENGER_SILVER.int_passengers
+where booking_id is not null
+group by booking_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "test.Passenger_dbt.unique_int_passengers_booking_id.b83b38930b", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:28:35.950279 [debug]: drop(query_span_guard) (span exit/export) took 36.1µs
+09:28:35.951413 [info ]: Finished running [  0.21s] test dbt_test__audit.unique_int_passengers_booking_id [pass]
+09:28:35.951671 [info ]:     Passed test  unique_int_passengers_booking_id [20 of 20 in 0.23s]
+09:28:35.981506 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 230.6601ms
+09:28:35.981535 [debug]: reader.schema() took 600ns
+09:28:35.982452 [debug]: batch-consume loop (for res in reader) took 902.6µs
+09:28:35.984851 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 234.0683ms
+09:28:35.984985 [debug]: concat_batches + normalize_result_column_names took 26.9µs
+09:28:35.985009 [debug]: record_current_span_status_from_attrs took 7.6µs
+09:28:35.985030 [debug]: Query executed on node test.Passenger_dbt.not_null_int_passengers_booking_id.8ebc5d754c:
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select booking_id
+from BUS_BOOKING_DB.PASSENGER_SILVER.int_passengers
+where booking_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "test.Passenger_dbt.not_null_int_passengers_booking_id.8ebc5d754c", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:28:35.985073 [debug]: drop(query_span_guard) (span exit/export) took 54.3µs
+09:28:35.985987 [info ]: Finished running [  0.25s] test dbt_test__audit.not_null_int_passengers_booking_id [pass]
+09:28:35.986117 [info ]:     Passed test  not_null_int_passengers_booking_id [17 of 20 in 0.26s]
+09:28:35.986519 [info ]: Started running model PASSENGER_GOLD.dim_bookings
+09:28:35.986548 [info ]: Started running model PASSENGER_GOLD.fact_booking_revenue
+09:28:35.986568 [info ]: Started running snapshot PASSENGER_SNAPSHOTS.passenger_snapshot
+09:28:35.986577 [info ]: Started running model PASSENGER_GOLD.dim_passengers
+09:28:35.987939 [debug]: create_debug_span(...).entered() took 8.8µs
+09:28:35.987953 [debug]: create_debug_span(...).entered() took 8.5µs
+09:28:35.987955 [debug]: create_debug_span(...).entered() took 7.7µs
+09:28:35.990255 [debug]: create_debug_span(...).entered() took 7.1µs
+09:28:36.105908 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 117.8213ms
+09:28:36.105972 [debug]: reader.schema() took 900ns
+09:28:36.107327 [debug]: batch-consume loop (for res in reader) took 1.3382ms
+09:28:36.108624 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 120.6504ms
+09:28:36.108846 [debug]: concat_batches + normalize_result_column_names took 186.4µs
+09:28:36.108883 [debug]: record_current_span_status_from_attrs took 17.5µs
+09:28:36.108909 [debug]: Query executed on node model.Passenger_dbt.dim_passengers:
+SHOW OBJECTS IN SCHEMA "BUS_BOOKING_DB"."PASSENGER_GOLD" LIMIT 10000
+09:28:36.108972 [debug]: drop(query_span_guard) (span exit/export) took 82µs
+09:28:36.110971 [debug]: Writing runtime sql for node "model.Passenger_dbt.dim_passengers"
+09:28:36.113545 [debug]: create_debug_span(...).entered() took 11.3µs
+09:28:36.117275 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 126.9567ms
+09:28:36.117288 [debug]: reader.schema() took 400ns
+09:28:36.117980 [debug]: batch-consume loop (for res in reader) took 684.9µs
+09:28:36.118542 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 128.2727ms
+09:28:36.118571 [debug]: concat_batches + normalize_result_column_names took 18.8µs
+09:28:36.118577 [debug]: record_current_span_status_from_attrs took 2.1µs
+09:28:36.118581 [debug]: Query executed on node snapshot.Passenger_dbt.passenger_snapshot:
+SHOW OBJECTS IN SCHEMA "BUS_BOOKING_DB"."PASSENGER_SNAPSHOTS" LIMIT 10000
+09:28:36.118595 [debug]: drop(query_span_guard) (span exit/export) took 16µs
+09:28:36.119109 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 131.0846ms
+09:28:36.119119 [debug]: reader.schema() took 600ns
+09:28:36.119736 [debug]: batch-consume loop (for res in reader) took 610.2µs
+09:28:36.120256 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 132.2924ms
+09:28:36.120283 [debug]: concat_batches + normalize_result_column_names took 17.1µs
+09:28:36.120287 [debug]: record_current_span_status_from_attrs took 1.1µs
+09:28:36.120292 [debug]: Query executed on node model.Passenger_dbt.fact_booking_revenue:
+SHOW OBJECTS IN SCHEMA "BUS_BOOKING_DB"."PASSENGER_GOLD" LIMIT 10000
+09:28:36.120303 [debug]: drop(query_span_guard) (span exit/export) took 13.1µs
+09:28:36.121325 [debug]: Writing runtime sql for node "model.Passenger_dbt.fact_booking_revenue"
+09:28:36.122827 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 134.7995ms
+09:28:36.122851 [debug]: reader.schema() took 200ns
+09:28:36.123279 [debug]: create_debug_span(...).entered() took 10.8µs
+09:28:36.123652 [debug]: batch-consume loop (for res in reader) took 793.2µs
+09:28:36.124331 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 136.3657ms
+09:28:36.124356 [debug]: concat_batches + normalize_result_column_names took 14.7µs
+09:28:36.124361 [debug]: record_current_span_status_from_attrs took 1.4µs
+09:28:36.124366 [debug]: Query executed on node model.Passenger_dbt.dim_bookings:
+SHOW OBJECTS IN SCHEMA "BUS_BOOKING_DB"."PASSENGER_GOLD" LIMIT 10000
+09:28:36.124378 [debug]: drop(query_span_guard) (span exit/export) took 14.7µs
+09:28:36.125578 [debug]: Writing runtime sql for node "model.Passenger_dbt.dim_bookings"
+09:28:36.127085 [debug]: create_debug_span(...).entered() took 9.3µs
+09:28:36.127507 [debug]: create_debug_span(...).entered() took 8µs
+09:28:36.305866 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 178.7062ms
+09:28:36.305918 [debug]: reader.schema() took 900ns
+09:28:36.307870 [debug]: batch-consume loop (for res in reader) took 1.9153ms
+09:28:36.309931 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 182.8246ms
+09:28:36.310006 [debug]: concat_batches + normalize_result_column_names took 51.9µs
+09:28:36.310018 [debug]: record_current_span_status_from_attrs took 4.5µs
+09:28:36.310029 [debug]: Query executed on node snapshot.Passenger_dbt.passenger_snapshot:
+select * from (
+        
+    
+
+    select *,
+        md5(coalesce(cast(BOOKING_ID as varchar ), '')
+         || '|' || coalesce(cast(to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as varchar ), '')
+        ) as dbt_scd_id,
+        to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as dbt_updated_at,
+        to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as dbt_valid_from,
+        
+  
+  coalesce(nullif(to_timestamp_ntz(convert_timezone('UTC', current_timestamp())), to_timestamp_ntz(convert_timezone('UTC', current_timestamp()))), null)
+  as dbt_valid_to
+from (
+        
+
+
+
+SELECT
+    BOOKING_ID,
+    TRIP_ID,
+    PASSENGER_ID,
+    PASSENGER_NAME,
+    PHONE_NO,
+    EMAIL_ID,
+    BOOKING_DATE,
+    SEAT_NUMBER,
+    TICKET_PRICE,
+    BOOKING_STATUS,
+    UPDATED_AT,
+    PAYMENT_ID,
+    PAYMENT_DATE,
+    PAYMENT_METHOD,
+    PAYMENT_STATUS,
+    SOURCE_BATCH,
+    SOURCE_FILE_NAME,
+    SOURCE_ROW_NUMBER,
+    LOAD_TIMESTAMP,
+    SOURCE_SYSTEM
+FROM BUS_BOOKING_DB.PASSENGER_SILVER.int_passengers
+
+
+    ) sbq
+
+
+
+    ) as __dbt_sbq
+    where false
+    limit 0
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "snapshot.Passenger_dbt.passenger_snapshot", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:28:36.310064 [debug]: drop(query_span_guard) (span exit/export) took 40.7µs
+09:28:36.317503 [debug]: create_debug_span(...).entered() took 11.8µs
+09:28:36.468338 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 150.7516ms
+09:28:36.468406 [debug]: reader.schema() took 900ns
+09:28:36.471352 [debug]: batch-consume loop (for res in reader) took 2.9075ms
+09:28:36.474607 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 157.0729ms
+09:28:36.474668 [debug]: concat_batches + normalize_result_column_names took 19µs
+09:28:36.474685 [debug]: record_current_span_status_from_attrs took 5.9µs
+09:28:36.474701 [debug]: Query executed on node snapshot.Passenger_dbt.passenger_snapshot:
+select * from (
+        select to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as dbt_snapshot_time
+    ) as __dbt_sbq
+    where false
+    limit 0
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "snapshot.Passenger_dbt.passenger_snapshot", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:28:36.474750 [debug]: drop(query_span_guard) (span exit/export) took 55.2µs
+09:28:36.478854 [debug]: Writing runtime sql for node "snapshot.Passenger_dbt.passenger_snapshot"
+09:28:36.485334 [debug]: create_debug_span(...).entered() took 11.7µs
+09:28:36.542716 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 429.0882ms
+09:28:36.542792 [debug]: reader.schema() took 900ns
+09:28:36.547009 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 433.4338ms
+09:28:36.547076 [debug]: concat_batches + normalize_result_column_names took 31µs
+09:28:36.547094 [debug]: record_current_span_status_from_attrs took 5.5µs
+09:28:36.547111 [debug]: Query executed on node model.Passenger_dbt.dim_passengers:
+create or replace transient  table BUS_BOOKING_DB.PASSENGER_GOLD.dim_passengers
+    
+    
+    
+    
+    as (
+
+
+select
+
+    passenger_id,
+    passenger_name,
+    phone_no,
+    email_id,
+
+    count(booking_id) as total_bookings,
+
+    sum(
+        case
+            when booking_status = 'COMPLETED' then 1
+            else 0
+        end
+    ) as completed_bookings,
+
+    sum(
+        case
+            when booking_status = 'CANCELLED' then 1
+            else 0
+        end
+    ) as cancelled_bookings
+
+from BUS_BOOKING_DB.PASSENGER_SILVER.int_passengers
+
+group by
+    passenger_id,
+    passenger_name,
+    phone_no,
+    email_id
+    )
+
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.Passenger_dbt.dim_passengers", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:28:36.547163 [debug]: drop(query_span_guard) (span exit/export) took 59.6µs
+09:28:36.549714 [info ]: Finished running [  0.56s] model PASSENGER_GOLD.dim_passengers [success]
+09:28:36.550171 [info ]:  Succeeded model PASSENGER_GOLD.dim_passengers (table) [16 of 20 in 0.58s]
+09:28:36.555048 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 431.6936ms
+09:28:36.555083 [debug]: reader.schema() took 500ns
+09:28:36.557910 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 434.6115ms
+09:28:36.557953 [debug]: concat_batches + normalize_result_column_names took 20.3µs
+09:28:36.557963 [debug]: record_current_span_status_from_attrs took 2.5µs
+09:28:36.557973 [debug]: Query executed on node model.Passenger_dbt.fact_booking_revenue:
+create or replace transient  table BUS_BOOKING_DB.PASSENGER_GOLD.fact_booking_revenue
+    
+    
+    
+    
+    as (
+
+
+select
+
+    booking_id,
+
+    trip_id,
+
+    passenger_id,
+
+    booking_date,
+
+    ticket_price,
+
+    booking_status,
+
+    payment_id,
+
+    payment_date,
+
+    payment_method,
+
+    payment_status,
+
+    case
+        when booking_status = 'COMPLETED'
+         and payment_status = 'SUCCESS'
+        then ticket_price
+        else 0
+    end as recognized_revenue,
+
+    case
+        when payment_status = 'SUCCESS'
+        then ticket_price
+        else 0
+    end as successful_payment_amount
+
+from BUS_BOOKING_DB.PASSENGER_SILVER.int_passengers
+    )
+
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.Passenger_dbt.fact_booking_revenue", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:28:36.558003 [debug]: drop(query_span_guard) (span exit/export) took 33.5µs
+09:28:36.559402 [info ]: Finished running [  0.57s] model PASSENGER_GOLD.fact_booking_revenue [success]
+09:28:36.559513 [info ]:  Succeeded model PASSENGER_GOLD.fact_booking_revenue (table) [19 of 20 in 0.59s]
+09:28:36.570039 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 442.4495ms
+09:28:36.570066 [debug]: reader.schema() took 900ns
+09:28:36.572238 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 444.7106ms
+09:28:36.572269 [debug]: concat_batches + normalize_result_column_names took 13.1µs
+09:28:36.572277 [debug]: record_current_span_status_from_attrs took 2.8µs
+09:28:36.572285 [debug]: Query executed on node model.Passenger_dbt.dim_bookings:
+create or replace transient  table BUS_BOOKING_DB.PASSENGER_GOLD.dim_bookings
+    
+    
+    
+    
+    as (
+
+
+select
+    booking_id,
+    trip_id,
+    passenger_id,
+    passenger_name,
+    booking_date,
+    seat_number,
+    ticket_price,
+    booking_status,
+    payment_id,
+    payment_method,
+    payment_status,
+    updated_at
+
+from BUS_BOOKING_DB.PASSENGER_SILVER.int_passengers
+    )
+
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.Passenger_dbt.dim_bookings", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:28:36.572310 [debug]: drop(query_span_guard) (span exit/export) took 28.4µs
+09:28:36.573548 [info ]: Finished running [  0.59s] model PASSENGER_GOLD.dim_bookings [success]
+09:28:36.573646 [info ]:  Succeeded model PASSENGER_GOLD.dim_bookings (table) [15 of 20 in 0.60s]
+09:28:36.951927 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 466.3898ms
+09:28:36.951990 [debug]: reader.schema() took 1.2µs
+09:28:36.957328 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 471.9527ms
+09:28:36.957449 [debug]: concat_batches + normalize_result_column_names took 58.5µs
+09:28:36.957475 [debug]: record_current_span_status_from_attrs took 8.3µs
+09:28:36.957500 [debug]: Query executed on node snapshot.Passenger_dbt.passenger_snapshot:
+create or replace transient  table BUS_BOOKING_DB.PASSENGER_SNAPSHOTS.passenger_snapshot
+    
+    
+    
+    
+    as (
+    
+
+    select *,
+        md5(coalesce(cast(BOOKING_ID as varchar ), '')
+         || '|' || coalesce(cast(to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as varchar ), '')
+        ) as dbt_scd_id,
+        to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as dbt_updated_at,
+        to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as dbt_valid_from,
+        
+  
+  coalesce(nullif(to_timestamp_ntz(convert_timezone('UTC', current_timestamp())), to_timestamp_ntz(convert_timezone('UTC', current_timestamp()))), null)
+  as dbt_valid_to
+from (
+        
+
+
+
+SELECT
+    BOOKING_ID,
+    TRIP_ID,
+    PASSENGER_ID,
+    PASSENGER_NAME,
+    PHONE_NO,
+    EMAIL_ID,
+    BOOKING_DATE,
+    SEAT_NUMBER,
+    TICKET_PRICE,
+    BOOKING_STATUS,
+    UPDATED_AT,
+    PAYMENT_ID,
+    PAYMENT_DATE,
+    PAYMENT_METHOD,
+    PAYMENT_STATUS,
+    SOURCE_BATCH,
+    SOURCE_FILE_NAME,
+    SOURCE_ROW_NUMBER,
+    LOAD_TIMESTAMP,
+    SOURCE_SYSTEM
+FROM BUS_BOOKING_DB.PASSENGER_SILVER.int_passengers
+
+
+    ) sbq
+
+
+
+    )
+
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "snapshot.Passenger_dbt.passenger_snapshot", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:28:36.957573 [debug]: drop(query_span_guard) (span exit/export) took 85.7µs
+09:28:36.963567 [info ]: Finished running [  0.98s] snapshot PASSENGER_SNAPSHOTS.passenger_snapshot [success]
+09:28:36.963811 [info ]: Finished running [  4.65s] (20 nodes, 0 skipped, 0 errors)
+09:28:36.964037 [info ]:  Succeeded snapshot PASSENGER_SNAPSHOTS.passenger_snapshot (snapshot) [18 of 20 in 0.99s]
+09:28:37.251779 [info ]: New version available 2.0.20 (run `winget install --id dbtLabs.dbt --exact --version 2.0.20`)
+09:28:37.541101 [info ]: 
+==================== Execution Summary =====================
+Finished 'build' successfully for target 'dev' [7.4s]
+Processed: 6 models | 13 tests | 1 snapshot
+Summary: 20 total | 20 success
+==================== 2026-12-22T09:33:24.134474Z | 01a29d19-328a-7c73-ba70-574254f90963 ====================
+09:33:24.134644 [info ]: dbt 2.0.13
+09:33:24.135020 [info ]: Started loading project
+09:33:24.144363 [info ]: Loading profiles.yml
+09:33:24.157834 [debug]:    Started loading packages
+09:33:24.163266 [debug]:     Loaded [  0.01s] packages
+09:33:24.164149 [info ]: Finished loading project [  0.03s]
+09:33:24.164886 [info ]: Started parsing (9 nodes)
+09:33:24.193987 [debug]:    Started building model nodes
+09:33:24.193992 [debug]:    Started building model nodes
+09:33:24.193792 [debug]: Finished parsing models/staging/sources.yml [  0.00s]
+09:33:24.194024 [debug]:   Finished [  0.00s] building model nodes
+09:33:24.194026 [debug]:   Finished [  0.00s] building model nodes
+09:33:24.194460 [debug]:    Started resolving data tests
+09:33:24.194494 [debug]:    Started resolving data tests
+09:33:24.194498 [debug]:   Finished [  0.00s] resolving data tests
+09:33:24.194514 [debug]:   Finished [  0.00s] resolving data tests
+09:33:24.194630 [debug]: Finished parsing tests/schema.yml [  0.00s]
+09:33:24.197962 [debug]: Finished parsing snapshots\passenger_snapshot.sql [  0.00s]
+09:33:24.201053 [debug]: Finished parsing models/intermediate/int_passenger_history.sql [  0.00s]
+09:33:24.201996 [debug]: Finished parsing models/intermediate/int_passengers.sql [  0.00s]
+09:33:24.202761 [debug]: Finished parsing models/marts/dim_bookings.sql [  0.00s]
+09:33:24.203470 [debug]: Finished parsing models/marts/dim_passengers.sql [  0.00s]
+09:33:24.204261 [debug]: Finished parsing models/marts/fact_booking_revenue.sql [  0.00s]
+09:33:24.205191 [debug]: Finished parsing models/staging/stg_passengers.sql [  0.00s]
+09:33:24.205444 [debug]:    Started building model nodes
+09:33:24.226566 [debug]:   Finished [  0.02s] building model nodes
+09:33:24.228003 [debug]:    Started resolving data tests
+09:33:24.228763 [debug]: Finished parsing target\generic_tests\not_null_int_passenger_history_booking_id.sql [  0.00s]
+09:33:24.229337 [debug]: Finished parsing target\generic_tests\not_null_int_passenger_history_is_current.sql [  0.00s]
+09:33:24.229906 [debug]: Finished parsing target\generic_tests\not_null_int_passenger_history_valid_from.sql [  0.00s]
+09:33:24.230505 [debug]: Finished parsing target\generic_tests\not_null_int_passengers_booking_id.sql [  0.00s]
+09:33:24.231140 [debug]: Finished parsing target\generic_tests\unique_int_passengers_booking_id.sql [  0.00s]
+09:33:24.231747 [debug]: Finished parsing target\generic_tests\not_null_stg_passengers_booking_id.sql [  0.00s]
+09:33:24.232395 [debug]: Finished parsing target\generic_tests\accepted_values_stg_passengers_f87c3668137960d1cc163748442007fd.sql [  0.00s]
+09:33:24.232961 [debug]: Finished parsing target\generic_tests\not_null_stg_passengers_email_id.sql [  0.00s]
+09:33:24.233555 [debug]: Finished parsing target\generic_tests\not_null_stg_passengers_passenger_id.sql [  0.00s]
+09:33:24.234119 [debug]: Finished parsing target\generic_tests\not_null_stg_passengers_passenger_name.sql [  0.00s]
+09:33:24.234667 [debug]: Finished parsing target\generic_tests\accepted_values_stg_passengers_0df2f4065098cd0614126c2d036d4b5b.sql [  0.00s]
+09:33:24.235266 [debug]: Finished parsing target\generic_tests\not_null_stg_passengers_ticket_price.sql [  0.00s]
+09:33:24.235802 [debug]: Finished parsing target\generic_tests\not_null_stg_passengers_trip_id.sql [  0.00s]
+09:33:24.238318 [debug]:   Finished [  0.01s] resolving data tests
+09:33:24.238818 [debug]:    Started typechecking macros
+09:33:24.317343 [debug]:   Finished [  0.08s] typechecking macros
+09:33:24.318568 [info ]: Finished parsing [  0.15s] (9 nodes, 0 skipped, 0 errors)
+09:33:24.364638 [info ]: Started scheduling
+09:33:24.364968 [info ]: Finished scheduling [  0.00s]
+09:33:24.367508 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "BUS_BOOKING_DB", schema: "PASSENGER_BRONZE", table: "PASSENGERS_REVENUE_VALID" }) and interval: None
+09:33:24.368850 [info ]:    Started downloading referenced relations (1 items)
+09:33:24.369429 [debug]: Snowflake driver resolved: snowflake 0.21.0.dev+dbt0.21.21
+09:33:26.999448 [debug]:    Started downloading "BUS_BOOKING_DB"."PASSENGER_SILVER"
+09:33:26.999526 [debug]: create_debug_span(...).entered() took 20.9µs
+09:33:27.135732 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 136.0903ms
+09:33:27.135797 [debug]: reader.schema() took 8.1µs
+09:33:27.138569 [debug]: batch-consume loop (for res in reader) took 2.7384ms
+09:33:27.140433 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 140.886ms
+09:33:27.140558 [debug]: concat_batches + normalize_result_column_names took 99.6µs
+09:33:27.140595 [debug]: record_current_span_status_from_attrs took 21.1µs
+09:33:27.140615 [debug]: Query executed on node unknown:
+SHOW OBJECTS IN SCHEMA "BUS_BOOKING_DB"."PASSENGER_SILVER" LIMIT 10000
+09:33:27.140654 [debug]: drop(query_span_guard) (span exit/export) took 50µs
+09:33:27.140848 [debug]: Downloaded [  0.14s] "BUS_BOOKING_DB"."PASSENGER_SILVER"
+09:33:27.141577 [info ]:   Finished [  2.77s] downloading referenced relations (1 items)
+09:33:27.145338 [info ]: Started building task graph
+09:33:27.146033 [info ]: Finished building task graph [  0.00s]
+09:33:27.159797 [debug]: create_debug_span(...).entered() took 12.6µs
+09:33:27.312631 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 152.7197ms
+09:33:27.312651 [debug]: reader.schema() took 400ns
+09:33:27.313382 [debug]: batch-consume loop (for res in reader) took 719.7µs
+09:33:27.313953 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 154.1335ms
+09:33:27.313986 [debug]: concat_batches + normalize_result_column_names took 22.1µs
+09:33:27.313992 [debug]: record_current_span_status_from_attrs took 3.2µs
+09:33:27.313997 [debug]: Query executed on node unknown:
+show terse schemas in database BUS_BOOKING_DB
+    limit 10000
+/* {"app": "dbt", "connection_name": "", "dbt_version": "2.0.0", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:33:27.314013 [debug]: drop(query_span_guard) (span exit/export) took 18µs
+09:33:27.314380 [info ]: Started rendering (20 nodes)
+09:33:27.314527 [info ]: Started model PASSENGER_SILVER.stg_passengers
+09:33:27.314544 [debug]: Started rendering model PASSENGER_SILVER.stg_passengers
+09:33:27.318571 [debug]: Compiled SQL for node model.Passenger_dbt.stg_passengers at target\compiled\Passenger_dbt\models\staging\stg_passengers.sql
+09:33:27.318729 [debug]: Finished rendering [  0.00s] model PASSENGER_SILVER.stg_passengers [success]
+09:33:27.318922 [info ]: Started analyzing (20 nodes)
+09:33:27.318994 [debug]: Started analyzing model PASSENGER_SILVER.stg_passengers
+09:33:27.354353 [debug]: Finished analyzing [  0.04s] model PASSENGER_SILVER.stg_passengers [success]
+09:33:27.354927 [info ]: Started running (20 nodes)
+09:33:27.355069 [info ]: Started running model PASSENGER_SILVER.stg_passengers
+09:33:27.358308 [debug]: Writing runtime sql for node "model.Passenger_dbt.stg_passengers"
+09:33:27.360977 [debug]: create_debug_span(...).entered() took 27.4µs
+09:33:27.972516 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 611.3295ms
+09:33:27.972574 [debug]: reader.schema() took 900ns
+09:33:27.975793 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 614.7762ms
+09:33:27.975880 [debug]: concat_batches + normalize_result_column_names took 53.2µs
+09:33:27.975894 [debug]: record_current_span_status_from_attrs took 5.1µs
+09:33:27.975911 [debug]: Query executed on node model.Passenger_dbt.stg_passengers:
+create or replace transient  table BUS_BOOKING_DB.PASSENGER_SILVER.stg_passengers
+    
+    
+    
+    
+    as (
+
+
+WITH SOURCE_DATA AS (
+
+    SELECT
+        TRIM(BOOKING_ID) AS BOOKING_ID,
+
+        TRIM(TRIP_ID) AS TRIP_ID,
+
+        TRIM(PASSENGER_ID) AS PASSENGER_ID,
+
+        INITCAP(TRIM(PASSENGER_NAME)) AS PASSENGER_NAME,
+        TRIM(PHONE_NO) AS PHONE_NO,
+       
+        LOWER(TRIM(EMAIL_ID)) AS EMAIL_ID,
+
+        COALESCE(
+            TRY_TO_TIMESTAMP_NTZ(
+                TRIM(TO_VARCHAR(BOOKING_DATE)),
+                'MM/DD/YYYY HH24:MI'
+            ),
+            TRY_TO_TIMESTAMP_NTZ(
+                TRIM(TO_VARCHAR(BOOKING_DATE))
+            )
+        ) AS BOOKING_DATE,
+
+        UPPER(TRIM(SEAT_NUMBER)) AS SEAT_NUMBER,
+
+        TRY_TO_DECIMAL(
+            TO_VARCHAR(TICKET_PRICE), 12, 2
+        ) AS TICKET_PRICE,
+
+        UPPER(TRIM(BOOKING_STATUS)) AS BOOKING_STATUS,
+
+        COALESCE(
+            TRY_TO_TIMESTAMP_NTZ(
+                TRIM(TO_VARCHAR(UPDATED_AT)),
+                'MM/DD/YYYY HH24:MI'
+            ),
+            TRY_TO_TIMESTAMP_NTZ(
+                TRIM(TO_VARCHAR(UPDATED_AT))
+            )
+        ) AS UPDATED_AT,
+
+        TRIM(PAYMENT_ID) AS PAYMENT_ID,
+
+        COALESCE(
+            TRY_TO_TIMESTAMP_NTZ(
+                TRIM(TO_VARCHAR(PAYMENT_DATE)),
+                'MM/DD/YYYY HH24:MI'
+            ),
+            TRY_TO_TIMESTAMP_NTZ(
+                TRIM(TO_VARCHAR(PAYMENT_DATE))
+            )
+        ) AS PAYMENT_DATE,
+
+        UPPER(TRIM(PAYMENT_METHOD)) AS PAYMENT_METHOD,
+
+        UPPER(TRIM(PAYMENT_STATUS)) AS PAYMENT_STATUS,
+
+        SOURCE_BATCH,
+
+        SOURCE_FILE_NAME,
+
+        SOURCE_ROW_NUMBER,
+
+        LOAD_TIMESTAMP,
+
+        SOURCE_SYSTEM
+
+    FROM BUS_BOOKING_DB.PASSENGER_BRONZE.passengers_revenue_valid
+
+),
+
+RANKED_DATA AS (
+
+    SELECT *
+
+    FROM SOURCE_DATA
+
+    QUALIFY ROW_NUMBER() OVER (
+
+        PARTITION BY BOOKING_ID, UPDATED_AT
+
+        ORDER BY
+            LOAD_TIMESTAMP DESC NULLS LAST,
+            SOURCE_ROW_NUMBER DESC NULLS LAST
+
+    ) = 1
+
+),
+
+HISTORY_DATA AS (
+
+    SELECT
+        *,
+
+        UPDATED_AT AS VALID_FROM,
+
+        LEAD(UPDATED_AT) OVER (
+
+            PARTITION BY BOOKING_ID
+
+            ORDER BY UPDATED_AT ASC
+
+        ) AS VALID_TO,
+
+        ROW_NUMBER() OVER (
+
+            PARTITION BY BOOKING_ID
+
+            ORDER BY UPDATED_AT DESC
+
+        ) AS CURRENT_RANK
+
+    FROM RANKED_DATA
+
+)
+
+SELECT
+    * EXCLUDE (CURRENT_RANK),
+
+    CASE
+        WHEN CURRENT_RANK = 1 THEN TRUE
+        ELSE FALSE
+    END AS IS_CURRENT
+
+FROM HISTORY_DATA
+    )
+
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.Passenger_dbt.stg_passengers", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:33:27.975968 [debug]: drop(query_span_guard) (span exit/export) took 63.7µs
+09:33:27.978795 [info ]: Finished running [  0.62s] model PASSENGER_SILVER.stg_passengers [success]
+09:33:27.979208 [info ]:  Succeeded model PASSENGER_SILVER.stg_passengers (table) [1 of 20 in 0.66s]
+09:33:27.979736 [info ]: Started test dbt_test__audit.not_null_stg_passengers_booking_id
+09:33:27.979751 [debug]: Started rendering test dbt_test__audit.not_null_stg_passengers_booking_id
+09:33:27.979805 [info ]: Started test dbt_test__audit.not_null_stg_passengers_trip_id
+09:33:27.979818 [debug]: Started rendering test dbt_test__audit.not_null_stg_passengers_trip_id
+09:33:27.979839 [info ]: Started test dbt_test__audit.not_null_stg_passengers_passenger_id
+09:33:27.979847 [debug]: Started rendering test dbt_test__audit.not_null_stg_passengers_passenger_id
+09:33:27.979862 [info ]: Started test dbt_test__audit.not_null_stg_passengers_email_id
+09:33:27.979869 [debug]: Started rendering test dbt_test__audit.not_null_stg_passengers_email_id
+09:33:27.979883 [info ]: Started model PASSENGER_SILVER.int_passenger_history
+09:33:27.979891 [debug]: Started rendering model PASSENGER_SILVER.int_passenger_history
+09:33:27.979905 [info ]: Started test dbt_test__audit.accepted_values_stg_passengers_payment_status__SUCCESS__FAILED__PENDING__REFUNDED
+09:33:27.979913 [debug]: Started rendering test dbt_test__audit.accepted_values_stg_passengers_payment_status__SUCCESS__FAILED__PENDING__REFUNDED
+09:33:27.979927 [info ]: Started test dbt_test__audit.accepted_values_stg_passengers_booking_status__COMPLETED__CANCELLED__PENDING
+09:33:27.979933 [debug]: Started rendering test dbt_test__audit.accepted_values_stg_passengers_booking_status__COMPLETED__CANCELLED__PENDING
+09:33:27.979945 [info ]: Started test dbt_test__audit.not_null_stg_passengers_ticket_price
+09:33:27.979956 [debug]: Started rendering test dbt_test__audit.not_null_stg_passengers_ticket_price
+09:33:27.979970 [info ]: Started model PASSENGER_SILVER.int_passengers
+09:33:27.979977 [debug]: Started rendering model PASSENGER_SILVER.int_passengers
+09:33:27.979989 [info ]: Started test dbt_test__audit.not_null_stg_passengers_passenger_name
+09:33:27.979995 [debug]: Started rendering test dbt_test__audit.not_null_stg_passengers_passenger_name
+09:33:27.988972 [debug]: Compiled SQL for node test.Passenger_dbt.not_null_stg_passengers_email_id.68cd771f9c at target\compiled\Passenger_dbt\target\generic_tests\not_null_stg_passengers_email_id.sql
+09:33:27.989558 [debug]: Compiled SQL for node test.Passenger_dbt.accepted_values_stg_passengers_payment_status__SUCCESS__FAILED__PENDING__REFUNDED.3c142d23be at target\compiled\Passenger_dbt\target\generic_tests\accepted_values_stg_passengers_0df2f4065098cd0614126c2d036d4b5b.sql
+09:33:27.989606 [debug]: Compiled SQL for node test.Passenger_dbt.not_null_stg_passengers_booking_id.4dea3e3ae6 at target\compiled\Passenger_dbt\target\generic_tests\not_null_stg_passengers_booking_id.sql
+09:33:27.989676 [debug]: Compiled SQL for node test.Passenger_dbt.not_null_stg_passengers_trip_id.6f720d984f at target\compiled\Passenger_dbt\target\generic_tests\not_null_stg_passengers_trip_id.sql
+09:33:27.989162 [debug]: Finished rendering [  0.01s] test dbt_test__audit.not_null_stg_passengers_email_id [success]
+09:33:27.989968 [debug]: Started analyzing test dbt_test__audit.not_null_stg_passengers_email_id
+09:33:27.990031 [debug]: Compiled SQL for node test.Passenger_dbt.not_null_stg_passengers_passenger_id.01a6cf89ee at target\compiled\Passenger_dbt\target\generic_tests\not_null_stg_passengers_passenger_id.sql
+09:33:27.989992 [debug]: Finished rendering [  0.01s] test dbt_test__audit.accepted_values_stg_passengers_payment_status__SUCCESS__FAILED__PENDING__REFUNDED [success]
+09:33:27.990212 [debug]: Started analyzing test dbt_test__audit.accepted_values_stg_passengers_payment_status__SUCCESS__FAILED__PENDING__REFUNDED
+09:33:27.990247 [debug]: Finished rendering [  0.01s] test dbt_test__audit.not_null_stg_passengers_booking_id [success]
+09:33:27.990375 [debug]: Started analyzing test dbt_test__audit.not_null_stg_passengers_booking_id
+09:33:27.990399 [debug]: Finished rendering [  0.01s] test dbt_test__audit.not_null_stg_passengers_trip_id [success]
+09:33:27.990595 [debug]: Started analyzing test dbt_test__audit.not_null_stg_passengers_trip_id
+09:33:27.990671 [debug]: Finished rendering [  0.01s] test dbt_test__audit.not_null_stg_passengers_passenger_id [success]
+09:33:27.991035 [debug]: Started analyzing test dbt_test__audit.not_null_stg_passengers_passenger_id
+09:33:27.991133 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_stg_passengers_booking_id [success]
+09:33:27.991343 [info ]: Started running test dbt_test__audit.not_null_stg_passengers_booking_id
+09:33:27.991381 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_stg_passengers_email_id [success]
+09:33:27.991516 [info ]: Started running test dbt_test__audit.not_null_stg_passengers_email_id
+09:33:27.991544 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_stg_passengers_trip_id [success]
+09:33:27.991716 [info ]: Started running test dbt_test__audit.not_null_stg_passengers_trip_id
+09:33:27.991747 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_stg_passengers_passenger_id [success]
+09:33:27.991929 [info ]: Started running test dbt_test__audit.not_null_stg_passengers_passenger_id
+09:33:27.996614 [debug]: Finished analyzing [  0.01s] test dbt_test__audit.accepted_values_stg_passengers_payment_status__SUCCESS__FAILED__PENDING__REFUNDED [success]
+09:33:27.996753 [info ]: Started running test dbt_test__audit.accepted_values_stg_passengers_payment_status__SUCCESS__FAILED__PENDING__REFUNDED
+09:33:27.997105 [debug]: Compiled SQL for node model.Passenger_dbt.int_passenger_history at target\compiled\Passenger_dbt\models\intermediate\int_passenger_history.sql
+09:33:27.997233 [debug]: Finished rendering [  0.02s] model PASSENGER_SILVER.int_passenger_history [success]
+09:33:27.997320 [debug]: Started analyzing model PASSENGER_SILVER.int_passenger_history
+09:33:27.998315 [debug]: Compiled SQL for node model.Passenger_dbt.int_passengers at target\compiled\Passenger_dbt\models\intermediate\int_passengers.sql
+09:33:27.998594 [debug]: Compiled SQL for node test.Passenger_dbt.accepted_values_stg_passengers_booking_status__COMPLETED__CANCELLED__PENDING.e0da1e7863 at target\compiled\Passenger_dbt\target\generic_tests\accepted_values_stg_passengers_f87c3668137960d1cc163748442007fd.sql
+09:33:27.998616 [debug]: Compiled SQL for node test.Passenger_dbt.not_null_stg_passengers_ticket_price.d2d0839b54 at target\compiled\Passenger_dbt\target\generic_tests\not_null_stg_passengers_ticket_price.sql
+09:33:27.998584 [debug]: Finished rendering [  0.02s] model PASSENGER_SILVER.int_passengers [success]
+09:33:27.998737 [debug]: Started analyzing model PASSENGER_SILVER.int_passengers
+09:33:27.998761 [debug]: Finished rendering [  0.02s] test dbt_test__audit.accepted_values_stg_passengers_booking_status__COMPLETED__CANCELLED__PENDING [success]
+09:33:27.998885 [debug]: Started analyzing test dbt_test__audit.accepted_values_stg_passengers_booking_status__COMPLETED__CANCELLED__PENDING
+09:33:27.998926 [debug]: Finished rendering [  0.02s] test dbt_test__audit.not_null_stg_passengers_ticket_price [success]
+09:33:27.999028 [debug]: Compiled SQL for node test.Passenger_dbt.not_null_stg_passengers_passenger_name.042f514cc0 at target\compiled\Passenger_dbt\target\generic_tests\not_null_stg_passengers_passenger_name.sql
+09:33:27.999076 [debug]: Started analyzing test dbt_test__audit.not_null_stg_passengers_ticket_price
+09:33:27.999167 [debug]: Finished rendering [  0.02s] test dbt_test__audit.not_null_stg_passengers_passenger_name [success]
+09:33:27.999310 [debug]: Started analyzing test dbt_test__audit.not_null_stg_passengers_passenger_name
+09:33:27.999452 [debug]: Writing runtime sql for node "test.Passenger_dbt.not_null_stg_passengers_booking_id.4dea3e3ae6"
+09:33:27.999364 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_stg_passengers_ticket_price [success]
+09:33:27.999529 [info ]: Started running test dbt_test__audit.not_null_stg_passengers_ticket_price
+09:33:27.999561 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.accepted_values_stg_passengers_booking_status__COMPLETED__CANCELLED__PENDING [success]
+09:33:27.999731 [info ]: Started running test dbt_test__audit.accepted_values_stg_passengers_booking_status__COMPLETED__CANCELLED__PENDING
+09:33:27.999767 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_stg_passengers_passenger_name [success]
+09:33:27.999908 [info ]: Started running test dbt_test__audit.not_null_stg_passengers_passenger_name
+09:33:28.000641 [debug]: Writing runtime sql for node "test.Passenger_dbt.not_null_stg_passengers_passenger_id.01a6cf89ee"
+09:33:28.000675 [debug]: Writing runtime sql for node "test.Passenger_dbt.not_null_stg_passengers_email_id.68cd771f9c"
+09:33:28.000776 [debug]: Writing runtime sql for node "test.Passenger_dbt.not_null_stg_passengers_trip_id.6f720d984f"
+09:33:28.000889 [debug]: Writing runtime sql for node "test.Passenger_dbt.accepted_values_stg_passengers_payment_status__SUCCESS__FAILED__PENDING__REFUNDED.3c142d23be"
+09:33:28.001449 [debug]: Finished analyzing [  0.00s] model PASSENGER_SILVER.int_passenger_history [success]
+09:33:28.003135 [debug]: create_debug_span(...).entered() took 11.6µs
+09:33:28.007548 [debug]: Finished analyzing [  0.01s] model PASSENGER_SILVER.int_passengers [success]
+09:33:28.058655 [debug]: Started thread pool wait
+09:33:28.058687 [debug]: Started thread pool wait
+09:33:28.058702 [debug]: Started thread pool wait
+09:33:28.336414 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 333.1915ms
+09:33:28.336463 [debug]: reader.schema() took 900ns
+09:33:28.342847 [debug]: batch-consume loop (for res in reader) took 6.3564ms
+09:33:28.343990 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 340.8189ms
+09:33:28.344058 [debug]: concat_batches + normalize_result_column_names took 23.7µs
+09:33:28.344078 [debug]: record_current_span_status_from_attrs took 7.5µs
+09:33:28.344099 [debug]: Query executed on node test.Passenger_dbt.not_null_stg_passengers_email_id.68cd771f9c:
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select email_id
+from BUS_BOOKING_DB.PASSENGER_SILVER.stg_passengers
+where email_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "test.Passenger_dbt.not_null_stg_passengers_email_id.68cd771f9c", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:33:28.344163 [debug]: drop(query_span_guard) (span exit/export) took 74.5µs
+09:33:28.345418 [debug]: Finished thread pool wait [  0.29s]
+09:33:28.345511 [info ]: Finished running [  0.35s] test dbt_test__audit.not_null_stg_passengers_email_id [pass]
+09:33:28.345796 [info ]:     Passed test  not_null_stg_passengers_email_id [5 of 20 in 0.36s]
+09:33:28.346761 [debug]: Writing runtime sql for node "test.Passenger_dbt.not_null_stg_passengers_ticket_price.d2d0839b54"
+09:33:28.348553 [debug]: create_debug_span(...).entered() took 9.2µs
+09:33:28.526419 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 177.8ms
+09:33:28.526464 [debug]: reader.schema() took 600ns
+09:33:28.528506 [debug]: batch-consume loop (for res in reader) took 2.0116ms
+09:33:28.530284 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 181.7121ms
+09:33:28.530311 [debug]: concat_batches + normalize_result_column_names took 10.6µs
+09:33:28.530319 [debug]: record_current_span_status_from_attrs took 3.3µs
+09:33:28.530327 [debug]: Query executed on node test.Passenger_dbt.not_null_stg_passengers_ticket_price.d2d0839b54:
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select ticket_price
+from BUS_BOOKING_DB.PASSENGER_SILVER.stg_passengers
+where ticket_price is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "test.Passenger_dbt.not_null_stg_passengers_ticket_price.d2d0839b54", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:33:28.530353 [debug]: drop(query_span_guard) (span exit/export) took 29.2µs
+09:33:28.531240 [debug]: Finished thread pool wait [  0.47s]
+09:33:28.531349 [info ]: Finished running [  0.25s] test dbt_test__audit.not_null_stg_passengers_ticket_price [pass]
+09:33:28.531607 [info ]:     Passed test  not_null_stg_passengers_ticket_price [9 of 20 in 0.26s]
+09:33:28.532883 [debug]: Writing runtime sql for node "test.Passenger_dbt.accepted_values_stg_passengers_booking_status__COMPLETED__CANCELLED__PENDING.e0da1e7863"
+09:33:28.535053 [debug]: create_debug_span(...).entered() took 11.2µs
+09:33:28.735257 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 200.1302ms
+09:33:28.735285 [debug]: reader.schema() took 500ns
+09:33:28.737284 [debug]: batch-consume loop (for res in reader) took 1.9844ms
+09:33:28.738574 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 203.5017ms
+09:33:28.738600 [debug]: concat_batches + normalize_result_column_names took 12µs
+09:33:28.738607 [debug]: record_current_span_status_from_attrs took 3.5µs
+09:33:28.738615 [debug]: Query executed on node test.Passenger_dbt.accepted_values_stg_passengers_booking_status__COMPLETED__CANCELLED__PENDING.e0da1e7863:
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with all_values as (
+
+    select
+        booking_status as value_field,
+        count(*) as n_records
+
+    from BUS_BOOKING_DB.PASSENGER_SILVER.stg_passengers
+    group by booking_status
+
+)
+
+select *
+from all_values
+where value_field not in (
+    'COMPLETED','CANCELLED','PENDING'
+)
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "test.Passenger_dbt.accepted_values_stg_passengers_booking_status__COMPLETED__CANCELLED__PENDING.e0da1e7863", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:33:28.738637 [debug]: drop(query_span_guard) (span exit/export) took 26.9µs
+09:33:28.739346 [debug]: Finished thread pool wait [  0.68s]
+09:33:28.739456 [info ]: Finished running [  0.27s] test dbt_test__audit.accepted_values_stg_passengers_booking_status__COMPLETED__CANCELLED__PENDING [pass]
+09:33:28.739642 [info ]:     Passed test  accepted_values_stg_passengers_booking_status__COMPLETED__CANCELLED__PENDING [8 of 20 in 0.28s]
+09:33:28.740782 [debug]: Writing runtime sql for node "test.Passenger_dbt.not_null_stg_passengers_passenger_name.042f514cc0"
+09:33:28.743299 [debug]: create_debug_span(...).entered() took 19.5µs
+09:33:28.869330 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 125.9211ms
+09:33:28.869384 [debug]: reader.schema() took 700ns
+09:33:28.870581 [debug]: batch-consume loop (for res in reader) took 1.1791ms
+09:33:28.871191 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 127.8661ms
+09:33:28.871210 [debug]: concat_batches + normalize_result_column_names took 7.5µs
+09:33:28.871215 [debug]: record_current_span_status_from_attrs took 2.9µs
+09:33:28.871220 [debug]: Query executed on node test.Passenger_dbt.not_null_stg_passengers_passenger_name.042f514cc0:
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select passenger_name
+from BUS_BOOKING_DB.PASSENGER_SILVER.stg_passengers
+where passenger_name is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "test.Passenger_dbt.not_null_stg_passengers_passenger_name.042f514cc0", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:33:28.871240 [debug]: drop(query_span_guard) (span exit/export) took 21.9µs
+09:33:28.872039 [info ]: Finished running [  0.19s] test dbt_test__audit.not_null_stg_passengers_passenger_name [pass]
+09:33:28.872176 [info ]:     Passed test  not_null_stg_passengers_passenger_name [11 of 20 in 0.21s]
+09:33:29.393374 [debug]: create_debug_span(...).entered() took 20.3µs
+09:33:29.409426 [debug]: create_debug_span(...).entered() took 31µs
+09:33:29.620030 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 226.5717ms
+09:33:29.620070 [debug]: reader.schema() took 700ns
+09:33:29.622297 [debug]: batch-consume loop (for res in reader) took 2.2067ms
+09:33:29.625781 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 232.3405ms
+09:33:29.625905 [debug]: concat_batches + normalize_result_column_names took 40.4µs
+09:33:29.625932 [debug]: record_current_span_status_from_attrs took 10.2µs
+09:33:29.625952 [debug]: Query executed on node test.Passenger_dbt.not_null_stg_passengers_trip_id.6f720d984f:
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select trip_id
+from BUS_BOOKING_DB.PASSENGER_SILVER.stg_passengers
+where trip_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "test.Passenger_dbt.not_null_stg_passengers_trip_id.6f720d984f", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:33:29.626021 [debug]: drop(query_span_guard) (span exit/export) took 76.6µs
+09:33:29.627419 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 217.893ms
+09:33:29.627435 [debug]: reader.schema() took 400ns
+09:33:29.627540 [info ]: Finished running [  1.64s] test dbt_test__audit.not_null_stg_passengers_trip_id [pass]
+09:33:29.627839 [info ]:     Passed test  not_null_stg_passengers_trip_id [3 of 20 in 1.65s]
+09:33:29.628481 [debug]: batch-consume loop (for res in reader) took 1.0365ms
+09:33:29.629199 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 219.746ms
+09:33:29.629221 [debug]: concat_batches + normalize_result_column_names took 9.5µs
+09:33:29.629227 [debug]: record_current_span_status_from_attrs took 2.4µs
+09:33:29.629234 [debug]: Query executed on node test.Passenger_dbt.accepted_values_stg_passengers_payment_status__SUCCESS__FAILED__PENDING__REFUNDED.3c142d23be:
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with all_values as (
+
+    select
+        payment_status as value_field,
+        count(*) as n_records
+
+    from BUS_BOOKING_DB.PASSENGER_SILVER.stg_passengers
+    group by payment_status
+
+)
+
+select *
+from all_values
+where value_field not in (
+    'SUCCESS','FAILED','PENDING','REFUNDED'
+)
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "test.Passenger_dbt.accepted_values_stg_passengers_payment_status__SUCCESS__FAILED__PENDING__REFUNDED.3c142d23be", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:33:29.629253 [debug]: drop(query_span_guard) (span exit/export) took 22.6µs
+09:33:29.630002 [info ]: Finished running [  1.63s] test dbt_test__audit.accepted_values_stg_passengers_payment_status__SUCCESS__FAILED__PENDING__REFUNDED [pass]
+09:33:29.630198 [info ]:     Passed test  accepted_values_stg_passengers_payment_status__SUCCESS__FAILED__PENDING__REFUNDED [7 of 20 in 1.65s]
+09:33:29.740445 [debug]: create_debug_span(...).entered() took 48.6µs
+09:33:29.750350 [debug]: create_debug_span(...).entered() took 58µs
+09:33:29.883997 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 133.343ms
+09:33:29.884025 [debug]: reader.schema() took 500ns
+09:33:29.885383 [debug]: batch-consume loop (for res in reader) took 1.3436ms
+09:33:29.886324 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 135.9114ms
+09:33:29.886347 [debug]: concat_batches + normalize_result_column_names took 9µs
+09:33:29.886354 [debug]: record_current_span_status_from_attrs took 3.6µs
+09:33:29.886362 [debug]: Query executed on node test.Passenger_dbt.not_null_stg_passengers_passenger_id.01a6cf89ee:
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select passenger_id
+from BUS_BOOKING_DB.PASSENGER_SILVER.stg_passengers
+where passenger_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "test.Passenger_dbt.not_null_stg_passengers_passenger_id.01a6cf89ee", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:33:29.886383 [debug]: drop(query_span_guard) (span exit/export) took 25µs
+09:33:29.887243 [info ]: Finished running [  1.90s] test dbt_test__audit.not_null_stg_passengers_passenger_id [pass]
+09:33:29.887493 [info ]:     Passed test  not_null_stg_passengers_passenger_id [4 of 20 in 1.91s]
+09:33:29.919612 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 178.9892ms
+09:33:29.919630 [debug]: reader.schema() took 300ns
+09:33:29.920499 [debug]: batch-consume loop (for res in reader) took 859.7µs
+09:33:29.921210 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 180.7156ms
+09:33:29.921237 [debug]: concat_batches + normalize_result_column_names took 16.7µs
+09:33:29.921271 [debug]: record_current_span_status_from_attrs took 30.2µs
+09:33:29.921279 [debug]: Query executed on node test.Passenger_dbt.not_null_stg_passengers_booking_id.4dea3e3ae6:
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select booking_id
+from BUS_BOOKING_DB.PASSENGER_SILVER.stg_passengers
+where booking_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "test.Passenger_dbt.not_null_stg_passengers_booking_id.4dea3e3ae6", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:33:29.921303 [debug]: drop(query_span_guard) (span exit/export) took 30.2µs
+09:33:29.922077 [info ]: Finished running [  1.93s] test dbt_test__audit.not_null_stg_passengers_booking_id [pass]
+09:33:29.922176 [info ]:     Passed test  not_null_stg_passengers_booking_id [2 of 20 in 1.94s]
+09:33:29.922753 [info ]: Started running model PASSENGER_SILVER.int_passenger_history
+09:33:29.922772 [info ]: Started running model PASSENGER_SILVER.int_passengers
+09:33:29.925510 [debug]: Writing runtime sql for node "model.Passenger_dbt.int_passenger_history"
+09:33:29.925778 [debug]: create_debug_span(...).entered() took 12.4µs
+09:33:29.927378 [debug]: create_debug_span(...).entered() took 8.9µs
+09:33:30.139299 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 213.4275ms
+09:33:30.139356 [debug]: reader.schema() took 900ns
+09:33:30.143877 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 218.0672ms
+09:33:30.143944 [debug]: concat_batches + normalize_result_column_names took 35.2µs
+09:33:30.143957 [debug]: record_current_span_status_from_attrs took 4.8µs
+09:33:30.143971 [debug]: Query executed on node model.Passenger_dbt.int_passengers:
+create or replace  temporary view BUS_BOOKING_DB.PASSENGER_SILVER.int_passengers__dbt_tmp
+  
+  
+  
+  
+  as (
+    
+
+
+WITH SOURCE_DATA AS (
+
+    SELECT *
+    FROM BUS_BOOKING_DB.PASSENGER_SILVER.stg_passengers
+
+),
+
+NEW_OR_CHANGED_RECORDS AS (
+
+    SELECT *
+    FROM SOURCE_DATA
+
+    
+
+    WHERE LOAD_TIMESTAMP >= (
+        SELECT COALESCE(
+            DATEADD(
+                HOUR,
+                -24,
+                MAX(LOAD_TIMESTAMP)
+            ),
+            '1900-01-01'::TIMESTAMP_NTZ
+        )
+        FROM BUS_BOOKING_DB.PASSENGER_SILVER.int_passengers
+    )
+
+    
+
+),
+
+LATEST_PASSENGER AS (
+
+    SELECT *
+    FROM NEW_OR_CHANGED_RECORDS
+
+    QUALIFY ROW_NUMBER() OVER (
+        PARTITION BY BOOKING_ID
+        ORDER BY
+            UPDATED_AT DESC NULLS LAST,
+            LOAD_TIMESTAMP DESC NULLS LAST,
+            SOURCE_ROW_NUMBER DESC NULLS LAST
+    ) = 1
+
+)
+
+SELECT
+    BOOKING_ID,
+    TRIP_ID,
+    PASSENGER_ID,
+    PASSENGER_NAME,
+    PHONE_NO,
+    EMAIL_ID,
+    BOOKING_DATE,
+    SEAT_NUMBER,
+    TICKET_PRICE,
+    BOOKING_STATUS,
+    UPDATED_AT,
+    PAYMENT_ID,
+    PAYMENT_DATE,
+    PAYMENT_METHOD,
+    PAYMENT_STATUS,
+    SOURCE_BATCH,
+    SOURCE_FILE_NAME,
+    SOURCE_ROW_NUMBER,
+    LOAD_TIMESTAMP,
+    SOURCE_SYSTEM
+
+FROM LATEST_PASSENGER
+  )
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.Passenger_dbt.int_passengers", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:33:30.144014 [debug]: drop(query_span_guard) (span exit/export) took 49.4µs
+09:33:30.146235 [debug]: create_debug_span(...).entered() took 16.9µs
+09:33:30.271193 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 124.8347ms
+09:33:30.271246 [debug]: reader.schema() took 900ns
+09:33:30.273875 [debug]: batch-consume loop (for res in reader) took 2.6018ms
+09:33:30.275814 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 129.5142ms
+09:33:30.276130 [debug]: concat_batches + normalize_result_column_names took 189.5µs
+09:33:30.276171 [debug]: record_current_span_status_from_attrs took 8.4µs
+09:33:30.276200 [debug]: Query executed on node model.Passenger_dbt.int_passengers:
+describe table BUS_BOOKING_DB.PASSENGER_SILVER.int_passengers__dbt_tmp
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.Passenger_dbt.int_passengers", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:33:30.276287 [debug]: drop(query_span_guard) (span exit/export) took 95.5µs
+09:33:30.279960 [debug]: create_debug_span(...).entered() took 15.9µs
+09:33:30.425243 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 145.1655ms
+09:33:30.425347 [debug]: reader.schema() took 1µs
+09:33:30.428141 [debug]: batch-consume loop (for res in reader) took 2.7561ms
+09:33:30.430890 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 150.8893ms
+09:33:30.431001 [debug]: concat_batches + normalize_result_column_names took 74.8µs
+09:33:30.431019 [debug]: record_current_span_status_from_attrs took 5.6µs
+09:33:30.431034 [debug]: Query executed on node model.Passenger_dbt.int_passengers:
+describe table BUS_BOOKING_DB.PASSENGER_SILVER.int_passengers
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.Passenger_dbt.int_passengers", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:33:30.431080 [debug]: drop(query_span_guard) (span exit/export) took 52.2µs
+09:33:30.434646 [debug]: create_debug_span(...).entered() took 18.2µs
+09:33:30.458648 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 531.1808ms
+09:33:30.458716 [debug]: reader.schema() took 900ns
+09:33:30.463344 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 535.9355ms
+09:33:30.463426 [debug]: concat_batches + normalize_result_column_names took 44.8µs
+09:33:30.463448 [debug]: record_current_span_status_from_attrs took 5.2µs
+09:33:30.463462 [debug]: Query executed on node model.Passenger_dbt.int_passenger_history:
+create or replace transient  table BUS_BOOKING_DB.PASSENGER_SILVER.int_passenger_history
+    
+    
+    
+    
+    as (
+
+
+WITH STANDARDIZED_DATA AS (
+
+    SELECT *
+    FROM BUS_BOOKING_DB.PASSENGER_SILVER.stg_passengers
+
+),
+
+DEDUPLICATED AS (
+
+    SELECT *
+    FROM STANDARDIZED_DATA
+
+    QUALIFY ROW_NUMBER() OVER (
+        PARTITION BY BOOKING_ID, UPDATED_AT
+        ORDER BY
+            LOAD_TIMESTAMP DESC NULLS LAST,
+            SOURCE_ROW_NUMBER DESC NULLS LAST
+    ) = 1
+
+),
+
+PASSENGER_HISTORY AS (
+
+    SELECT
+
+        BOOKING_ID,
+        TRIP_ID,
+        PASSENGER_ID,
+        PASSENGER_NAME,
+        PHONE_NO,
+        EMAIL_ID,
+        BOOKING_DATE,
+        SEAT_NUMBER,
+        TICKET_PRICE,
+        BOOKING_STATUS,
+        UPDATED_AT,
+        PAYMENT_ID,
+        PAYMENT_DATE,
+        PAYMENT_METHOD,
+        PAYMENT_STATUS,
+
+        SOURCE_BATCH,
+        SOURCE_FILE_NAME,
+        SOURCE_ROW_NUMBER,
+        LOAD_TIMESTAMP,
+        SOURCE_SYSTEM,
+
+        UPDATED_AT AS VALID_FROM,
+
+        LEAD(UPDATED_AT) OVER (
+            PARTITION BY BOOKING_ID
+            ORDER BY UPDATED_AT
+        ) AS VALID_TO
+
+    FROM DEDUPLICATED
+
+)
+
+SELECT
+
+    ROW_NUMBER() OVER (
+        ORDER BY BOOKING_ID, UPDATED_AT
+    ) AS BOOKING_KEY,
+
+    BOOKING_ID,
+    TRIP_ID,
+    PASSENGER_ID,
+    PASSENGER_NAME,
+    PHONE_NO,
+    EMAIL_ID,
+    BOOKING_DATE,
+    SEAT_NUMBER,
+    TICKET_PRICE,
+    BOOKING_STATUS,
+    UPDATED_AT,
+    PAYMENT_ID,
+    PAYMENT_DATE,
+    PAYMENT_METHOD,
+    PAYMENT_STATUS,
+
+    SOURCE_BATCH,
+    SOURCE_FILE_NAME,
+    SOURCE_ROW_NUMBER,
+    LOAD_TIMESTAMP,
+    SOURCE_SYSTEM,
+
+    VALID_FROM,
+    VALID_TO,
+
+    CASE
+        WHEN VALID_TO IS NULL THEN 'Y'
+        ELSE 'N'
+    END AS IS_CURRENT
+
+FROM PASSENGER_HISTORY
+    )
+
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.Passenger_dbt.int_passenger_history", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:33:30.463511 [debug]: drop(query_span_guard) (span exit/export) took 54.9µs
+09:33:30.466418 [info ]: Finished running [  0.54s] model PASSENGER_SILVER.int_passenger_history [success]
+09:33:30.467022 [info ]:  Succeeded model PASSENGER_SILVER.int_passenger_history (table) [6 of 20 in 0.56s]
+09:33:30.467898 [info ]: Started test dbt_test__audit.not_null_int_passenger_history_valid_from
+09:33:30.467919 [debug]: Started rendering test dbt_test__audit.not_null_int_passenger_history_valid_from
+09:33:30.467958 [info ]: Started test dbt_test__audit.not_null_int_passenger_history_booking_id
+09:33:30.467975 [debug]: Started rendering test dbt_test__audit.not_null_int_passenger_history_booking_id
+09:33:30.467999 [info ]: Started test dbt_test__audit.not_null_int_passenger_history_is_current
+09:33:30.468010 [debug]: Started rendering test dbt_test__audit.not_null_int_passenger_history_is_current
+09:33:30.477645 [debug]: Compiled SQL for node test.Passenger_dbt.not_null_int_passenger_history_valid_from.a13f1344c0 at target\compiled\Passenger_dbt\target\generic_tests\not_null_int_passenger_history_valid_from.sql
+09:33:30.477872 [debug]: Finished rendering [  0.01s] test dbt_test__audit.not_null_int_passenger_history_valid_from [success]
+09:33:30.478016 [debug]: Started analyzing test dbt_test__audit.not_null_int_passenger_history_valid_from
+09:33:30.478217 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_int_passenger_history_valid_from [success]
+09:33:30.478306 [info ]: Started running test dbt_test__audit.not_null_int_passenger_history_valid_from
+09:33:30.480183 [debug]: Writing runtime sql for node "test.Passenger_dbt.not_null_int_passenger_history_valid_from.a13f1344c0"
+09:33:30.480347 [debug]: Compiled SQL for node test.Passenger_dbt.not_null_int_passenger_history_is_current.867a89644d at target\compiled\Passenger_dbt\target\generic_tests\not_null_int_passenger_history_is_current.sql
+09:33:30.480429 [debug]: Finished rendering [  0.01s] test dbt_test__audit.not_null_int_passenger_history_is_current [success]
+09:33:30.480809 [debug]: Started analyzing test dbt_test__audit.not_null_int_passenger_history_is_current
+09:33:30.481009 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_int_passenger_history_is_current [success]
+09:33:30.481139 [info ]: Started running test dbt_test__audit.not_null_int_passenger_history_is_current
+09:33:30.481279 [debug]: Compiled SQL for node test.Passenger_dbt.not_null_int_passenger_history_booking_id.86a799ccf5 at target\compiled\Passenger_dbt\target\generic_tests\not_null_int_passenger_history_booking_id.sql
+09:33:30.481389 [debug]: Finished rendering [  0.01s] test dbt_test__audit.not_null_int_passenger_history_booking_id [success]
+09:33:30.481676 [debug]: Started analyzing test dbt_test__audit.not_null_int_passenger_history_booking_id
+09:33:30.482138 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_int_passenger_history_booking_id [success]
+09:33:30.482420 [info ]: Started running test dbt_test__audit.not_null_int_passenger_history_booking_id
+09:33:30.483476 [debug]: create_debug_span(...).entered() took 10.7µs
+09:33:30.483822 [debug]: Writing runtime sql for node "test.Passenger_dbt.not_null_int_passenger_history_is_current.867a89644d"
+09:33:30.484213 [debug]: Writing runtime sql for node "test.Passenger_dbt.not_null_int_passenger_history_booking_id.86a799ccf5"
+09:33:30.485426 [debug]: create_debug_span(...).entered() took 8.3µs
+09:33:30.485855 [debug]: create_debug_span(...).entered() took 8.3µs
+09:33:30.603133 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 168.3551ms
+09:33:30.603168 [debug]: reader.schema() took 600ns
+09:33:30.604659 [debug]: batch-consume loop (for res in reader) took 1.4745ms
+09:33:30.605533 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 170.8555ms
+09:33:30.605585 [debug]: concat_batches + normalize_result_column_names took 38.4µs
+09:33:30.605592 [debug]: record_current_span_status_from_attrs took 2.7µs
+09:33:30.605599 [debug]: Query executed on node model.Passenger_dbt.int_passengers:
+describe table BUS_BOOKING_DB.PASSENGER_SILVER.int_passengers__dbt_tmp
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.Passenger_dbt.int_passengers", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:33:30.605619 [debug]: drop(query_span_guard) (span exit/export) took 23.2µs
+09:33:30.607125 [debug]: create_debug_span(...).entered() took 9.5µs
+09:33:30.635940 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 152.3586ms
+09:33:30.635987 [debug]: reader.schema() took 1µs
+09:33:30.637980 [debug]: batch-consume loop (for res in reader) took 1.9695ms
+09:33:30.639351 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 155.8529ms
+09:33:30.639388 [debug]: concat_batches + normalize_result_column_names took 15.4µs
+09:33:30.639400 [debug]: record_current_span_status_from_attrs took 4.4µs
+09:33:30.639415 [debug]: Query executed on node test.Passenger_dbt.not_null_int_passenger_history_valid_from.a13f1344c0:
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select valid_from
+from BUS_BOOKING_DB.PASSENGER_SILVER.int_passenger_history
+where valid_from is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "test.Passenger_dbt.not_null_int_passenger_history_valid_from.a13f1344c0", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:33:30.639463 [debug]: drop(query_span_guard) (span exit/export) took 54.7µs
+09:33:30.641208 [info ]: Finished running [  0.16s] test dbt_test__audit.not_null_int_passenger_history_valid_from [pass]
+09:33:30.641636 [info ]:     Passed test  not_null_int_passenger_history_valid_from [12 of 20 in 0.17s]
+09:33:30.650685 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 165.1639ms
+09:33:30.650698 [debug]: reader.schema() took 300ns
+09:33:30.651492 [debug]: batch-consume loop (for res in reader) took 785.9µs
+09:33:30.652075 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 166.6318ms
+09:33:30.652091 [debug]: concat_batches + normalize_result_column_names took 6.1µs
+09:33:30.652096 [debug]: record_current_span_status_from_attrs took 2.2µs
+09:33:30.652102 [debug]: Query executed on node test.Passenger_dbt.not_null_int_passenger_history_is_current.867a89644d:
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select is_current
+from BUS_BOOKING_DB.PASSENGER_SILVER.int_passenger_history
+where is_current is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "test.Passenger_dbt.not_null_int_passenger_history_is_current.867a89644d", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:33:30.652118 [debug]: drop(query_span_guard) (span exit/export) took 19.3µs
+09:33:30.652733 [info ]: Finished running [  0.17s] test dbt_test__audit.not_null_int_passenger_history_is_current [pass]
+09:33:30.653002 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 167.0729ms
+09:33:30.653011 [debug]: reader.schema() took 300ns
+09:33:30.652812 [info ]:     Passed test  not_null_int_passenger_history_is_current [14 of 20 in 0.18s]
+09:33:30.653633 [debug]: batch-consume loop (for res in reader) took 615.2µs
+09:33:30.654266 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 168.397ms
+09:33:30.654281 [debug]: concat_batches + normalize_result_column_names took 5.9µs
+09:33:30.654287 [debug]: record_current_span_status_from_attrs took 2.6µs
+09:33:30.654292 [debug]: Query executed on node test.Passenger_dbt.not_null_int_passenger_history_booking_id.86a799ccf5:
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select booking_id
+from BUS_BOOKING_DB.PASSENGER_SILVER.int_passenger_history
+where booking_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "test.Passenger_dbt.not_null_int_passenger_history_booking_id.86a799ccf5", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:33:30.654310 [debug]: drop(query_span_guard) (span exit/export) took 20.6µs
+09:33:30.655286 [info ]: Finished running [  0.17s] test dbt_test__audit.not_null_int_passenger_history_booking_id [pass]
+09:33:30.655399 [info ]:     Passed test  not_null_int_passenger_history_booking_id [13 of 20 in 0.18s]
+09:33:30.746991 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 139.8013ms
+09:33:30.747011 [debug]: reader.schema() took 300ns
+09:33:30.747665 [debug]: batch-consume loop (for res in reader) took 642.3µs
+09:33:30.748214 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 141.0688ms
+09:33:30.748254 [debug]: concat_batches + normalize_result_column_names took 29.5µs
+09:33:30.748262 [debug]: record_current_span_status_from_attrs took 3.1µs
+09:33:30.748267 [debug]: Query executed on node model.Passenger_dbt.int_passengers:
+describe table "BUS_BOOKING_DB"."PASSENGER_SILVER"."INT_PASSENGERS"
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.Passenger_dbt.int_passengers", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:33:30.748284 [debug]: drop(query_span_guard) (span exit/export) took 19.5µs
+09:33:30.749139 [debug]: 
+    In "BUS_BOOKING_DB"."PASSENGER_SILVER"."INT_PASSENGERS":
+        Schema changed: False
+        Source columns not in target: []
+        Target columns not in source: []
+        New column types: []
+  
+09:33:30.753565 [debug]: Writing runtime sql for node "model.Passenger_dbt.int_passengers"
+09:33:30.755807 [debug]: create_debug_span(...).entered() took 9.7µs
+09:33:30.904925 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 149.0544ms
+09:33:30.904957 [debug]: reader.schema() took 500ns
+09:33:30.907231 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 151.3887ms
+09:33:30.907297 [debug]: concat_batches + normalize_result_column_names took 27.8µs
+09:33:30.907318 [debug]: record_current_span_status_from_attrs took 10.3µs
+09:33:30.907338 [debug]: Query executed on node model.Passenger_dbt.int_passengers:
+-- back compat for old kwarg name
+  
+  begin
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.Passenger_dbt.int_passengers", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:33:30.907493 [debug]: drop(query_span_guard) (span exit/export) took 156.7µs
+09:33:30.907996 [debug]: create_debug_span(...).entered() took 36.1µs
+09:33:31.506531 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 598.3333ms
+09:33:31.506558 [debug]: reader.schema() took 400ns
+09:33:31.507652 [debug]: batch-consume loop (for res in reader) took 1.0723ms
+09:33:31.508617 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 600.5908ms
+09:33:31.508639 [debug]: concat_batches + normalize_result_column_names took 12.7µs
+09:33:31.508644 [debug]: record_current_span_status_from_attrs took 2.5µs
+09:33:31.508652 [debug]: Query executed on node model.Passenger_dbt.int_passengers:
+
+    
+        
+            
+            
+            
+            
+        
+    
+
+    
+
+    merge into BUS_BOOKING_DB.PASSENGER_SILVER.int_passengers as DBT_INTERNAL_DEST
+        using BUS_BOOKING_DB.PASSENGER_SILVER.int_passengers__dbt_tmp as DBT_INTERNAL_SOURCE
+        on ((DBT_INTERNAL_SOURCE.BOOKING_ID = DBT_INTERNAL_DEST.BOOKING_ID))
+
+    
+    when matched then update set
+        "BOOKING_ID" = DBT_INTERNAL_SOURCE."BOOKING_ID","TRIP_ID" = DBT_INTERNAL_SOURCE."TRIP_ID","PASSENGER_ID" = DBT_INTERNAL_SOURCE."PASSENGER_ID","PASSENGER_NAME" = DBT_INTERNAL_SOURCE."PASSENGER_NAME","PHONE_NO" = DBT_INTERNAL_SOURCE."PHONE_NO","EMAIL_ID" = DBT_INTERNAL_SOURCE."EMAIL_ID","BOOKING_DATE" = DBT_INTERNAL_SOURCE."BOOKING_DATE","SEAT_NUMBER" = DBT_INTERNAL_SOURCE."SEAT_NUMBER","TICKET_PRICE" = DBT_INTERNAL_SOURCE."TICKET_PRICE","BOOKING_STATUS" = DBT_INTERNAL_SOURCE."BOOKING_STATUS","UPDATED_AT" = DBT_INTERNAL_SOURCE."UPDATED_AT","PAYMENT_ID" = DBT_INTERNAL_SOURCE."PAYMENT_ID","PAYMENT_DATE" = DBT_INTERNAL_SOURCE."PAYMENT_DATE","PAYMENT_METHOD" = DBT_INTERNAL_SOURCE."PAYMENT_METHOD","PAYMENT_STATUS" = DBT_INTERNAL_SOURCE."PAYMENT_STATUS","SOURCE_BATCH" = DBT_INTERNAL_SOURCE."SOURCE_BATCH","SOURCE_FILE_NAME" = DBT_INTERNAL_SOURCE."SOURCE_FILE_NAME","SOURCE_ROW_NUMBER" = DBT_INTERNAL_SOURCE."SOURCE_ROW_NUMBER","LOAD_TIMESTAMP" = DBT_INTERNAL_SOURCE."LOAD_TIMESTAMP","SOURCE_SYSTEM" = DBT_INTERNAL_SOURCE."SOURCE_SYSTEM"
+    
+
+    when not matched then insert
+        ("BOOKING_ID", "TRIP_ID", "PASSENGER_ID", "PASSENGER_NAME", "PHONE_NO", "EMAIL_ID", "BOOKING_DATE", "SEAT_NUMBER", "TICKET_PRICE", "BOOKING_STATUS", "UPDATED_AT", "PAYMENT_ID", "PAYMENT_DATE", "PAYMENT_METHOD", "PAYMENT_STATUS", "SOURCE_BATCH", "SOURCE_FILE_NAME", "SOURCE_ROW_NUMBER", "LOAD_TIMESTAMP", "SOURCE_SYSTEM")
+    values
+        ("BOOKING_ID", "TRIP_ID", "PASSENGER_ID", "PASSENGER_NAME", "PHONE_NO", "EMAIL_ID", "BOOKING_DATE", "SEAT_NUMBER", "TICKET_PRICE", "BOOKING_STATUS", "UPDATED_AT", "PAYMENT_ID", "PAYMENT_DATE", "PAYMENT_METHOD", "PAYMENT_STATUS", "SOURCE_BATCH", "SOURCE_FILE_NAME", "SOURCE_ROW_NUMBER", "LOAD_TIMESTAMP", "SOURCE_SYSTEM")
+
+
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.Passenger_dbt.int_passengers", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:33:31.508671 [debug]: drop(query_span_guard) (span exit/export) took 23.7µs
+09:33:31.508778 [debug]: create_debug_span(...).entered() took 6µs
+09:33:31.847735 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 338.9002ms
+09:33:31.847771 [debug]: reader.schema() took 800ns
+09:33:31.849222 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 340.4305ms
+09:33:31.849245 [debug]: concat_batches + normalize_result_column_names took 10µs
+09:33:31.849251 [debug]: record_current_span_status_from_attrs took 2.8µs
+09:33:31.849259 [debug]: Query executed on node model.Passenger_dbt.int_passengers:
+
+    commit
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.Passenger_dbt.int_passengers", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:33:31.849278 [debug]: drop(query_span_guard) (span exit/export) took 23µs
+09:33:31.849954 [debug]: Applying DROP to: BUS_BOOKING_DB.PASSENGER_SILVER.int_passengers__dbt_tmp
+09:33:31.850668 [debug]: create_debug_span(...).entered() took 10µs
+09:33:31.999946 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 149.2129ms
+09:33:32.000024 [debug]: reader.schema() took 1µs
+09:33:32.002317 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 151.6276ms
+09:33:32.002350 [debug]: concat_batches + normalize_result_column_names took 12.5µs
+09:33:32.002357 [debug]: record_current_span_status_from_attrs took 2.9µs
+09:33:32.002363 [debug]: Query executed on node model.Passenger_dbt.int_passengers:
+drop view if exists BUS_BOOKING_DB.PASSENGER_SILVER.int_passengers__dbt_tmp cascade
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.Passenger_dbt.int_passengers", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:33:32.002386 [debug]: drop(query_span_guard) (span exit/export) took 25.2µs
+09:33:32.003619 [info ]: Finished running [  2.08s] model PASSENGER_SILVER.int_passengers [success]
+09:33:32.003749 [info ]:  Succeeded model PASSENGER_SILVER.int_passengers (incremental) [10 of 20 in 2.11s]
+09:33:32.004245 [info ]: Started test dbt_test__audit.unique_int_passengers_booking_id
+09:33:32.004256 [debug]: Started rendering test dbt_test__audit.unique_int_passengers_booking_id
+09:33:32.004281 [info ]: Started model PASSENGER_GOLD.dim_passengers
+09:33:32.004288 [debug]: Started rendering model PASSENGER_GOLD.dim_passengers
+09:33:32.004311 [info ]: Started test dbt_test__audit.not_null_int_passengers_booking_id
+09:33:32.004316 [debug]: Started rendering test dbt_test__audit.not_null_int_passengers_booking_id
+09:33:32.004350 [info ]: Started snapshot PASSENGER_SNAPSHOTS.passenger_snapshot
+09:33:32.004356 [debug]: Started rendering snapshot PASSENGER_SNAPSHOTS.passenger_snapshot
+09:33:32.004372 [info ]: Started model PASSENGER_GOLD.fact_booking_revenue
+09:33:32.004377 [debug]: Started rendering model PASSENGER_GOLD.fact_booking_revenue
+09:33:32.004410 [info ]: Started model PASSENGER_GOLD.dim_bookings
+09:33:32.004418 [debug]: Started rendering model PASSENGER_GOLD.dim_bookings
+09:33:32.009892 [debug]: Compiled SQL for node model.Passenger_dbt.dim_passengers at target\compiled\Passenger_dbt\models\marts\dim_passengers.sql
+09:33:32.009892 [debug]: Compiled SQL for node model.Passenger_dbt.fact_booking_revenue at target\compiled\Passenger_dbt\models\marts\fact_booking_revenue.sql
+09:33:32.009999 [debug]: Compiled SQL for node snapshot.Passenger_dbt.passenger_snapshot at target\compiled\Passenger_dbt\snapshots\passenger_snapshot.sql\passenger_snapshot.sql
+09:33:32.010055 [debug]: Finished rendering [  0.01s] model PASSENGER_GOLD.fact_booking_revenue [success]
+09:33:32.010247 [debug]: Started analyzing model PASSENGER_GOLD.fact_booking_revenue
+09:33:32.010287 [debug]: Finished rendering [  0.01s] model PASSENGER_GOLD.dim_passengers [success]
+09:33:32.010435 [debug]: Started analyzing model PASSENGER_GOLD.dim_passengers
+09:33:32.010472 [debug]: Finished rendering [  0.01s] snapshot PASSENGER_SNAPSHOTS.passenger_snapshot [success]
+09:33:32.010656 [debug]: Started analyzing snapshot PASSENGER_SNAPSHOTS.passenger_snapshot
+09:33:32.010724 [debug]: Compiled SQL for node test.Passenger_dbt.not_null_int_passengers_booking_id.8ebc5d754c at target\compiled\Passenger_dbt\target\generic_tests\not_null_int_passengers_booking_id.sql
+09:33:32.010747 [debug]: Compiled SQL for node test.Passenger_dbt.unique_int_passengers_booking_id.b83b38930b at target\compiled\Passenger_dbt\target\generic_tests\unique_int_passengers_booking_id.sql
+09:33:32.010832 [debug]: Finished rendering [  0.01s] test dbt_test__audit.not_null_int_passengers_booking_id [success]
+09:33:32.010931 [debug]: Started analyzing test dbt_test__audit.not_null_int_passengers_booking_id
+09:33:32.010956 [debug]: Finished rendering [  0.01s] test dbt_test__audit.unique_int_passengers_booking_id [success]
+09:33:32.011090 [debug]: Started analyzing test dbt_test__audit.unique_int_passengers_booking_id
+09:33:32.011120 [debug]: Finished analyzing [  0.00s] snapshot PASSENGER_SNAPSHOTS.passenger_snapshot [success]
+09:33:32.011251 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.not_null_int_passengers_booking_id [success]
+09:33:32.011318 [info ]: Started running test dbt_test__audit.not_null_int_passengers_booking_id
+09:33:32.012453 [debug]: Finished analyzing [  0.00s] test dbt_test__audit.unique_int_passengers_booking_id [success]
+09:33:32.012637 [info ]: Started running test dbt_test__audit.unique_int_passengers_booking_id
+09:33:32.012828 [debug]: Writing runtime sql for node "test.Passenger_dbt.not_null_int_passengers_booking_id.8ebc5d754c"
+09:33:32.012911 [debug]: Finished analyzing [  0.00s] model PASSENGER_GOLD.fact_booking_revenue [success]
+09:33:32.013113 [debug]: Finished analyzing [  0.00s] model PASSENGER_GOLD.dim_passengers [success]
+09:33:32.014224 [debug]: Writing runtime sql for node "test.Passenger_dbt.unique_int_passengers_booking_id.b83b38930b"
+09:33:32.014587 [debug]: create_debug_span(...).entered() took 10.9µs
+09:33:32.015614 [debug]: Compiled SQL for node model.Passenger_dbt.dim_bookings at target\compiled\Passenger_dbt\models\marts\dim_bookings.sql
+09:33:32.015819 [debug]: Finished rendering [  0.01s] model PASSENGER_GOLD.dim_bookings [success]
+09:33:32.015952 [info ]: Finished rendering [  4.70s] (20 nodes, 0 skipped, 0 errors)
+09:33:32.016530 [debug]: create_debug_span(...).entered() took 18.1µs
+09:33:32.016529 [debug]: Started analyzing model PASSENGER_GOLD.dim_bookings
+09:33:32.016859 [debug]: Finished analyzing [  0.00s] model PASSENGER_GOLD.dim_bookings [success]
+09:33:32.016937 [info ]: Finished analyzing [  4.70s] (20 nodes, 0 skipped, 0 errors)
+09:33:32.204597 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 189.8358ms
+09:33:32.204641 [debug]: reader.schema() took 600ns
+09:33:32.205914 [debug]: batch-consume loop (for res in reader) took 1.2504ms
+09:33:32.206678 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 192.0589ms
+09:33:32.206724 [debug]: concat_batches + normalize_result_column_names took 13.8µs
+09:33:32.206737 [debug]: record_current_span_status_from_attrs took 4.3µs
+09:33:32.206748 [debug]: Query executed on node test.Passenger_dbt.not_null_int_passengers_booking_id.8ebc5d754c:
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select booking_id
+from BUS_BOOKING_DB.PASSENGER_SILVER.int_passengers
+where booking_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "test.Passenger_dbt.not_null_int_passengers_booking_id.8ebc5d754c", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:33:32.206782 [debug]: drop(query_span_guard) (span exit/export) took 38.7µs
+09:33:32.208514 [info ]: Finished running [  0.20s] test dbt_test__audit.not_null_int_passengers_booking_id [pass]
+09:33:32.208606 [info ]:     Passed test  not_null_int_passengers_booking_id [17 of 20 in 0.20s]
+09:33:32.236726 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 220.0373ms
+09:33:32.236749 [debug]: reader.schema() took 400ns
+09:33:32.237520 [debug]: batch-consume loop (for res in reader) took 755.6µs
+09:33:32.238626 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 222.0806ms
+09:33:32.238648 [debug]: concat_batches + normalize_result_column_names took 11.3µs
+09:33:32.238655 [debug]: record_current_span_status_from_attrs took 3.5µs
+09:33:32.238662 [debug]: Query executed on node test.Passenger_dbt.unique_int_passengers_booking_id.b83b38930b:
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    booking_id as unique_field,
+    count(*) as n_records
+
+from BUS_BOOKING_DB.PASSENGER_SILVER.int_passengers
+where booking_id is not null
+group by booking_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "test.Passenger_dbt.unique_int_passengers_booking_id.b83b38930b", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:33:32.238686 [debug]: drop(query_span_guard) (span exit/export) took 28.1µs
+09:33:32.239699 [info ]: Finished running [  0.23s] test dbt_test__audit.unique_int_passengers_booking_id [pass]
+09:33:32.239981 [info ]:     Passed test  unique_int_passengers_booking_id [15 of 20 in 0.23s]
+09:33:32.240509 [info ]: Started running model PASSENGER_GOLD.dim_bookings
+09:33:32.240541 [info ]: Started running model PASSENGER_GOLD.fact_booking_revenue
+09:33:32.240565 [info ]: Started running snapshot PASSENGER_SNAPSHOTS.passenger_snapshot
+09:33:32.240582 [info ]: Started running model PASSENGER_GOLD.dim_passengers
+09:33:32.242101 [debug]: create_debug_span(...).entered() took 11.1µs
+09:33:32.242107 [debug]: create_debug_span(...).entered() took 8.5µs
+09:33:32.242572 [debug]: create_debug_span(...).entered() took 11.7µs
+09:33:32.246706 [debug]: create_debug_span(...).entered() took 19.1µs
+09:33:32.367531 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 124.8403ms
+09:33:32.367553 [debug]: reader.schema() took 400ns
+09:33:32.368236 [debug]: batch-consume loop (for res in reader) took 673.8µs
+09:33:32.368691 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 126.0959ms
+09:33:32.368730 [debug]: concat_batches + normalize_result_column_names took 28µs
+09:33:32.368736 [debug]: record_current_span_status_from_attrs took 2.9µs
+09:33:32.368741 [debug]: Query executed on node model.Passenger_dbt.fact_booking_revenue:
+SHOW OBJECTS IN SCHEMA "BUS_BOOKING_DB"."PASSENGER_GOLD" LIMIT 10000
+09:33:32.368757 [debug]: drop(query_span_guard) (span exit/export) took 18.2µs
+09:33:32.369943 [debug]: Writing runtime sql for node "model.Passenger_dbt.fact_booking_revenue"
+09:33:32.371551 [debug]: create_debug_span(...).entered() took 10.7µs
+09:33:32.378676 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 136.5017ms
+09:33:32.378693 [debug]: reader.schema() took 200ns
+09:33:32.379389 [debug]: batch-consume loop (for res in reader) took 686.7µs
+09:33:32.379980 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 137.8591ms
+09:33:32.380020 [debug]: concat_batches + normalize_result_column_names took 29.1µs
+09:33:32.380026 [debug]: record_current_span_status_from_attrs took 2.4µs
+09:33:32.380032 [debug]: Query executed on node model.Passenger_dbt.dim_bookings:
+SHOW OBJECTS IN SCHEMA "BUS_BOOKING_DB"."PASSENGER_GOLD" LIMIT 10000
+09:33:32.380047 [debug]: drop(query_span_guard) (span exit/export) took 18.3µs
+09:33:32.381402 [debug]: Writing runtime sql for node "model.Passenger_dbt.dim_bookings"
+09:33:32.383627 [debug]: create_debug_span(...).entered() took 15.7µs
+09:33:32.483264 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 236.3795ms
+09:33:32.483295 [debug]: reader.schema() took 500ns
+09:33:32.488366 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 246.1641ms
+09:33:32.488382 [debug]: batch-consume loop (for res in reader) took 5.0641ms
+09:33:32.488421 [debug]: reader.schema() took 300ns
+09:33:32.489588 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 242.8372ms
+09:33:32.489695 [debug]: concat_batches + normalize_result_column_names took 75.5µs
+09:33:32.489714 [debug]: record_current_span_status_from_attrs took 9.4µs
+09:33:32.489731 [debug]: Query executed on node snapshot.Passenger_dbt.passenger_snapshot:
+SHOW OBJECTS IN SCHEMA "BUS_BOOKING_DB"."PASSENGER_SNAPSHOTS" LIMIT 10000
+09:33:32.489779 [debug]: drop(query_span_guard) (span exit/export) took 57.9µs
+09:33:32.490533 [debug]: batch-consume loop (for res in reader) took 2.0838ms
+09:33:32.491796 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 249.6589ms
+09:33:32.491935 [debug]: concat_batches + normalize_result_column_names took 89.2µs
+09:33:32.491948 [debug]: record_current_span_status_from_attrs took 5.3µs
+09:33:32.491960 [debug]: Query executed on node model.Passenger_dbt.dim_passengers:
+SHOW OBJECTS IN SCHEMA "BUS_BOOKING_DB"."PASSENGER_GOLD" LIMIT 10000
+09:33:32.491990 [debug]: drop(query_span_guard) (span exit/export) took 37.7µs
+09:33:32.493251 [debug]: Writing runtime sql for node "model.Passenger_dbt.dim_passengers"
+09:33:32.494978 [debug]: create_debug_span(...).entered() took 10.8µs
+09:33:32.498025 [debug]: create_debug_span(...).entered() took 9.8µs
+09:33:32.731113 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 232.9814ms
+09:33:32.731134 [debug]: reader.schema() took 500ns
+09:33:32.731855 [debug]: batch-consume loop (for res in reader) took 709µs
+09:33:32.732344 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 234.3013ms
+09:33:32.732380 [debug]: concat_batches + normalize_result_column_names took 23.3µs
+09:33:32.732387 [debug]: record_current_span_status_from_attrs took 2.8µs
+09:33:32.732394 [debug]: Query executed on node snapshot.Passenger_dbt.passenger_snapshot:
+select * from (
+        select TRIP_ID, PASSENGER_ID, PASSENGER_NAME, PHONE_NO, EMAIL_ID, SEAT_NUMBER, TICKET_PRICE, BOOKING_STATUS, PAYMENT_ID, PAYMENT_DATE, PAYMENT_METHOD, PAYMENT_STATUS from (
+                
+
+
+
+SELECT
+    BOOKING_ID,
+    TRIP_ID,
+    PASSENGER_ID,
+    PASSENGER_NAME,
+    PHONE_NO,
+    EMAIL_ID,
+    BOOKING_DATE,
+    SEAT_NUMBER,
+    TICKET_PRICE,
+    BOOKING_STATUS,
+    UPDATED_AT,
+    PAYMENT_ID,
+    PAYMENT_DATE,
+    PAYMENT_METHOD,
+    PAYMENT_STATUS,
+    SOURCE_BATCH,
+    SOURCE_FILE_NAME,
+    SOURCE_ROW_NUMBER,
+    LOAD_TIMESTAMP,
+    SOURCE_SYSTEM
+FROM BUS_BOOKING_DB.PASSENGER_SILVER.int_passengers
+
+
+            ) subq
+    ) as __dbt_sbq
+    where false
+    limit 0
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "snapshot.Passenger_dbt.passenger_snapshot", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:33:32.732422 [debug]: drop(query_span_guard) (span exit/export) took 30.6µs
+09:33:32.736270 [debug]: create_debug_span(...).entered() took 13.3µs
+09:33:32.835905 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 452.1956ms
+09:33:32.835926 [debug]: reader.schema() took 300ns
+09:33:32.837337 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 453.6859ms
+09:33:32.837361 [debug]: concat_batches + normalize_result_column_names took 12.1µs
+09:33:32.837367 [debug]: record_current_span_status_from_attrs took 2.9µs
+09:33:32.837373 [debug]: Query executed on node model.Passenger_dbt.dim_bookings:
+create or replace transient  table BUS_BOOKING_DB.PASSENGER_GOLD.dim_bookings
+    
+    
+    
+    
+    as (
+
+
+select
+    booking_id,
+    trip_id,
+    passenger_id,
+    passenger_name,
+    booking_date,
+    seat_number,
+    ticket_price,
+    booking_status,
+    payment_id,
+    payment_method,
+    payment_status,
+    updated_at
+
+from BUS_BOOKING_DB.PASSENGER_SILVER.int_passengers
+    )
+
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.Passenger_dbt.dim_bookings", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:33:32.837394 [debug]: drop(query_span_guard) (span exit/export) took 23.6µs
+09:33:32.838478 [info ]: Finished running [  0.60s] model PASSENGER_GOLD.dim_bookings [success]
+09:33:32.838655 [info ]:  Succeeded model PASSENGER_GOLD.dim_bookings (table) [20 of 20 in 0.61s]
+09:33:32.867375 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 495.7649ms
+09:33:32.867398 [debug]: reader.schema() took 400ns
+09:33:32.868607 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 497.0376ms
+09:33:32.868635 [debug]: concat_batches + normalize_result_column_names took 13.2µs
+09:33:32.868641 [debug]: record_current_span_status_from_attrs took 3µs
+09:33:32.868647 [debug]: Query executed on node model.Passenger_dbt.fact_booking_revenue:
+create or replace transient  table BUS_BOOKING_DB.PASSENGER_GOLD.fact_booking_revenue
+    
+    
+    
+    
+    as (
+
+
+select
+
+    booking_id,
+
+    trip_id,
+
+    passenger_id,
+
+    booking_date,
+
+    ticket_price,
+
+    booking_status,
+
+    payment_id,
+
+    payment_date,
+
+    payment_method,
+
+    payment_status,
+
+    case
+        when booking_status = 'COMPLETED'
+         and payment_status = 'SUCCESS'
+        then ticket_price
+        else 0
+    end as recognized_revenue,
+
+    case
+        when payment_status = 'SUCCESS'
+        then ticket_price
+        else 0
+    end as successful_payment_amount
+
+from BUS_BOOKING_DB.PASSENGER_SILVER.int_passengers
+    )
+
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.Passenger_dbt.fact_booking_revenue", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:33:32.868666 [debug]: drop(query_span_guard) (span exit/export) took 21.7µs
+09:33:32.869688 [info ]: Finished running [  0.63s] model PASSENGER_GOLD.fact_booking_revenue [success]
+09:33:32.869783 [info ]:  Succeeded model PASSENGER_GOLD.fact_booking_revenue (table) [19 of 20 in 0.64s]
+09:33:32.937713 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 201.3674ms
+09:33:32.937760 [debug]: reader.schema() took 500ns
+09:33:32.939157 [debug]: batch-consume loop (for res in reader) took 1.3825ms
+09:33:32.940022 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 203.7309ms
+09:33:32.940082 [debug]: concat_batches + normalize_result_column_names took 42.2µs
+09:33:32.940091 [debug]: record_current_span_status_from_attrs took 3.3µs
+09:33:32.940103 [debug]: Query executed on node snapshot.Passenger_dbt.passenger_snapshot:
+describe table "BUS_BOOKING_DB"."PASSENGER_SNAPSHOTS"."PASSENGER_SNAPSHOT"
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "snapshot.Passenger_dbt.passenger_snapshot", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:33:32.940140 [debug]: drop(query_span_guard) (span exit/export) took 42µs
+09:33:32.963440 [debug]: create_debug_span(...).entered() took 13.5µs
+09:33:33.156960 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 193.3597ms
+09:33:33.157008 [debug]: reader.schema() took 1.1µs
+09:33:33.159758 [debug]: batch-consume loop (for res in reader) took 2.7269ms
+09:33:33.161020 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 197.5545ms
+09:33:33.161095 [debug]: concat_batches + normalize_result_column_names took 52.3µs
+09:33:33.161106 [debug]: record_current_span_status_from_attrs took 3.9µs
+09:33:33.161115 [debug]: Query executed on node snapshot.Passenger_dbt.passenger_snapshot:
+describe table "BUS_BOOKING_DB"."PASSENGER_SNAPSHOTS"."PASSENGER_SNAPSHOT"
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "snapshot.Passenger_dbt.passenger_snapshot", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:33:33.161145 [debug]: drop(query_span_guard) (span exit/export) took 33.6µs
+09:33:33.168524 [debug]: create_debug_span(...).entered() took 10.7µs
+09:33:33.182900 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 687.8536ms
+09:33:33.182930 [debug]: reader.schema() took 700ns
+09:33:33.186490 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 691.4899ms
+09:33:33.186524 [debug]: concat_batches + normalize_result_column_names took 15.2µs
+09:33:33.186532 [debug]: record_current_span_status_from_attrs took 2.8µs
+09:33:33.186541 [debug]: Query executed on node model.Passenger_dbt.dim_passengers:
+create or replace transient  table BUS_BOOKING_DB.PASSENGER_GOLD.dim_passengers
+    
+    
+    
+    
+    as (
+
+
+select
+
+    passenger_id,
+    passenger_name,
+    phone_no,
+    email_id,
+
+    count(booking_id) as total_bookings,
+
+    sum(
+        case
+            when booking_status = 'COMPLETED' then 1
+            else 0
+        end
+    ) as completed_bookings,
+
+    sum(
+        case
+            when booking_status = 'CANCELLED' then 1
+            else 0
+        end
+    ) as cancelled_bookings
+
+from BUS_BOOKING_DB.PASSENGER_SILVER.int_passengers
+
+group by
+    passenger_id,
+    passenger_name,
+    phone_no,
+    email_id
+    )
+
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "model.Passenger_dbt.dim_passengers", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:33:33.186566 [debug]: drop(query_span_guard) (span exit/export) took 29µs
+09:33:33.188107 [info ]: Finished running [  0.95s] model PASSENGER_GOLD.dim_passengers [success]
+09:33:33.188438 [info ]:  Succeeded model PASSENGER_GOLD.dim_passengers (table) [16 of 20 in 0.95s]
+09:33:34.058771 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 890.172ms
+09:33:34.058825 [debug]: reader.schema() took 900ns
+09:33:34.062055 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 893.5064ms
+09:33:34.062180 [debug]: concat_batches + normalize_result_column_names took 96.3µs
+09:33:34.062192 [debug]: record_current_span_status_from_attrs took 4.3µs
+09:33:34.062208 [debug]: Query executed on node snapshot.Passenger_dbt.passenger_snapshot:
+create or replace temporary table "BUS_BOOKING_DB"."PASSENGER_SNAPSHOTS"."PASSENGER_SNAPSHOT__dbt_tmp"
+as (
+    
+    
+    with snapshot_query as (
+
+        
+
+
+
+SELECT
+    BOOKING_ID,
+    TRIP_ID,
+    PASSENGER_ID,
+    PASSENGER_NAME,
+    PHONE_NO,
+    EMAIL_ID,
+    BOOKING_DATE,
+    SEAT_NUMBER,
+    TICKET_PRICE,
+    BOOKING_STATUS,
+    UPDATED_AT,
+    PAYMENT_ID,
+    PAYMENT_DATE,
+    PAYMENT_METHOD,
+    PAYMENT_STATUS,
+    SOURCE_BATCH,
+    SOURCE_FILE_NAME,
+    SOURCE_ROW_NUMBER,
+    LOAD_TIMESTAMP,
+    SOURCE_SYSTEM
+FROM BUS_BOOKING_DB.PASSENGER_SILVER.int_passengers
+
+
+
+    ),
+
+    snapshotted_data as (
+
+        select *, 
+    
+        BOOKING_ID as dbt_unique_key
+    
+
+        from "BUS_BOOKING_DB"."PASSENGER_SNAPSHOTS"."PASSENGER_SNAPSHOT"
+        where
+            
+                dbt_valid_to is null
+            
+
+    ),
+
+    insertions_source_data as (
+
+        select *, 
+    
+        BOOKING_ID as dbt_unique_key
+    
+,
+            to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as dbt_updated_at,
+            to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as dbt_valid_from,
+            
+  
+  coalesce(nullif(to_timestamp_ntz(convert_timezone('UTC', current_timestamp())), to_timestamp_ntz(convert_timezone('UTC', current_timestamp()))), null)
+  as dbt_valid_to
+,
+            md5(coalesce(cast(BOOKING_ID as varchar ), '')
+         || '|' || coalesce(cast(to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as varchar ), '')
+        ) as dbt_scd_id
+
+        from snapshot_query
+    ),
+
+    updates_source_data as (
+
+        select *, 
+    
+        BOOKING_ID as dbt_unique_key
+    
+,
+            to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as dbt_updated_at,
+            to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as dbt_valid_from,
+            to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as dbt_valid_to
+
+        from snapshot_query
+    ),
+
+    insertions as (
+
+        select
+            'insert' as dbt_change_type,
+            source_data.*
+
+        from insertions_source_data as source_data
+        left outer join snapshotted_data
+            on 
+    
+        snapshotted_data.dbt_unique_key = source_data.dbt_unique_key
+    
+
+            where 
+    
+        snapshotted_data.dbt_unique_key is null
+    
+
+            or (
+    
+        snapshotted_data.dbt_unique_key is not null
+    
+ and (
+               (snapshotted_data."TRIP_ID" != source_data."TRIP_ID"
+        or
+        (
+            ((snapshotted_data."TRIP_ID" is null) and not (source_data."TRIP_ID" is null))
+            or
+            ((not snapshotted_data."TRIP_ID" is null) and (source_data."TRIP_ID" is null))
+        ) or snapshotted_data."PASSENGER_ID" != source_data."PASSENGER_ID"
+        or
+        (
+            ((snapshotted_data."PASSENGER_ID" is null) and not (source_data."PASSENGER_ID" is null))
+            or
+            ((not snapshotted_data."PASSENGER_ID" is null) and (source_data."PASSENGER_ID" is null))
+        ) or snapshotted_data."PASSENGER_NAME" != source_data."PASSENGER_NAME"
+        or
+        (
+            ((snapshotted_data."PASSENGER_NAME" is null) and not (source_data."PASSENGER_NAME" is null))
+            or
+            ((not snapshotted_data."PASSENGER_NAME" is null) and (source_data."PASSENGER_NAME" is null))
+        ) or snapshotted_data."PHONE_NO" != source_data."PHONE_NO"
+        or
+        (
+            ((snapshotted_data."PHONE_NO" is null) and not (source_data."PHONE_NO" is null))
+            or
+            ((not snapshotted_data."PHONE_NO" is null) and (source_data."PHONE_NO" is null))
+        ) or snapshotted_data."EMAIL_ID" != source_data."EMAIL_ID"
+        or
+        (
+            ((snapshotted_data."EMAIL_ID" is null) and not (source_data."EMAIL_ID" is null))
+            or
+            ((not snapshotted_data."EMAIL_ID" is null) and (source_data."EMAIL_ID" is null))
+        ) or snapshotted_data."SEAT_NUMBER" != source_data."SEAT_NUMBER"
+        or
+        (
+            ((snapshotted_data."SEAT_NUMBER" is null) and not (source_data."SEAT_NUMBER" is null))
+            or
+            ((not snapshotted_data."SEAT_NUMBER" is null) and (source_data."SEAT_NUMBER" is null))
+        ) or snapshotted_data."TICKET_PRICE" != source_data."TICKET_PRICE"
+        or
+        (
+            ((snapshotted_data."TICKET_PRICE" is null) and not (source_data."TICKET_PRICE" is null))
+            or
+            ((not snapshotted_data."TICKET_PRICE" is null) and (source_data."TICKET_PRICE" is null))
+        ) or snapshotted_data."BOOKING_STATUS" != source_data."BOOKING_STATUS"
+        or
+        (
+            ((snapshotted_data."BOOKING_STATUS" is null) and not (source_data."BOOKING_STATUS" is null))
+            or
+            ((not snapshotted_data."BOOKING_STATUS" is null) and (source_data."BOOKING_STATUS" is null))
+        ) or snapshotted_data."PAYMENT_ID" != source_data."PAYMENT_ID"
+        or
+        (
+            ((snapshotted_data."PAYMENT_ID" is null) and not (source_data."PAYMENT_ID" is null))
+            or
+            ((not snapshotted_data."PAYMENT_ID" is null) and (source_data."PAYMENT_ID" is null))
+        ) or snapshotted_data."PAYMENT_DATE" != source_data."PAYMENT_DATE"
+        or
+        (
+            ((snapshotted_data."PAYMENT_DATE" is null) and not (source_data."PAYMENT_DATE" is null))
+            or
+            ((not snapshotted_data."PAYMENT_DATE" is null) and (source_data."PAYMENT_DATE" is null))
+        ) or snapshotted_data."PAYMENT_METHOD" != source_data."PAYMENT_METHOD"
+        or
+        (
+            ((snapshotted_data."PAYMENT_METHOD" is null) and not (source_data."PAYMENT_METHOD" is null))
+            or
+            ((not snapshotted_data."PAYMENT_METHOD" is null) and (source_data."PAYMENT_METHOD" is null))
+        ) or snapshotted_data."PAYMENT_STATUS" != source_data."PAYMENT_STATUS"
+        or
+        (
+            ((snapshotted_data."PAYMENT_STATUS" is null) and not (source_data."PAYMENT_STATUS" is null))
+            or
+            ((not snapshotted_data."PAYMENT_STATUS" is null) and (source_data."PAYMENT_STATUS" is null))
+        ))
+            )
+
+        )
+
+    ),
+
+    updates as (
+
+        select
+            'update' as dbt_change_type,
+            source_data.*,
+            snapshotted_data.dbt_scd_id
+
+        from updates_source_data as source_data
+        join snapshotted_data
+            on 
+    
+        snapshotted_data.dbt_unique_key = source_data.dbt_unique_key
+    
+
+        where (
+            (snapshotted_data."TRIP_ID" != source_data."TRIP_ID"
+        or
+        (
+            ((snapshotted_data."TRIP_ID" is null) and not (source_data."TRIP_ID" is null))
+            or
+            ((not snapshotted_data."TRIP_ID" is null) and (source_data."TRIP_ID" is null))
+        ) or snapshotted_data."PASSENGER_ID" != source_data."PASSENGER_ID"
+        or
+        (
+            ((snapshotted_data."PASSENGER_ID" is null) and not (source_data."PASSENGER_ID" is null))
+            or
+            ((not snapshotted_data."PASSENGER_ID" is null) and (source_data."PASSENGER_ID" is null))
+        ) or snapshotted_data."PASSENGER_NAME" != source_data."PASSENGER_NAME"
+        or
+        (
+            ((snapshotted_data."PASSENGER_NAME" is null) and not (source_data."PASSENGER_NAME" is null))
+            or
+            ((not snapshotted_data."PASSENGER_NAME" is null) and (source_data."PASSENGER_NAME" is null))
+        ) or snapshotted_data."PHONE_NO" != source_data."PHONE_NO"
+        or
+        (
+            ((snapshotted_data."PHONE_NO" is null) and not (source_data."PHONE_NO" is null))
+            or
+            ((not snapshotted_data."PHONE_NO" is null) and (source_data."PHONE_NO" is null))
+        ) or snapshotted_data."EMAIL_ID" != source_data."EMAIL_ID"
+        or
+        (
+            ((snapshotted_data."EMAIL_ID" is null) and not (source_data."EMAIL_ID" is null))
+            or
+            ((not snapshotted_data."EMAIL_ID" is null) and (source_data."EMAIL_ID" is null))
+        ) or snapshotted_data."SEAT_NUMBER" != source_data."SEAT_NUMBER"
+        or
+        (
+            ((snapshotted_data."SEAT_NUMBER" is null) and not (source_data."SEAT_NUMBER" is null))
+            or
+            ((not snapshotted_data."SEAT_NUMBER" is null) and (source_data."SEAT_NUMBER" is null))
+        ) or snapshotted_data."TICKET_PRICE" != source_data."TICKET_PRICE"
+        or
+        (
+            ((snapshotted_data."TICKET_PRICE" is null) and not (source_data."TICKET_PRICE" is null))
+            or
+            ((not snapshotted_data."TICKET_PRICE" is null) and (source_data."TICKET_PRICE" is null))
+        ) or snapshotted_data."BOOKING_STATUS" != source_data."BOOKING_STATUS"
+        or
+        (
+            ((snapshotted_data."BOOKING_STATUS" is null) and not (source_data."BOOKING_STATUS" is null))
+            or
+            ((not snapshotted_data."BOOKING_STATUS" is null) and (source_data."BOOKING_STATUS" is null))
+        ) or snapshotted_data."PAYMENT_ID" != source_data."PAYMENT_ID"
+        or
+        (
+            ((snapshotted_data."PAYMENT_ID" is null) and not (source_data."PAYMENT_ID" is null))
+            or
+            ((not snapshotted_data."PAYMENT_ID" is null) and (source_data."PAYMENT_ID" is null))
+        ) or snapshotted_data."PAYMENT_DATE" != source_data."PAYMENT_DATE"
+        or
+        (
+            ((snapshotted_data."PAYMENT_DATE" is null) and not (source_data."PAYMENT_DATE" is null))
+            or
+            ((not snapshotted_data."PAYMENT_DATE" is null) and (source_data."PAYMENT_DATE" is null))
+        ) or snapshotted_data."PAYMENT_METHOD" != source_data."PAYMENT_METHOD"
+        or
+        (
+            ((snapshotted_data."PAYMENT_METHOD" is null) and not (source_data."PAYMENT_METHOD" is null))
+            or
+            ((not snapshotted_data."PAYMENT_METHOD" is null) and (source_data."PAYMENT_METHOD" is null))
+        ) or snapshotted_data."PAYMENT_STATUS" != source_data."PAYMENT_STATUS"
+        or
+        (
+            ((snapshotted_data."PAYMENT_STATUS" is null) and not (source_data."PAYMENT_STATUS" is null))
+            or
+            ((not snapshotted_data."PAYMENT_STATUS" is null) and (source_data."PAYMENT_STATUS" is null))
+        ))
+        )
+    )
+
+    select * from insertions
+    union all
+    select * from updates
+
+    )
+
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "snapshot.Passenger_dbt.passenger_snapshot", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:33:34.062257 [debug]: drop(query_span_guard) (span exit/export) took 56.8µs
+09:33:34.068236 [debug]: create_debug_span(...).entered() took 14.6µs
+09:33:34.207836 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 139.5031ms
+09:33:34.207898 [debug]: reader.schema() took 1µs
+09:33:34.210800 [debug]: batch-consume loop (for res in reader) took 2.8718ms
+09:33:34.213470 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 145.2007ms
+09:33:34.213560 [debug]: concat_batches + normalize_result_column_names took 61.3µs
+09:33:34.213571 [debug]: record_current_span_status_from_attrs took 4.2µs
+09:33:34.213582 [debug]: Query executed on node snapshot.Passenger_dbt.passenger_snapshot:
+describe table "BUS_BOOKING_DB"."PASSENGER_SNAPSHOTS"."PASSENGER_SNAPSHOT__dbt_tmp"
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "snapshot.Passenger_dbt.passenger_snapshot", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:33:34.213619 [debug]: drop(query_span_guard) (span exit/export) took 41.6µs
+09:33:34.218610 [debug]: create_debug_span(...).entered() took 12.1µs
+09:33:34.325038 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 106.3418ms
+09:33:34.325096 [debug]: reader.schema() took 900ns
+09:33:34.327932 [debug]: batch-consume loop (for res in reader) took 2.8101ms
+09:33:34.329473 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 110.8329ms
+09:33:34.329582 [debug]: concat_batches + normalize_result_column_names took 80µs
+09:33:34.329600 [debug]: record_current_span_status_from_attrs took 5.4µs
+09:33:34.329615 [debug]: Query executed on node snapshot.Passenger_dbt.passenger_snapshot:
+describe table "BUS_BOOKING_DB"."PASSENGER_SNAPSHOTS"."PASSENGER_SNAPSHOT"
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "snapshot.Passenger_dbt.passenger_snapshot", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:33:34.329662 [debug]: drop(query_span_guard) (span exit/export) took 52.9µs
+09:33:34.334849 [debug]: create_debug_span(...).entered() took 12.2µs
+09:33:34.454673 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 119.7482ms
+09:33:34.454716 [debug]: reader.schema() took 800ns
+09:33:34.457133 [debug]: batch-consume loop (for res in reader) took 2.3945ms
+09:33:34.458415 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 123.5454ms
+09:33:34.458485 [debug]: concat_batches + normalize_result_column_names took 49.5µs
+09:33:34.458494 [debug]: record_current_span_status_from_attrs took 3.7µs
+09:33:34.458503 [debug]: Query executed on node snapshot.Passenger_dbt.passenger_snapshot:
+describe table "BUS_BOOKING_DB"."PASSENGER_SNAPSHOTS"."PASSENGER_SNAPSHOT__dbt_tmp"
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "snapshot.Passenger_dbt.passenger_snapshot", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:33:34.458530 [debug]: drop(query_span_guard) (span exit/export) took 30.7µs
+09:33:34.463461 [debug]: create_debug_span(...).entered() took 11.4µs
+09:33:34.566175 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 102.632ms
+09:33:34.566240 [debug]: reader.schema() took 1.4µs
+09:33:34.568593 [debug]: batch-consume loop (for res in reader) took 2.3256ms
+09:33:34.570073 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 106.5855ms
+09:33:34.570172 [debug]: concat_batches + normalize_result_column_names took 67.6µs
+09:33:34.570187 [debug]: record_current_span_status_from_attrs took 4.7µs
+09:33:34.570199 [debug]: Query executed on node snapshot.Passenger_dbt.passenger_snapshot:
+describe table "BUS_BOOKING_DB"."PASSENGER_SNAPSHOTS"."PASSENGER_SNAPSHOT"
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "snapshot.Passenger_dbt.passenger_snapshot", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:33:34.570233 [debug]: drop(query_span_guard) (span exit/export) took 39.2µs
+09:33:34.578606 [debug]: create_debug_span(...).entered() took 13.3µs
+09:33:34.714610 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 135.9188ms
+09:33:34.714656 [debug]: reader.schema() took 700ns
+09:33:34.716589 [debug]: batch-consume loop (for res in reader) took 1.9127ms
+09:33:34.718069 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 139.4386ms
+09:33:34.718149 [debug]: concat_batches + normalize_result_column_names took 59µs
+09:33:34.718161 [debug]: record_current_span_status_from_attrs took 4.2µs
+09:33:34.718172 [debug]: Query executed on node snapshot.Passenger_dbt.passenger_snapshot:
+describe table "BUS_BOOKING_DB"."PASSENGER_SNAPSHOTS"."PASSENGER_SNAPSHOT__dbt_tmp"
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "snapshot.Passenger_dbt.passenger_snapshot", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:33:34.718205 [debug]: drop(query_span_guard) (span exit/export) took 37.2µs
+09:33:34.738304 [debug]: create_debug_span(...).entered() took 18.2µs
+09:33:35.014606 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 276.1436ms
+09:33:35.014651 [debug]: reader.schema() took 700ns
+09:33:35.016202 [debug]: batch-consume loop (for res in reader) took 1.5305ms
+09:33:35.017652 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 279.3121ms
+09:33:35.017991 [debug]: concat_batches + normalize_result_column_names took 284.4µs
+09:33:35.018045 [debug]: record_current_span_status_from_attrs took 8µs
+09:33:35.018095 [debug]: Query executed on node snapshot.Passenger_dbt.passenger_snapshot:
+select * from (
+        
+    
+    with snapshot_query as (
+
+        
+
+
+
+SELECT
+    BOOKING_ID,
+    TRIP_ID,
+    PASSENGER_ID,
+    PASSENGER_NAME,
+    PHONE_NO,
+    EMAIL_ID,
+    BOOKING_DATE,
+    SEAT_NUMBER,
+    TICKET_PRICE,
+    BOOKING_STATUS,
+    UPDATED_AT,
+    PAYMENT_ID,
+    PAYMENT_DATE,
+    PAYMENT_METHOD,
+    PAYMENT_STATUS,
+    SOURCE_BATCH,
+    SOURCE_FILE_NAME,
+    SOURCE_ROW_NUMBER,
+    LOAD_TIMESTAMP,
+    SOURCE_SYSTEM
+FROM BUS_BOOKING_DB.PASSENGER_SILVER.int_passengers
+
+
+
+    ),
+
+    snapshotted_data as (
+
+        select *, 
+    
+        BOOKING_ID as dbt_unique_key
+    
+
+        from "BUS_BOOKING_DB"."PASSENGER_SNAPSHOTS"."PASSENGER_SNAPSHOT"
+        where
+            
+                dbt_valid_to is null
+            
+
+    ),
+
+    insertions_source_data as (
+
+        select *, 
+    
+        BOOKING_ID as dbt_unique_key
+    
+,
+            to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as dbt_updated_at,
+            to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as dbt_valid_from,
+            
+  
+  coalesce(nullif(to_timestamp_ntz(convert_timezone('UTC', current_timestamp())), to_timestamp_ntz(convert_timezone('UTC', current_timestamp()))), null)
+  as dbt_valid_to
+,
+            md5(coalesce(cast(BOOKING_ID as varchar ), '')
+         || '|' || coalesce(cast(to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as varchar ), '')
+        ) as dbt_scd_id
+
+        from snapshot_query
+    ),
+
+    updates_source_data as (
+
+        select *, 
+    
+        BOOKING_ID as dbt_unique_key
+    
+,
+            to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as dbt_updated_at,
+            to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as dbt_valid_from,
+            to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as dbt_valid_to
+
+        from snapshot_query
+    ),
+
+    insertions as (
+
+        select
+            'insert' as dbt_change_type,
+            source_data.*
+
+        from insertions_source_data as source_data
+        left outer join snapshotted_data
+            on 
+    
+        snapshotted_data.dbt_unique_key = source_data.dbt_unique_key
+    
+
+            where 
+    
+        snapshotted_data.dbt_unique_key is null
+    
+
+            or (
+    
+        snapshotted_data.dbt_unique_key is not null
+    
+ and (
+               (snapshotted_data."TRIP_ID" != source_data."TRIP_ID"
+        or
+        (
+            ((snapshotted_data."TRIP_ID" is null) and not (source_data."TRIP_ID" is null))
+            or
+            ((not snapshotted_data."TRIP_ID" is null) and (source_data."TRIP_ID" is null))
+        ) or snapshotted_data."PASSENGER_ID" != source_data."PASSENGER_ID"
+        or
+        (
+            ((snapshotted_data."PASSENGER_ID" is null) and not (source_data."PASSENGER_ID" is null))
+            or
+            ((not snapshotted_data."PASSENGER_ID" is null) and (source_data."PASSENGER_ID" is null))
+        ) or snapshotted_data."PASSENGER_NAME" != source_data."PASSENGER_NAME"
+        or
+        (
+            ((snapshotted_data."PASSENGER_NAME" is null) and not (source_data."PASSENGER_NAME" is null))
+            or
+            ((not snapshotted_data."PASSENGER_NAME" is null) and (source_data."PASSENGER_NAME" is null))
+        ) or snapshotted_data."PHONE_NO" != source_data."PHONE_NO"
+        or
+        (
+            ((snapshotted_data."PHONE_NO" is null) and not (source_data."PHONE_NO" is null))
+            or
+            ((not snapshotted_data."PHONE_NO" is null) and (source_data."PHONE_NO" is null))
+        ) or snapshotted_data."EMAIL_ID" != source_data."EMAIL_ID"
+        or
+        (
+            ((snapshotted_data."EMAIL_ID" is null) and not (source_data."EMAIL_ID" is null))
+            or
+            ((not snapshotted_data."EMAIL_ID" is null) and (source_data."EMAIL_ID" is null))
+        ) or snapshotted_data."SEAT_NUMBER" != source_data."SEAT_NUMBER"
+        or
+        (
+            ((snapshotted_data."SEAT_NUMBER" is null) and not (source_data."SEAT_NUMBER" is null))
+            or
+            ((not snapshotted_data."SEAT_NUMBER" is null) and (source_data."SEAT_NUMBER" is null))
+        ) or snapshotted_data."TICKET_PRICE" != source_data."TICKET_PRICE"
+        or
+        (
+            ((snapshotted_data."TICKET_PRICE" is null) and not (source_data."TICKET_PRICE" is null))
+            or
+            ((not snapshotted_data."TICKET_PRICE" is null) and (source_data."TICKET_PRICE" is null))
+        ) or snapshotted_data."BOOKING_STATUS" != source_data."BOOKING_STATUS"
+        or
+        (
+            ((snapshotted_data."BOOKING_STATUS" is null) and not (source_data."BOOKING_STATUS" is null))
+            or
+            ((not snapshotted_data."BOOKING_STATUS" is null) and (source_data."BOOKING_STATUS" is null))
+        ) or snapshotted_data."PAYMENT_ID" != source_data."PAYMENT_ID"
+        or
+        (
+            ((snapshotted_data."PAYMENT_ID" is null) and not (source_data."PAYMENT_ID" is null))
+            or
+            ((not snapshotted_data."PAYMENT_ID" is null) and (source_data."PAYMENT_ID" is null))
+        ) or snapshotted_data."PAYMENT_DATE" != source_data."PAYMENT_DATE"
+        or
+        (
+            ((snapshotted_data."PAYMENT_DATE" is null) and not (source_data."PAYMENT_DATE" is null))
+            or
+            ((not snapshotted_data."PAYMENT_DATE" is null) and (source_data."PAYMENT_DATE" is null))
+        ) or snapshotted_data."PAYMENT_METHOD" != source_data."PAYMENT_METHOD"
+        or
+        (
+            ((snapshotted_data."PAYMENT_METHOD" is null) and not (source_data."PAYMENT_METHOD" is null))
+            or
+            ((not snapshotted_data."PAYMENT_METHOD" is null) and (source_data."PAYMENT_METHOD" is null))
+        ) or snapshotted_data."PAYMENT_STATUS" != source_data."PAYMENT_STATUS"
+        or
+        (
+            ((snapshotted_data."PAYMENT_STATUS" is null) and not (source_data."PAYMENT_STATUS" is null))
+            or
+            ((not snapshotted_data."PAYMENT_STATUS" is null) and (source_data."PAYMENT_STATUS" is null))
+        ))
+            )
+
+        )
+
+    ),
+
+    updates as (
+
+        select
+            'update' as dbt_change_type,
+            source_data.*,
+            snapshotted_data.dbt_scd_id
+
+        from updates_source_data as source_data
+        join snapshotted_data
+            on 
+    
+        snapshotted_data.dbt_unique_key = source_data.dbt_unique_key
+    
+
+        where (
+            (snapshotted_data."TRIP_ID" != source_data."TRIP_ID"
+        or
+        (
+            ((snapshotted_data."TRIP_ID" is null) and not (source_data."TRIP_ID" is null))
+            or
+            ((not snapshotted_data."TRIP_ID" is null) and (source_data."TRIP_ID" is null))
+        ) or snapshotted_data."PASSENGER_ID" != source_data."PASSENGER_ID"
+        or
+        (
+            ((snapshotted_data."PASSENGER_ID" is null) and not (source_data."PASSENGER_ID" is null))
+            or
+            ((not snapshotted_data."PASSENGER_ID" is null) and (source_data."PASSENGER_ID" is null))
+        ) or snapshotted_data."PASSENGER_NAME" != source_data."PASSENGER_NAME"
+        or
+        (
+            ((snapshotted_data."PASSENGER_NAME" is null) and not (source_data."PASSENGER_NAME" is null))
+            or
+            ((not snapshotted_data."PASSENGER_NAME" is null) and (source_data."PASSENGER_NAME" is null))
+        ) or snapshotted_data."PHONE_NO" != source_data."PHONE_NO"
+        or
+        (
+            ((snapshotted_data."PHONE_NO" is null) and not (source_data."PHONE_NO" is null))
+            or
+            ((not snapshotted_data."PHONE_NO" is null) and (source_data."PHONE_NO" is null))
+        ) or snapshotted_data."EMAIL_ID" != source_data."EMAIL_ID"
+        or
+        (
+            ((snapshotted_data."EMAIL_ID" is null) and not (source_data."EMAIL_ID" is null))
+            or
+            ((not snapshotted_data."EMAIL_ID" is null) and (source_data."EMAIL_ID" is null))
+        ) or snapshotted_data."SEAT_NUMBER" != source_data."SEAT_NUMBER"
+        or
+        (
+            ((snapshotted_data."SEAT_NUMBER" is null) and not (source_data."SEAT_NUMBER" is null))
+            or
+            ((not snapshotted_data."SEAT_NUMBER" is null) and (source_data."SEAT_NUMBER" is null))
+        ) or snapshotted_data."TICKET_PRICE" != source_data."TICKET_PRICE"
+        or
+        (
+            ((snapshotted_data."TICKET_PRICE" is null) and not (source_data."TICKET_PRICE" is null))
+            or
+            ((not snapshotted_data."TICKET_PRICE" is null) and (source_data."TICKET_PRICE" is null))
+        ) or snapshotted_data."BOOKING_STATUS" != source_data."BOOKING_STATUS"
+        or
+        (
+            ((snapshotted_data."BOOKING_STATUS" is null) and not (source_data."BOOKING_STATUS" is null))
+            or
+            ((not snapshotted_data."BOOKING_STATUS" is null) and (source_data."BOOKING_STATUS" is null))
+        ) or snapshotted_data."PAYMENT_ID" != source_data."PAYMENT_ID"
+        or
+        (
+            ((snapshotted_data."PAYMENT_ID" is null) and not (source_data."PAYMENT_ID" is null))
+            or
+            ((not snapshotted_data."PAYMENT_ID" is null) and (source_data."PAYMENT_ID" is null))
+        ) or snapshotted_data."PAYMENT_DATE" != source_data."PAYMENT_DATE"
+        or
+        (
+            ((snapshotted_data."PAYMENT_DATE" is null) and not (source_data."PAYMENT_DATE" is null))
+            or
+            ((not snapshotted_data."PAYMENT_DATE" is null) and (source_data."PAYMENT_DATE" is null))
+        ) or snapshotted_data."PAYMENT_METHOD" != source_data."PAYMENT_METHOD"
+        or
+        (
+            ((snapshotted_data."PAYMENT_METHOD" is null) and not (source_data."PAYMENT_METHOD" is null))
+            or
+            ((not snapshotted_data."PAYMENT_METHOD" is null) and (source_data."PAYMENT_METHOD" is null))
+        ) or snapshotted_data."PAYMENT_STATUS" != source_data."PAYMENT_STATUS"
+        or
+        (
+            ((snapshotted_data."PAYMENT_STATUS" is null) and not (source_data."PAYMENT_STATUS" is null))
+            or
+            ((not snapshotted_data."PAYMENT_STATUS" is null) and (source_data."PAYMENT_STATUS" is null))
+        ))
+        )
+    )
+
+    select * from insertions
+    union all
+    select * from updates
+
+    ) as __dbt_sbq
+    where false
+    limit 0
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "snapshot.Passenger_dbt.passenger_snapshot", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:33:35.018246 [debug]: drop(query_span_guard) (span exit/export) took 172.1µs
+09:33:35.024296 [debug]: create_debug_span(...).entered() took 13.7µs
+09:33:35.172680 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 148.3047ms
+09:33:35.172748 [debug]: reader.schema() took 1µs
+09:33:35.175361 [debug]: batch-consume loop (for res in reader) took 2.5796ms
+09:33:35.177635 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 153.3125ms
+09:33:35.177676 [debug]: concat_batches + normalize_result_column_names took 14.7µs
+09:33:35.177689 [debug]: record_current_span_status_from_attrs took 4.6µs
+09:33:35.177702 [debug]: Query executed on node snapshot.Passenger_dbt.passenger_snapshot:
+select * from (
+        select to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as dbt_snapshot_time
+    ) as __dbt_sbq
+    where false
+    limit 0
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "snapshot.Passenger_dbt.passenger_snapshot", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:33:35.177739 [debug]: drop(query_span_guard) (span exit/export) took 43.7µs
+09:33:35.181596 [debug]: Writing runtime sql for node "snapshot.Passenger_dbt.passenger_snapshot"
+09:33:35.185592 [debug]: create_debug_span(...).entered() took 12.6µs
+09:33:35.362514 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 176.8226ms
+09:33:35.362576 [debug]: reader.schema() took 900ns
+09:33:35.367689 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 182.0704ms
+09:33:35.367730 [debug]: concat_batches + normalize_result_column_names took 12.6µs
+09:33:35.367739 [debug]: record_current_span_status_from_attrs took 3.8µs
+09:33:35.367747 [debug]: Query executed on node snapshot.Passenger_dbt.passenger_snapshot:
+begin
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "snapshot.Passenger_dbt.passenger_snapshot", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:33:35.367775 [debug]: drop(query_span_guard) (span exit/export) took 30.8µs
+09:33:35.367935 [debug]: create_debug_span(...).entered() took 12.5µs
+09:33:35.889395 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 521.3546ms
+09:33:35.889597 [debug]: reader.schema() took 1.2µs
+09:33:35.891651 [debug]: batch-consume loop (for res in reader) took 2.0259ms
+09:33:35.892474 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 524.5249ms
+09:33:35.892504 [debug]: concat_batches + normalize_result_column_names took 14.7µs
+09:33:35.892512 [debug]: record_current_span_status_from_attrs took 3.7µs
+09:33:35.892520 [debug]: Query executed on node snapshot.Passenger_dbt.passenger_snapshot:
+
+    merge into "BUS_BOOKING_DB"."PASSENGER_SNAPSHOTS"."PASSENGER_SNAPSHOT" as DBT_INTERNAL_DEST
+    using "BUS_BOOKING_DB"."PASSENGER_SNAPSHOTS"."PASSENGER_SNAPSHOT__dbt_tmp" as DBT_INTERNAL_SOURCE
+    on DBT_INTERNAL_SOURCE.dbt_scd_id = DBT_INTERNAL_DEST.dbt_scd_id
+
+    when matched
+     
+       and DBT_INTERNAL_DEST.dbt_valid_to is null
+     
+     and DBT_INTERNAL_SOURCE.dbt_change_type in ('update', 'delete')
+        then update
+        set dbt_valid_to = DBT_INTERNAL_SOURCE.dbt_valid_to
+
+    when not matched
+     and DBT_INTERNAL_SOURCE.dbt_change_type = 'insert'
+        then insert ("BOOKING_ID", "TRIP_ID", "PASSENGER_ID", "PASSENGER_NAME", "PHONE_NO", "EMAIL_ID", "BOOKING_DATE", "SEAT_NUMBER", "TICKET_PRICE", "BOOKING_STATUS", "UPDATED_AT", "PAYMENT_ID", "PAYMENT_DATE", "PAYMENT_METHOD", "PAYMENT_STATUS", "SOURCE_BATCH", "SOURCE_FILE_NAME", "SOURCE_ROW_NUMBER", "LOAD_TIMESTAMP", "SOURCE_SYSTEM", "DBT_UPDATED_AT", "DBT_VALID_FROM", "DBT_VALID_TO", "DBT_SCD_ID")
+        values ("BOOKING_ID", "TRIP_ID", "PASSENGER_ID", "PASSENGER_NAME", "PHONE_NO", "EMAIL_ID", "BOOKING_DATE", "SEAT_NUMBER", "TICKET_PRICE", "BOOKING_STATUS", "UPDATED_AT", "PAYMENT_ID", "PAYMENT_DATE", "PAYMENT_METHOD", "PAYMENT_STATUS", "SOURCE_BATCH", "SOURCE_FILE_NAME", "SOURCE_ROW_NUMBER", "LOAD_TIMESTAMP", "SOURCE_SYSTEM", "DBT_UPDATED_AT", "DBT_VALID_FROM", "DBT_VALID_TO", "DBT_SCD_ID")
+
+
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "snapshot.Passenger_dbt.passenger_snapshot", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:33:35.892547 [debug]: drop(query_span_guard) (span exit/export) took 31.2µs
+09:33:35.892676 [debug]: create_debug_span(...).entered() took 8.4µs
+09:33:36.140492 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 247.7383ms
+09:33:36.140608 [debug]: reader.schema() took 900ns
+09:33:36.144495 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 251.7963ms
+09:33:36.144545 [debug]: concat_batches + normalize_result_column_names took 14.7µs
+09:33:36.144558 [debug]: record_current_span_status_from_attrs took 4.3µs
+09:33:36.144569 [debug]: Query executed on node snapshot.Passenger_dbt.passenger_snapshot:
+
+    commit
+/* {"app": "dbt", "dbt_version": "2.0.0", "node_id": "snapshot.Passenger_dbt.passenger_snapshot", "profile_name": "Passenger_profile", "target_name": "dev"} */
+09:33:36.144601 [debug]: drop(query_span_guard) (span exit/export) took 35.8µs
+09:33:36.151286 [info ]: Finished running [  3.91s] snapshot PASSENGER_SNAPSHOTS.passenger_snapshot [success]
+09:33:36.151484 [info ]: Finished running [  8.80s] (20 nodes, 0 skipped, 0 errors)
+09:33:36.151919 [info ]:  Succeeded snapshot PASSENGER_SNAPSHOTS.passenger_snapshot (snapshot) [18 of 20 in 3.92s]
+09:33:36.373467 [info ]: New version available 2.0.20 (run `winget install --id dbtLabs.dbt --exact --version 2.0.20`)
+09:33:36.538689 [info ]: 
+==================== Execution Summary =====================
+Finished 'build' successfully for target 'dev' [12.4s]
+Processed: 6 models | 13 tests | 1 snapshot
+Summary: 20 total | 20 success
+==================== 2026-12-22T10:26:42.090183Z | 01a29d49-ff24-7491-b974-73800661705c ====================
+10:26:42.090339 [info ]: dbt 2.0.13
+10:26:42.090638 [info ]: Started loading project
+10:26:42.100320 [info ]: Loading ~/.dbt/profiles.yml
+10:26:42.101075 [info ]: Finished loading project [  0.01s]
+10:26:42.101513 [error]: [IoError (dbt1001)]: Profile 'Passenger_profile' not found in profiles.yml
+  --> dbt_project.yml:5:10
+10:26:42.435301 [info ]: 
+==================== Execution Summary =====================
+Finished 'debug' with 1 error [345ms]
+==================== 2026-12-22T10:37:23.148451Z | 01a29d53-c747-7521-862a-75c358ab4557 ====================
+10:37:23.148624 [info ]: dbt 2.0.13
+10:37:23.148970 [info ]: Started loading project
+10:37:23.158353 [info ]: Loading ..\profiles.yml
+10:37:23.159538 [info ]: Finished loading project [  0.01s]
+10:37:23.159693 [info ]: Started debugging
+10:37:23.159765 [info ]: Debugging profile: dev
+10:37:23.159871 [info ]: Debugging dbt version: 2.0.13
+10:37:23.159984 [info ]: Debugging platform: windows x86_64 (windows)
+10:37:23.160086 [info ]: Debugging adapter type: snowflake (remote)
+10:37:23.269944 [info ]: Debugging dependencies:
+  git: OK
+10:37:23.270356 [info ]: Debugging connection:
+  "account": "NRYVJTS-BV89073",
+  "user": "NITEESH",
+  "database": "BUS_BOOKING_DB",
+  "warehouse": "BUS_BOOKING_WH",
+  "schema": "PASSENGER_DBT_DEV",
+  "role": "ACCOUNTADMIN"
+10:37:23.271281 [debug]: Snowflake driver resolved: snowflake 0.21.0.dev+dbt0.21.21
+10:37:25.387360 [debug]: borrow_tlocal_connection() took 2.1162782s
+10:37:25.392705 [debug]: create_debug_span(...).entered() took 92.7µs
+10:37:25.517262 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 124.2398ms
+10:37:25.517337 [debug]: reader.schema() took 7.4µs
+10:37:25.521361 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 128.6133ms
+10:37:25.521434 [debug]: concat_batches + normalize_result_column_names took 47.7µs
+10:37:25.521453 [debug]: record_current_span_status_from_attrs took 13.6µs
+10:37:25.521463 [debug]: Query executed on node unknown:
+select 1 as id
+10:37:25.521487 [debug]: drop(query_span_guard) (span exit/export) took 29.6µs
+10:37:25.521575 [debug]: adapter.execute() (full call, incl. adbc_execute_with_options) took 134.1474ms
+10:37:25.521608 [info ]: Debugging connection test: OK (2.3s)
+10:37:25.522280 [info ]: Debugged All checks passed!
+10:37:25.522659 [info ]: Finished debugging [  2.36s]
+10:37:25.523668 [info ]: New version available 2.0.20 (run `winget install --id dbtLabs.dbt --exact --version 2.0.20`)
+10:37:25.691275 [info ]: 
+==================== Execution Summary =====================
+Finished 'debug' successfully for target 'dev' [2.5s]

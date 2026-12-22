@@ -1,20 +1,21 @@
 {
-  "target_dir": "C:\\Users\\10364835\\dbt_projects\\BUS_BOOKING_DBT_PROJECT\\TRIP_MODULE\\target",
+  "target_dir": "C:\\Users\\10364841\\BUS_BOOKING_DBT\\TRIP_MODULE\\target",
   "fingerprints": {
-    "manifest.json": {
-      "size": 610318,
-      "modified_secs": 1797859235
+    "run_results.json": {
+      "size": 15206,
+      "modified_secs": 1797937462
     },
     "semantic_manifest.json": {
       "size": 234,
-      "modified_secs": 1797858874
+      "modified_secs": 1797937445
     },
-    "run_results.json": {
-      "size": 346,
-      "modified_secs": 1797859235
+    "manifest.json": {
+      "size": 629668,
+      "modified_secs": 1797937462
     }
   },
   "write_source": "DirectWrite",
   "context_dir": null,
-  "context_fingerprints": {}
+  "context_fingerprints": {},
+  "source_identity": null
 }
