@@ -40,6 +40,15 @@ bus_booking_project_2_profile:
       warehouse: BUS_BOOKING_WH
       schema: TRIP_DBT_DEV
       threads: 5
+    prod:
+      type: snowflake
+      account: NRYVJTS-BV89073
+      user:  NITEESH
+      role: ACCOUNTADMIN
+      database: BUS_BOOKING_DB
+      warehouse: BUS_BOOKING_WH
+      schema: ORCHESTRATION
+      threads: 4
 
 Passenger_profile:
   target: dev

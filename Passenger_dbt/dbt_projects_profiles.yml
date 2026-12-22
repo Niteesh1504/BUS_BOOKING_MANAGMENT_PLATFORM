@@ -1,0 +1,13 @@
+Passenger_profile:
+  target: dev
+
+  outputs:
+    dev:
+      type: snowflake
+      account: 'not needed'
+      user: 'not needed'
+      role: ACCOUNTADMIN
+      database: BUS_BOOKING_DB
+      warehouse: BUS_BOOKING_WH
+      schema: PASSENGER_SILVER
+      threads: 5
